@@ -1,0 +1,301 @@
+# Track A and Track B: detailed write-up with LiteLLM
+
+Dec 15, 2026 @Prosenjit Mondal
+
+Track A turns raw marketing exports into an approved, harmonized data release; Track B turns that release into validated campaign learnings. Both call language models only through one internal gateway, which routes every request through LiteLLM so models can be swapped, budgeted and monitored in one place.
+
+## At a glance
+
+*Diagram: Both tracks reach models only through our gateway and LiteLLM (Architecture: two tracks, the release between them, and the LLM path through LiteLLM)*
+
+Data flows left to right from Track A to Track B through the release; every model call from either track goes down through our gateway's checks, then LiteLLM, then the provider.
+
+## LLM layer: LiteLLM behind our gateway
+
+LiteLLM is the single route to every model provider, and it sits behind our own LLM gateway, not in place of it. The gateway keeps the controls that are specific to this system; LiteLLM handles provider access, routing and spend.
+
+| Concern | Our gateway (unchanged) | LiteLLM |
+| --- | --- | --- |
+| Skill loading and prompt rendering | Yes |  |
+| PII guard: refuse any payload with unmasked PII | Yes, always first | Optional second layer (Presidio guardrail) |
+| JSON schema validation and retry with the error | Yes | Passes `response_format` to models that support it |
+| Number check on narratives | Yes |  |
+| Per-run token budget and per-stage call cap | Yes |  |
+| One API for all providers (OpenAI format) |  | Yes |
+| Model aliases (`harvest-strong`, `harvest-fast`) |  | Yes |
+| Fallbacks, retries, timeouts, rate limits |  | Yes |
+| Budgets per virtual key (one key per track and environment) |  | Yes |
+| Spend tracking and cost per call |  | Yes |
+| Prompt caching pass-through |  | Yes |
+| Logging callbacks to an observability tool |  | Yes |
+
+**Deployment.** Run LiteLLM as a proxy server (one shared service with its own database) rather than only as a Python library. The proxy gives each track its own virtual key, budget and spend report, and lets the team change models in one config file without redeploying either track.
+
+**Why behind the gateway.** Model choice can change freely in LiteLLM, but the rules that make outputs trustworthy (no PII to the model, validated structured output, no invented numbers, run budgets) stay in our code and are tested in CI.
+
+## Track A: harvesting front end
+
+Track A takes multiple raw CSV exports plus the agreed data contract and publishes a versioned, steward-approved, harmonized release. A working prototype exists (six stages, 33 passing tests); it still needs real client data, a live model through LiteLLM, and a port to the target stack.
+
+**Inputs.** Raw CSVs from several sources (for example ad platform, web analytics, CRM, social listening), the data contract (sources, expected fields, time zones, currencies, system-of-record hints) and the canonical vocabulary.
+
+**Output.** A release: harmonized tables, a manifest (sources and file hashes, join coverage, rules applied, system-of-record decisions, lineage, content hash) and a quality report.
+
+### Stages
+
+| # | Stage | Code does | Agent proposes | Data steward gate |
+| --- | --- | --- | --- | --- |
+| 1 | Inventory and profiling | Reads files (encoding, delimiter), types columns, hashes PII, profiles full data, checks against the contract | Which contract source each file is; plain-language summary of anomalies | Confirm inventory; missing sources block |
+| 2 | Relationship discovery | Finds join candidates with coverage and cardinality; detects each file's grain | Which joins are real, with reasons | Approve join paths |
+| 3 | Semantic mapping | Reuses approved mappings from memory; blocks duplicate targets; flags missing required fields | Canonical field and transform for each source field, with confidence | Review new and low-confidence mappings |
+| 4 | Conflict reconciliation | Compares each metric reported by two or more sources at a common grain | Likely causes and the system of record | Pick a system of record per metric |
+| 5 | Quality rules | Generates baseline checklist rules; previews each rule's impact | Extra rules for anomalies the baseline misses | Approve rules with impact shown |
+| 6 | Harmonize and publish | Builds canonical tables, manifest, content hash, quality report | A short release summary, checked for invented numbers | Sign off the release |
+
+### Components
+
+- **Harvesting agent** with six skills, one per stage, plus the shared reviewer agent on mappings, conflicts and rules.
+- **Deterministic tools:** profiler, PII hasher and masker, key and overlap detector, metric comparator, rules engine, harmonizer, publisher.
+- **Workflow controller:** plain code; stops at every gate; can restart a stage.
+- **Data zones:** raw (write-once), staging (typed, PII hashed), harmonized (one read-only folder per release).
+- **Knowledge store:** data contract, vocabulary, mapping memory, rule library, system-of-record decisions, release manifests, audit log, token usage.
+- **Review console** for the data steward.
+
+### Guarantees
+
+- PII never reaches a model: hashed in staging, masked in samples, and blocked by the gateway's guard before any call to LiteLLM.
+- The model never computes numbers or changes data; every proposal is a structured record executed by code.
+- Same inputs and approvals give the same content hash; published releases cannot be overwritten.
+- Nothing is dropped silently: non-record metrics keep an `_alt` suffix and excluded columns are listed.
+
+### Status and remaining work
+
+| Item | Status |
+| --- | --- |
+| Six stages, skills, reviewer, controller, console, tests | Built in the prototype |
+| LiteLLM provider replacing the direct API provider | To do |
+| Run on 2–3 real exports per source | To do |
+| Real data contract and canonical vocabulary | To do |
+| Port to Polars/DuckDB, Pydantic, Postgres, LangGraph, FastAPI, Pandera | To do |
+| Measure mapping approval rate and steward time | To do |
+
+## Track B: learning engine
+
+Track B turns harmonized data into statistically validated campaign learnings in five gated stages. It is planned for week 0 plus four 2-week sprints and is not built yet; it starts on the clean CSV mapped to the harmonized schema and switches to Track A releases in sprint 4.
+
+**Inputs.** A harmonized release (or the clean CSV in sprints 1–3), the business objectives list, existing learnings, and Chirag's Excel KPI sheet as golden values.
+
+**Output.** A factor dictionary, a KPI dictionary with tested formulas, prioritized hypotheses, approved test plans, grouped datasets with lineage manifests, and signed-off learnings with plain-language explanations.
+
+### Stages
+
+| # | Stage | Code does | Agent proposes | Gate |
+| --- | --- | --- | --- | --- |
+| 1 | Factors | Derives weekday/weekend, day part and frequency bands with a recorded binning rule | Role and description of each variable; extra derived factors | Analytics lead |
+| 2 | KPIs | Enumerates candidates from the template library; computes every approved KPI; runs golden tests | Domain-specific KPIs as structured specs (formula, grain, rounding) | Analytics lead |
+| 3 | Hypotheses | Deduplicates against past learnings; checks data support; ranks | Structured hypotheses linked to a business objective | Business SME |
+| 4 | Test plans and datasets | Power and sample-size check; groups hypotheses into datasets by grain, population and variable overlap; writes lineage manifests | A test from the approved menu for each hypothesis | Statistician |
+| 5 | Testing and learnings | Runs tests; applies Benjamini–Hochberg FDR correction; rejects narratives with invented numbers | Plain-language explanation of each result | Analytics lead signs off |
+
+### Components
+
+- **Learning agent** with five skills (factor engineering, KPI engineering, hypothesis generation, test specification, narration), plus the shared reviewer agent on KPI formulas and test choices.
+- **Worker agents** that run hypotheses in parallel during testing, each within a per-run budget.
+- **Deterministic tools:** KPI calculator, data-support checker, dataset builder, stats engine.
+- **Knowledge store records:** factors, KPIs, hypotheses, test specs, datasets, learnings; all versioned.
+- **Review console** queues for the five gates, with golden-test results, dataset manifests and corrected p-values shown.
+
+### Guarantees
+
+- Every number comes from versioned Python code, never from the model.
+- KPI values match Chirag's hand calculations at the agreed precision.
+- Every column in a dataset traces to the hypothesis that requested it.
+- Many hypotheses do not inflate false discoveries: FDR correction is applied across the run.
+- Every learning records the dataset and release it came from.
+
+### Plan
+
+| When | Focus | Gate to pass |
+| --- | --- | --- |
+| Week 0 | Schemas, golden values, test thresholds, reviewers, LiteLLM keys | Decisions signed off |
+| Sprint 1 | Data intake, factors, KPI templates, calculator, golden tests | Golden tests pass; first KPI set approved |
+| Sprint 2 | Hypotheses, ranking, data-support check, console queues | SME prioritizes through the console |
+| Sprint 3 | Test menu, power checks, dataset builder, stats engine, FDR | Planted effects found, nulls rejected |
+| Sprint 4 | Narration, switch to Track A releases, cross-source KPIs, demo | All success criteria met |
+
+## Interfaces between the tracks
+
+The tracks are built independently and connect at runtime in one direction only: Track A publishes a release, Track B reads it after a contract check. They never call each other.
+
+| Interface | Owned by | Track B uses it for |
+| --- | --- | --- |
+| Harmonized schema (tables, columns, types, grain) | Solution architect | Every stage; locked in week 0 and versioned |
+| Canonical vocabulary | Solution architect | Factor and KPI definitions |
+| Relationship map with join coverage | Track A | Cross-source factors and KPIs; dataset joins |
+| System-of-record rules | Track A | Which source each metric comes from |
+| Lineage and quality metadata | Track A | Data-support checks; caveats in narration |
+| Release ID | Track A | Stored on every dataset and learning |
+| LiteLLM proxy and model aliases | Platform owner | Shared by both tracks, separate virtual keys |
+
+**Contract check.** Before using a release, Track B verifies the schema version, required tables and columns, and quality and coverage thresholds. A failure stops the run and notifies Track A's steward.
+
+**Data requests.** When Track B needs a field Track A does not provide, it files a structured request in the knowledge store; the data steward approves or declines it, and an approved change appears in a later release.
+
+## Skill-to-model routing
+
+Each skill calls a LiteLLM alias, not a model name; judgment-heavy skills use the strong alias and repetitive ones the fast alias. Which real models sit behind each alias is set only in the LiteLLM config.
+
+| Track | Skill | Alias | Why |
+| --- | --- | --- | --- |
+| A | file\_inventory | `harvest-strong` | Matching files to sources needs judgment |
+| A | profile\_interpretation | `harvest-fast` | Summarizes computed anomalies |
+| A | relationship\_discovery | `harvest-strong` | Decides which joins are meaningful |
+| A | semantic\_mapping | `harvest-strong` | Field meaning is the highest-risk judgment |
+| A | conflict\_reconciliation | `harvest-strong` | Explains causes, proposes a system of record |
+| A | rule\_proposal | `harvest-strong` | Chooses proportionate cleaning actions |
+| A | release\_summary | `harvest-fast` | Restates manifest facts |
+| A and B | reviewer | `harvest-fast` | Runs on every flagged item; volume is high |
+| B | factor\_engineering | `learn-strong` | Variable roles and derived factors |
+| B | kpi\_engineering | `learn-strong` | Formulas must be right |
+| B | hypothesis\_generation | `learn-strong` | Quality of ideas drives value |
+| B | test\_specification | `learn-fast` | Repeats per hypothesis, chosen from a fixed menu |
+| B | narration | `learn-fast` | Repeats per result, bound by the number check |
+
+Each alias has a fallback model in the LiteLLM config, so a provider outage or rate limit switches models without code changes. Any change of model behind an alias should be followed by a re-run of the skill contract tests and a sample of real proposals.
+
+## Cost, budgets and observability
+
+Planning estimates are about $5 per Track A onboarding and $8–15 per full Track B run, at an assumed $3 / $15 per million input / output tokens. LiteLLM's spend tracking replaces these estimates with measured costs from the first live run.
+
+| Track | Tokens per run | Cost driver |
+| --- | --- | --- |
+| A (≈5 CSVs, ≈150 columns, with reviewer) | ≈0.8M input, ≈0.17M output | Number of columns and mappings, not data volume |
+| B (≈300 hypotheses) | ≈2.5M input, ≈0.53M output | Test specs and narration, repeated per hypothesis |
+
+**Two layers of budget control**
+
+- Our gateway: a hard token budget per run and a call cap per stage, so a looping agent stops quickly.
+- LiteLLM: a spending budget per virtual key (for example `track-a-dev`, `track-a-prod`, `track-b-dev`, `track-b-prod`) per day or month, plus rate limits.
+
+**Cost levers**
+
+- Prompt caching for skill instructions, the vocabulary and dictionaries, passed through LiteLLM to providers that support it.
+- Fast-model aliases for repetitive steps (see routing).
+- Batch runs for overnight hypothesis work.
+- Incremental reruns: only new or changed items reach a model.
+
+**Observability**
+
+- Our token log keeps run, stage and skill for each call; pass them to LiteLLM as request metadata so its spend reports can be grouped the same way.
+- Send LiteLLM logs to one observability tool through its callbacks, for latency, errors, fallbacks and cost by alias.
+- Review the cost report and the reviewer agent's share of spend at the end of every sprint.
+
+## Implementation
+
+Switching to LiteLLM is one new provider class and one config file; skills, the gateway's checks and both tracks' stages stay as they are. Check key names against the LiteLLM version you deploy, since its config options change between releases.
+
+**1. LiteLLM proxy config (`litellm_config.yaml`)**
+
+```yaml
+model_list:
+  - model_name: harvest-strong
+    litellm_params:
+      model: anthropic/<strong-model-id>
+      api_key: os.environ/ANTHROPIC_API_KEY
+  - model_name: harvest-fast
+    litellm_params:
+      model: anthropic/<fast-model-id>
+      api_key: os.environ/ANTHROPIC_API_KEY
+  - model_name: harvest-strong-fallback
+    litellm_params:
+      model: <provider>/<fallback-model-id>
+      api_key: os.environ/FALLBACK_API_KEY
+  # learn-strong, learn-fast and their fallbacks follow the same pattern
+
+router_settings:
+  num_retries: 2
+  timeout: 120
+  fallbacks:
+    - harvest-strong: [harvest-strong-fallback]
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+  database_url: os.environ/LITELLM_DATABASE_URL   # needed for virtual keys, budgets, spend
+```
+
+**2. Provider class (replaces the direct API provider)**
+
+The proxy speaks the OpenAI format, so the provider uses the OpenAI client pointed at the proxy with a track's virtual key.
+
+```python
+from openai import OpenAI
+
+class LiteLLMProvider:
+    def __init__(self, base_url: str, virtual_key: str, timeout: int = 120):
+        self.client = OpenAI(base_url=base_url, api_key=virtual_key, timeout=timeout)
+
+    def complete(self, *, system, user, model, skill, variables, run_id=None, stage=None):
+        resp = self.client.chat.completions.create(
+            model=model,  # an alias such as "harvest-strong"
+            temperature=0,
+            max_tokens=8000,
+            messages=[
+                {"role": "system", "content": [
+                    {"type": "text", "text": system,
+                     "cache_control": {"type": "ephemeral"}}]},
+                {"role": "user", "content": user},
+            ],
+            extra_body={"metadata": {"run_id": run_id, "stage": stage, "skill": skill}},
+        )
+        usage = resp.usage
+        details = getattr(usage, "prompt_tokens_details", None)
+        return resp.choices[0].message.content, {
+            "input_tokens": usage.prompt_tokens,
+            "output_tokens": usage.completion_tokens,
+            "cache_read_tokens": getattr(details, "cached_tokens", 0) or 0,
+        }
+```
+
+**3. Settings per track**
+
+| Setting | Track A | Track B |
+| --- | --- | --- |
+| `HARVEST_LLM_PROVIDER` | `litellm` | `litellm` |
+| `HARVEST_LLM_BASE_URL` | LiteLLM proxy URL | LiteLLM proxy URL |
+| `HARVEST_LLM_API_KEY` | `track-a-<env>` virtual key | `track-b-<env>` virtual key |
+| `HARVEST_LLM_MODEL_STRONG` | `harvest-strong` | `learn-strong` |
+| `HARVEST_LLM_MODEL_FAST` | `harvest-fast` | `learn-fast` |
+
+**4. Tasks**
+
+- [ ] Deploy the LiteLLM proxy with its database; create the four virtual keys with budgets
+- [ ] Add `LiteLLMProvider` and the `litellm` option to `make_provider`
+- [ ] Pass run, stage and skill to the provider so they reach LiteLLM as metadata
+- [ ] Keep the gateway's PII guard, schema validation, number check and budgets in front of every call
+- [ ] Optionally enable LiteLLM's Presidio guardrail as a second PII layer
+- [ ] Connect LiteLLM logging to the observability tool
+- [ ] Add a contract test that runs each skill once against the proxy in a test environment
+- [ ] Run one real Track A onboarding and compare LiteLLM spend with the gateway's token log
+
+## Risks and open decisions
+
+The main new risk from LiteLLM is a model change behind an alias that silently shifts output quality; contract tests and sampled reviews after every change address it.
+
+| Risk | Mitigation |
+| --- | --- |
+| A model swap or fallback changes proposal quality without anyone noticing | Re-run skill contract tests after any config change; log which model served each call; compare acceptance rates by model |
+| Fallback model lacks structured-output or caching support | Gateway validation and retries still apply; choose fallbacks that support JSON output; accept higher cost on fallback |
+| LiteLLM proxy becomes a single point of failure | Run at least two instances behind a load balancer; gateway retries; health checks |
+| Spend in LiteLLM and the gateway's token log disagree | Reconcile both after the first live runs; treat LiteLLM spend as the billing figure |
+| PII reaches a provider through a new code path | Gateway guard stays mandatory for every call; optional Presidio layer in LiteLLM |
+| Harmonized schema drifts between tracks | One owner, versioning, contract tests on both sides |
+| Real raw data arrives late | Track B starts on the clean CSV; Track A tested on fixtures until then |
+
+**Open decisions**
+
+- [ ] Which provider and models sit behind each alias, and which fallbacks
+- [ ] Self-hosted LiteLLM proxy or a managed deployment, and who owns it
+- [ ] Budget per virtual key per month
+- [ ] Observability tool for LiteLLM logs
+- [ ] Whether to enable LiteLLM's Presidio guardrail in addition to the gateway's guard
+- [ ] Data residency or provider restrictions from the client
