@@ -1,0 +1,1400 @@
+Call with Chirag Patel-20261211_151414-Meeting Transcript
+December 11, 2026, 9:44AM
+1h 13m 48s
+
+PROSENJIT MONDAL started transcription
+
+PROSENJIT MONDAL   0:07
+So that way.
+I just negate the transcript, and then we actually uploaded that very, where we are actually happy around 10 variables and raw variables, right? So, from there, with the help of the agents and all, or maybe any means and all, we will be creating.
+
+Chirag Patel   0:22
+Mhm.
+
+PROSENJIT MONDAL   0:29
+The factors, right? So there could be so 10 factors to, along with that, there will be there can be mass more derived factors, you know, or which is a variable, and then also we will try to find out, OK, what are the possible KPUs? So there is always some output variables.
+
+Chirag Patel   0:39
+Right.
+Alok.
+
+PROSENJIT MONDAL   0:48
+Based on the output variables, we can create a lot of KPIs and all, so on local factors we created, we also created the KPIs, the two things we got created, so now based on these factors and a KPI, we will be creating as much hypothesis and all, so, so that will be a combinations and all.
+
+Chirag Patel   1:10
+Right, right. See, hypothesis will come later, but Joe factors and KPIs, right? So, our agent will create as much as possible combinations of KPIs, right? Not combinations, possible derived KPIs, right? So, Joe raw data, whatever the raw data we have.
+Considering that the way I gave you example of like click through rate, right? So we won't have data for in case we don't have click through rate data, but we have data for impressions and clicks, right? So our AI agent will calculate click through rate as a KPI and it will.
+Add in the new database, new database in terms of derived one, right? So it will add it.
+
+PROSENJIT MONDAL   1:57
+But one question, one question. So, basically, so the way, so this KPI is right, so the way you are thinking about the data, right, it's your visualizations, right? So, from this, so there is a click data kind of thing, and so from there I can derive this many variables, right?
+
+Chirag Patel   1:59
+Yes.
+Mm.
+Mm.
+
+PROSENJIT MONDAL   2:18
+So, is there any, like, what to say, like, is there any framework or some methodologies are there, and also based on this?
+
+Chirag Patel   2:18
+Mhm.
+See, um, method in terms of like calculation, right? So, in our, um, just our CSV files banana, starting my equation to push.
+
+PROSENJIT MONDAL   2:41
+I got my question, so from your fixed set of or fixed CSV and all, so you can extrapolate like A5 KPIs and I can extrapolate only two or three based on my visualizations and all those things.
+
+Chirag Patel   2:55
+Yeah, that is possible. That is possible. That is possible. That's why we are taking use of agent or AI, right? So that was my that.
+
+PROSENJIT MONDAL   3:03
+What is your thought process?
+
+Chirag Patel   3:07
+See, my thought process is, see my thought.
+
+PROSENJIT MONDAL   3:08
+A C agent.
+
+Chirag Patel   3:13
+My thought process was my thought process was like key if we have set of data fake.
+
+PROSENJIT MONDAL   3:14
+Talk to them.
+
+Chirag Patel   3:20
+Hey, but raw data fix, right? Raw data, right? It would depend on my knowledge, it would depend on your knowledge, it would depend on whoever is going to work on the raw data knowledge, but...
+
+PROSENJIT MONDAL   3:20
+Mhm.
+And.
+
+Chirag Patel   3:39
+If we want to have maximum KPIs, yeah, we want to cover maximum KPIs or maximum possible KPIs, right? Then we'll have to take the help from AI, right? Right?
+
+PROSENJIT MONDAL   3:48
+Yeah.
+Mimi, go to her.
+
+Chirag Patel   4:00
+Then we can validate, definitely, or 50 right? So, for all KPIs, we will be having some formula or some logic that he has used. We will validate it. Take care.
+
+PROSENJIT MONDAL   4:19
+In Bahadur.
+
+Chirag Patel   4:19
+Or we may know 30, 40, so 10, 15, maybe no unknown to us, so we can verify.
+
+PROSENJIT MONDAL   4:30
+Possible, but the thing is, like, if we so if we just rely on only AI, then there is a possibility K.A.I. sometimes are generated only three K.P.s and sometimes generated 5 K.P.s, so because there is no pattern right, so there is no framework or thumb rule.
+
+Chirag Patel   4:37
+Mm.
+
+PROSENJIT MONDAL   4:50
+So, by which, like, okay, it will always think like, so, as our examples, right? So, suppose, like, I'm just taking an example of a share, right? So, there are a lot of many shares, right? But then, whenever you are thinking, as per one buffer, like, okay, these are the stocks we need to take it for your installation purpose.
+
+Chirag Patel   5:07
+Mhm.
+
+PROSENJIT MONDAL   5:09
+Investment purpose, right? So, there will be organized, like, as of now, there will be all the rest, so, as of your data, right, there will be always 5K.P.s, right? So, as you have actually fixed the way, right? OK, you should think like one buffet or something like that, so then whenever you're saying that one, there are...
+
+Chirag Patel   5:11
+Mhm.
+
+PROSENJIT MONDAL   5:28
+Fix patterns, and okay, so then they will be checking all of these parameters and all these things, or thinking on those lines, just like in AI, okay, think like this, think like like a data scientist and all, so you need to see this, this, this, this, this, so, so then, like, we are actually helping.
+
+Chirag Patel   5:30
+Mhm, mhm.
+Motion.
+
+PROSENJIT MONDAL   5:48
+The AI, it's OK. You should also think like, so I say, so these are the parameters we need to think, and all we need to check and based on that, you extrapolate and give me the data in this format, and all.
+
+Chirag Patel   5:51
+Hello, somebody.
+Mhm.
+Mm-hmm.
+Ha ha, see, yeah man, I think I mean how if we can get to know the formulas or or possibilities what he said, Ki permutation formula, right? Just click through it, count calculate, so there would be some formula.
+
+PROSENJIT MONDAL   6:18
+Formula number.
+
+Chirag Patel   6:26
+To calculate it, if we don't have that data readily available, is already in place, CSV files is the files are already set key with new version of this HTML page.
+
+PROSENJIT MONDAL   6:27
+What, what?
+
+Chirag Patel   6:46
+We would have more KPIs, we would have more factors, and then, right, but...
+Data set that is fixed, and we know we already know KPI is derived KPI is already that is fixed.
+
+PROSENJIT MONDAL   7:15
+That is, that is for a POC perspective, but that is for a POC perspective, but suppose, like, you would need to go by job hypothesis library now, when you are here, so we're not gonna, like, by up dope pillar.
+
+Chirag Patel   7:18
+POC perspective, so as of now.
+
+PROSENJIT MONDAL   7:36
+And so, from on top of the CSV, so you try to extrapolate the basically is asking us to work on the data harmonization spots, like, okay, data, data set.
+Yeah, hypothesis one of data set one, it will work for these 11 hypothesis and all, so then my hypothesis one is actually going to use these two variables from the data set one, and then it will be running this model, and then it will be giving us this model output, and then that model output will feed into the LLM.
+to get some LLM inference and also which we can actually show the user in a more human readable way.
+
+Chirag Patel   8:20
+Right.
+Right, right.
+Right, right.
+
+PROSENJIT MONDAL   8:26
+but when you have the KPAs, there is no formula in KCI, right? Think of formula like then first we can think of like okay click through it to click through what are the KPS conditions like one it could be click through rate
+
+Chirag Patel   8:36
+What?
+
+PROSENJIT MONDAL   8:46
+It is increased or decreased. Well, I'm just talking in a layman term.
+
+Chirag Patel   8:51
+Oh.
+
+PROSENJIT MONDAL   8:51
+I don't know.
+
+Chirag Patel   8:54
+See, click through rate, right? Suppose click through rate is KPI or derived KPI is calculated to that KPI would vary or would change in every observation, right? It would not stay constant.
+Impression Suppose Ek user ke liye if you rab bol sakteoki Monday ke Monday impressions 1 lakh te or Tuesday impressions hai 2 lakh or Thursday impressions hai suppose 2,50,000 up Monday ke liye suppose uska clicked aye te 10,000 Tuesday ke liye.
+Twenty 1000, or Thursday, I suppose 40,000, Monday, Tuesday, Wednesday, click through rate, your clicks 10,000 divided by your impressions, so number suppose 0.1 example.
+Second, same, second, click through rate, 20,000 Tuesday, or number of impressions, suppose to two lakhs, 20,000 / 2 lakhs is equal to 0.2, right, so click through rate.
+
+PROSENJIT MONDAL   10:03
+Not sure.
+
+Chirag Patel   10:13
+That is, we call derive KPI, is we formulas to CSV file open, CSV file factor KPI if you can share your screen and show that if we can derive.
+
+PROSENJIT MONDAL   10:16
+Stop the formula.
+
+Chirag Patel   10:37
+If we get data set one right, KPIs KPIs formulas mentioned, but can we hypothesis run data sets create data upload right?
+And with combined database, but hypothesis run raw data use raw data as well as KPIs do no use.
+Are you open, girl?
+
+PROSENJIT MONDAL   11:09
+Yeah.
+
+Chirag Patel   11:13
+OK, fact this my formulas a factor K.P.S. K.P.S. Column E. for E. Karo ha deko abused nagya gaya column C. Ko filter column C.
+
+PROSENJIT MONDAL   11:33
+Come and see.
+
+Chirag Patel   11:34
+Order, broad, but I, I, I, I, the conversion rate, and I, but conversion divided by users per.
+
+PROSENJIT MONDAL   11:44
+And.
+
+Chirag Patel   11:52
+Arm or segment formula absolute left, right absolute left, because no formula, but your CR of ad groups minus CR of PS group.
+So, this, this is a formula: CR up and click through rate conversion rate, sorry, conversion rate, so conversion rate of ad group minus conversion rate of PSO group, that would be your Jubi calculation, Ayega Aapka Jubi number, Ayega, that would be your...
+
+PROSENJIT MONDAL   12:15
+What is this here?
+Actually, it's a conversion that many conversion.
+
+Chirag Patel   12:33
+Absolute lift, same for relative lift, relative lift, conversion rate of ad group minus conversion rate of PSA divided by conversion rate of PSA. So this is a formula, click through rate calculate, lift formula relative lift.
+So, relatively, that is our KPI, right? You can call it variable as well, but yet derive variable.
+
+PROSENJIT MONDAL   13:03
+Side, side by side, my formula.
+And take care of that.
+And.
+
+Chirag Patel   13:13
+Here I have a formula already mentioned column E me.
+
+PROSENJIT MONDAL   13:16
+Yeah.
+
+Chirag Patel   13:18
+Column e-mail already formula.
+OK.
+
+PROSENJIT MONDAL   13:25
+Your value match corrected.
+
+Chirag Patel   13:27
+Huh, Voja Kanabar Yeju pulled column G.G.G.
+There was no.007 right or F column F.
+Column F. and percentage points. OK, percentage point.
+You can have H2 Cali up now.
+Ha ha ha ha, you can get niche, niche, copy, copy, copy, manually edit.
+Minus PS.
+Minus equal to.
+Equal to enter.
+Total difference is 0.03 or 0.2 RRT last minute is 3, same thing you can do for below one as well, same record divide by PSA.
+Control D.
+Sorry, sorry, sorry, sorry, column.
+
+PROSENJIT MONDAL   15:03
+You have a look.
+Okay.
+
+Chirag Patel   15:08
+F2 is bracket although divided by.0.
+Second, second, second, second.
+
+PROSENJIT MONDAL   15:25
+Second one.
+
+Chirag Patel   15:28
+Osco, divide by O number.
+
+PROSENJIT MONDAL   15:35
+Take care.
+
+Chirag Patel   15:35
+Enter. This is like a formula known as a sample number of observations concept dimension.
+By user, Nikhala, hey, Kaise Nikhala, I have a variable PA hypothesis run hypothesis variable user data set one here 2 already mentioned calculated.
+Base file formula, just example understanding, but already hypothesis run data set, data set already numbers.
+Yeah, uh, column e-mail out of column.
+Column A.
+
+PROSENJIT MONDAL   16:38
+ID.
+
+Chirag Patel   16:38
+KP ID or but reference but actually K3 K3 variable in a relative lift Sr. data set open relative lift.
+Yeah, sorry, files.
+
+PROSENJIT MONDAL   16:54
+Hypothesis.
+
+Chirag Patel   16:55
+You will be file Jitna B file K3.
+K. Three, who was up?
+Hold, hold.
+But yeah, baby, take care.
+
+PROSENJIT MONDAL   17:18
+Water.
+
+Chirag Patel   17:19
+The Ethan is RMA K3 variable use, but hypothesis.
+Yeah, column B and column A.
+Kolam A Dekhura.
+
+PROSENJIT MONDAL   17:30
+Oh, hypothesis, hypothesis lady.
+
+Chirag Patel   17:36
+B.
+
+PROSENJIT MONDAL   17:38
+Hypothesis, I put a hypothesis mapping, so you cannot set a hypothesis.
+
+Chirag Patel   17:46
+No, it of your column A, make a for column A or B, reference.
+I know, so I just got renamed here.
+TK, TK, Shad Primary or is Kobe TK anyway K3 and K3 is derived KPI data set may use or check.
+Okay, so open.
+Quick database.
+
+PROSENJIT MONDAL   18:30
+Data set.
+
+Chirag Patel   18:34
+Open up banana to open some dekh ni bhangana.
+
+PROSENJIT MONDAL   18:37
+Yeah, such a good executive.
+
+Chirag Patel   18:40
+Nick Chala ke to Dekhi Ram look ha ha ha ha. Ek Dekun niche, niche, K. Three Gana, Hanicha, Nicha, or Nicha, K. Three Dikhar, but they have been no nominee, Dikhana left lift.
+
+PROSENJIT MONDAL   18:52
+Yeah.
+
+Chirag Patel   18:56
+Update call Reno, Reno, the map, we leave to, yeah, yeah, wait, wait, yeah, yeah.
+
+PROSENJIT MONDAL   19:02
+He payable.
+You are.
+
+Chirag Patel   19:10
+Add CR to conversion retainer.
+
+PROSENJIT MONDAL   19:14
+Ohh, conversation day.
+
+Chirag Patel   19:16
+Or lift here, lift, dimension of dimension, console variable calculate, KPI is lift, KPI console level calculate data set.
+Week day, me week day and your day part week day late night, week day morning, week day afternoon, week day evening, week week weekend late night, weekend morning, weekend afternoon, weekend evening. The year dimension, year dimension be variable.
+We have formula, column week, weekday, weekend, and day Cortana.
+PSSCR Malab conversion rate Ko calculate Kiya, calculate Kiya, add Joe add conversion rate, add group, conversion rate and HR calculate, calculate, ninety-five percent confidence interval.
+But, Point Z.5 formula last column, but Firbi, up some, up some, up some, in isne ki, lift to calculate formula, we know, but dimension level granularity.
+Mira product key format me batam to up ke pass, me batam up ke pass, me aapko, biscuit cake packet ka price, right? Aapko is ka price 100 rupees, right? But aapko pataka de chalika ki a mira.
+Ek packet, uh, jo packet hai wo 10 ka multiple hai, ya paach ka hai, ya Das topo further check kanna paraga kiye the soro bejo prize hai wo mira paach paach ke paach packet uska prize toharek packet ka purchase hai.
+
+PROSENJIT MONDAL   21:40
+But I doubt would need out basically age of trying to the KPI is right. So agents will be creating a KPI like this right out.
+
+Chirag Patel   21:40
+But, but...
+Ohh.
+Yes.
+
+PROSENJIT MONDAL   21:57
+No.
+
+Chirag Patel   22:00
+You ate a banana.
+
+PROSENJIT MONDAL   22:01
+Ohh.
+Movies a year.
+
+Chirag Patel   22:05
+No, yeah, even I have not even a summer job, okay, human intervention can help, but sorry, we can validate, validate, formula, validate, but.
+Won validated, but calculate perfect calculate until unless formula is right.
+The formula calculate calculate.
+
+PROSENJIT MONDAL   22:44
+That's not a problem.
+
+Chirag Patel   22:45
+Just calculate.
+PSA job, add, add, add conversion rate, minus PSA, 1.14 Raja.
+Ek, ya padi kira ek malab ek kala ek rodeko pela ala mali padi kira hai.
+I know.
+
+PROSENJIT MONDAL   23:11
+So, basically, now the thing is like over here, everything is like LM best kind of thing, and so, but this is good for your storytelling, but whenever you are actually trying to build the system or not.
+
+Chirag Patel   23:27
+More complicated over.
+
+PROSENJIT MONDAL   23:27
+So you need to take that, you need to take the control, right? So you need to just, as per the certification and all they are saying, right, these calculations and all, it has to be, you should write those programming, right? So you should, so it's your Python programming should run. So then.
+
+Chirag Patel   23:42
+Yes.
+
+PROSENJIT MONDAL   23:45
+So, as he's saying, like, okay, your Python programming should run and all, then, then something like, so you have a control, you should take a control, right?
+
+Chirag Patel   23:56
+Mhm.
+
+PROSENJIT MONDAL   23:57
+Okay, and I think this discussion is helpful, so at least I'm getting some clue, okay, from where it should come, and so first the factors and the KPIs and from the KPIs factor KPI, so the hypothesis will be generated and all, and in the hypothesis, like it will be measuring, okay, these are the factors.
+and KPIs are actually getting used and also whatever be the common things and also based on this suppose like 10 KPIs or 20 KPIs are not using the mostly the same things two or three. So based on this we can actually group them and create a data set.
+
+Chirag Patel   24:34
+Right, right.
+
+PROSENJIT MONDAL   24:36
+Thank you, makes sense.
+Then, how can it be possible? But then, so mainly that point is like, now how we can create those KPIs, right? So, hypo factors also, it's required, quickly factors maybe the change, right?
+The EA factors will generate AD peak day and all this is going to be a factors and these are going to be a KPX.
+
+Chirag Patel   25:05
+Mm.
+The users are also factor, the K.P.S. was derived, right? Joe database.
+So much user data, user data, unique ID, user ID, user ID, that is a user, it's a user by Monday by to add group by Monday.
+
+PROSENJIT MONDAL   25:20
+He said.
+Mm-hmm.
+Hmm.
+Ha ha ha.
+
+Chirag Patel   25:38
+Excel, you will get idea.
+
+PROSENJIT MONDAL   25:42
+Exactly.
+
+Chirag Patel   25:52
+No, no.
+Ah, but variables ABC say KPIs and calculate.
+
+PROSENJIT MONDAL   26:21
+The way it is running.
+
+Chirag Patel   26:25
+Ha ha.
+He, he, he, he, he.
+There is.
+
+PROSENJIT MONDAL   26:42
+The thing is...
+
+Chirag Patel   26:43
+Data Excel me data kase banti me bata no calculation.
+
+PROSENJIT MONDAL   26:47
+But that would be your base, base will be marketing ABC as well, right?
+
+Chirag Patel   26:51
+Exactly, when is a banana, raw data, when is a banana, simple or just see a classification for frequency and that is classification?
+
+PROSENJIT MONDAL   26:53
+Ah, that's bad, that's bad.
+
+Chirag Patel   27:11
+Ad se ad group me Monday ko three to five frequency me ad jisne dekhaye three to five times TK between 3:00 to 5:00 times gitne users me ad dekhaye toho 11,894 users me dekhaye right.
+
+PROSENJIT MONDAL   27:25
+But why it actually picked up 325? Why it's not like 324?
+
+Chirag Patel   27:29
+No, yes, stats, yes, stats, yeah, same statistics, frequency and occurrence of event capture.
+To go busy space, but maximum occurrence occurrence cover, just say three to five, 11,000 users, 6 to 10, 11 to 20, yeah, 5, 5, 5.
+1515 ke baadiya hape 25 twenty-five ke baadiya hape 5050 ke baadiya hape 150 and 150 ke baad we wanna see that 250 plus Kargudri hai toh malab yahan pe sabse jada malab sorry is 2 250 plus fake ones here ka na malabi.
+It me bar add, right? So, 6:30 log here, but conversions.
+Jitne Jada time, what, what, what we can derive? Jitne Jada time dekhay logane Monday quad, but like come logane dekhay, but jin logane subset Jada time dekhay, mahapi conversion Jada hai, 18% dekhay, 1 to 150 K.
+
+PROSENJIT MONDAL   28:50
+Hey, huh?
+But distributions distribution is.
+
+Chirag Patel   28:55
+Mm.
+Frequency here is maybe a formula here is maybe a formula here key database classify.
+Like, sampling, sampling, or Z-test, yeah, chi-square, test, frequency, we use for, we use for.
+
+PROSENJIT MONDAL   29:31
+Mhm.
+And we.
+Here.
+
+Chirag Patel   29:42
+Hey Cortana, how to in look in a if frequency me get me bar who have who matters Kartha? I love you, I love you, I love you.
+
+PROSENJIT MONDAL   29:42
+Babu.
+
+Chirag Patel   30:01
+Think methods different three to five, 3 to 10, right, number of users change right, objective that will remain same, 3 to 10 suppose.
+Right, 11,800 or 12,000, number of observations, 3 to 10 similar 11 to 50.
+
+PROSENJIT MONDAL   30:28
+In March, OK, and twenty-three, OK.
+Oh.
+Generally, one to five, 5 to 10, as a simple logic, one to five, 5 to 10, 11 to 15, and all, if it is going below 100, right, so then I'll...
+Go merge kind of things, so is it?
+
+Chirag Patel   31:03
+Hmm, but there are methods to classify this thing. Theorem already defined.
+Classify, but yeah, you know, you know already, first one or two, one to five, second two, 3256 to 10, but...
+See, this is fine, but in short, frequency that is also, but just for a reference to distribute to to merge to merge the data.
+
+PROSENJIT MONDAL   31:58
+If, if.
+
+Chirag Patel   32:02
+Accordingly, classification, users converge.
+
+PROSENJIT MONDAL   32:05
+The frequency as a factor.
+
+Chirag Patel   32:09
+Sorry?
+
+PROSENJIT MONDAL   32:09
+This frequency will be treated as a factor.
+
+Chirag Patel   32:12
+Factory. Factory details serial number need all the. It is a kind of reference reference variable you can merge.
+Complete your data accordingly, 3 to 5 frequency, users 3 to 5 frequency.
+Vidya.
+
+PROSENJIT MONDAL   32:45
+I've put it down.
+
+Chirag Patel   32:46
+Fair, your data set one and take care.
+Iga.
+
+PROSENJIT MONDAL   32:59
+OK, or they?
+
+Chirag Patel   32:59
+I think you got neighbors was coffee. I think it's good. I know.
+
+PROSENJIT MONDAL   33:01
+Huh, what about the idea? Yeah, what about the idea, huh?
+
+Chirag Patel   33:05
+So, we will discuss again, no issue, so this is going to be a little bit challenge, but database input will remain same, that is what assumption as of.
+As at this point of time, input data MVP fix now KPS derive formulas right or logic but input change.
+Suppose change matlab ki kuch add ho rahe kam hunge to toke problem nahi but agar kuch nahe variables add ho rah kuch nahe type K factor say variables add ho rahe to KPIs be nahe add hunge accordingly depend.
+Add views of the maybe, but that.
+Would be subjective, but, but as of now, we are assuming that your data set that is fixed and business on that will need to move ahead.
+
+PROSENJIT MONDAL   34:18
+We can take this, huh?
+Okay, okay, normal, okay, I'll give this data and it will be helping me to get all these factors in a KPA.
+
+Chirag Patel   34:26
+Ohh, she.
+
+PROSENJIT MONDAL   34:41
+If it is working in that way, then like, but actually then, because this number, right, whatever is so, so now we will take the ownership of that mistake, right?
+That's the problem.
+Dongre.
+
+Chirag Patel   35:07
+Hmm, hmm, hmm, okay, I will give us the derive KPIs, right, but we will back it with the Python code, right? So, just say, yeah, manual 4th digit was two.
+Right, to round round up that we will need to check.
+
+PROSENJIT MONDAL   35:30
+Correct.
+
+Chirag Patel   35:31
+Rounding up, ki augausne, check, hamare data meh rounding, nahi hai, vice versa.
+But more or less 4 digit, we can say it said calculation was correct.
+
+PROSENJIT MONDAL   35:46
+Say is 4309 but the age of 7693 so.
+
+Chirag Patel   35:47
+Anna.
+One 92 up, up, up, yeah number and a column edge, split, split digits, upper, general, general automatic.
+Decimal walla symbolo Parul Parul.
+Baju, baju, baju, baju, baju, niche, general ke niche, general ke niche, general uske niche, odeka, usko, press karo, click karo, ori number kaj, number kaj, decimal will increase, bell upal, upar upar.
+
+PROSENJIT MONDAL   36:19
+Thank you.
+Okay.
+Okay, okay.
+Is cool.
+I see somebody.
+
+Chirag Patel   36:41
+Selection, selection, selection.
+Clicker.
+
+PROSENJIT MONDAL   36:46
+Increase.
+
+Chirag Patel   36:47
+Click, do we gotta click, increase or increase, increase, go.
+
+PROSENJIT MONDAL   36:53
+Hey.
+
+Chirag Patel   36:53
+Round up.
+
+PROSENJIT MONDAL   36:58
+Hey Cortana.
+
+Chirag Patel   37:05
+Ha ha ha ha, or is there an accurately?
+
+PROSENJIT MONDAL   37:08
+Yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, calculation of basically, or we say calculation of, but it could actually highly impact.
+
+Chirag Patel   37:14
+Yeah.
+He take a more or less the calculation to say you can round round up the issue rounding up.
+To give you add or P.S.K. value had a Joe value.
+
+PROSENJIT MONDAL   37:51
+Hotel.
+
+Chirag Patel   37:57
+Hi, exactly, as far as formulas are correct, not the numbers from will not be dependent on AI will replace it with the code formulas.
+
+PROSENJIT MONDAL   38:12
+But we push even a point now, we discuss, yeah, call me.
+
+Chirag Patel   38:14
+Huh.
+Play Puska Call Ara.
+
+PROSENJIT MONDAL   38:18
+Tigger, ticker.
+Okay, okay, take care.
+
+Chirag Patel   38:49
+He wanted to confirm something.
+
+PROSENJIT MONDAL   39:02
+Get up with.
+
+Pushp Jain   39:03
+Hey, hi. Yeah, hi. Sorry, I'm interrupting your discussion. Chirag, quick confirmation. I'm just trying some things. Is this coming correct?
+
+Chirag Patel   39:03
+Hello, hi, boss.
+I, I, no, no, no worries.
+Ahmedabad.
+HAM.
+
+Pushp Jain   39:15
+So what I did is I already did some workflow till your data harmonization till that point, okay? And I...
+
+Chirag Patel   39:22
+MMM.
+
+PROSENJIT MONDAL   39:23
+Thank you.
+
+Pushp Jain   39:25
+Okay, okay. So whatever conversation I did earlier to cultivate the data from the Rijoy data, I just ask it that, you know, based on the conversion flow done so far, try to map the work
+
+Chirag Patel   39:25
+Thanks.
+
+Pushp Jain   39:45
+flow and steps involved in harvesting data which can be used as basis for further marketing analytics process. Okay, I want to transform each of these steps using AI Generative AI tech, but along with human in loop, briefly propose how this can be done. Accordingly, we will proceed further. So it is divided this entire exercise into 8 steps. I want your validation.
+if it is making sense or something missing or something extra, okay?
+I didn't go through this, the workflow we followed.
+
+Chirag Patel   40:15
+This man.
+
+PROSENJIT MONDAL   40:19
+Okay, I need to.
+
+Pushp Jain   40:20
+Okay, the workflow we followed maps to eight steps, which together turn raw channel exports into analysis ready data. Each step can use AI to do work and proposed outputs, transforming the existing workflow with a human checkpoint before the output moves on. This would serve as a data harvesting front end.
+
+Chirag Patel   40:33
+MMM.
+
+Pushp Jain   40:39
+For the learn and improve in campaign learning, IQ.
+
+Chirag Patel   40:43
+MMM.
+
+Pushp Jain   40:50
+workflow and AI plus human in the loop. So step what we did manually and is it right to articulate it this way.
+
+Chirag Patel   40:58
+Igm.
+Source integrate platform export, Sprinkler post report, T.K. Sprinkler is a platform, but like data export, data input, raw data we are receiving, then connector agent, in short, had does reports, metadata reporting, EOI second, like AI.
+
+Pushp Jain   41:10
+Hey, Exam.
+We are receiving raw data.
+
+Chirag Patel   41:23
+Intervention here.
+
+Pushp Jain   41:23
+How, how, how an AI and AI can do this? OK.
+
+Chirag Patel   41:26
+Are you going to data owner confirms the sources, reporting windows and access right now? Also, like sometime we get the data through channels, channel like cloud, yeah, for quick access right from where we we have to download extract.
+
+Pushp Jain   41:28
+Datta owner comes.
+Yes.
+And and I think this this might be already happening. We may not need even AI Generative AI, right? connector code, but it will be always available there, right? OK.
+
+Chirag Patel   41:48
+Ha ha, yeah, ha ha ha ha, you know.
+Oh.
+Exactly, exactly. Traditional method may be I don't think as of now it's happening.
+
+Pushp Jain   42:03
+MMM.
+Happening, correct, correct, correct, right? So, probably we'll say it's already probably happening, or customer might have a solution from the partner product, right?
+
+Chirag Patel   42:12
+Ha ha.
+Ha ha, ha ha, exit, exit.
+
+Pushp Jain   42:17
+Then the next is profiling overview. That is manual step.
+
+Chirag Patel   42:18
+Profiling and overview, and overview, automata, ha ha, Automatic profiling, raw counts, data types, conversion, overlaps, part two, fully insert part one, and then writes a plain language coverage, sorry, coverage overlaps between degree files, like inputs, we are just...
+
+Pushp Jain   42:28
+Coverage, not conversion coverage.
+
+Chirag Patel   42:38
+Validating the inputs, checking, whatever we have expected is correct or not, and less flagged.
+
+Pushp Jain   42:43
+Yeah, yeah, yeah, here is a question.
+
+Chirag Patel   42:46
+Obviously, obviously, data receiving, then data validation, data review, data checks, we cannot assume whatever data has come is correct, specs specifications that we defined with client.
+
+Pushp Jain   42:49
+Okay.
+Thank you.
+
+Chirag Patel   43:08
+Key data, this number of variables I should have in the data type C, ohh sorry, sub coach.
+
+Pushp Jain   43:08
+Yes.
+I got it. So these many variables, Ravi, we need these many variables and are we receiving those many variables, right? Something like that, right? Okay.
+
+Chirag Patel   43:20
+Yeah, exactly, yes, yes, or values, or values should be making sense, checks.
+
+Pushp Jain   43:27
+Uh, wait, I, I think we will run, so go through step by step, profiling and overview, right? That means do we have all the columns available? OK.
+
+Chirag Patel   43:33
+Haha.
+Set of set of data available or not, second miss schema, semantic elements, column names, further checks column names, column names, case, suppose, numbers example.
+
+Pushp Jain   43:42
+Got it, correct.
+Further checker, correct?
+MMM.
+
+Chirag Patel   43:58
+For an example, data stewards approves, low confidence on new mappings, approved mappings are reused next time. Yeah, Gallic.
+
+Pushp Jain   44:07
+Hello, your data steward review schema understanding human in the loop step, human in the or output output is source file source field dictionary map to the vocabulary.
+
+Chirag Patel   44:08
+MMM.
+Okay, data steward, okay, okay.
+Okay.
+Okay.
+
+Pushp Jain   44:21
+See, this 4th column is output. So let's say if you have an agent, what will be the output? It will be a registered raw data sets. Then you will have a data profile report. Then you will have a source field dictionary, any source that dictionary map to the vocabulary.
+
+Chirag Patel   44:26
+MMM.
+MMM.
+Concert it, I ha ha ha ha ha map to the vocabulary that we have created.
+
+Pushp Jain   44:39
+So, so let's say if you have already defined some initial...
+
+Chirag Patel   44:44
+Ha ha, see ya, see ya, see ya.
+
+Pushp Jain   44:45
+Schema profiling review, so that is more like a vocabulary which we are defining because this is the data we need, right?
+
+Chirag Patel   44:49
+Kargudri.
+Yes, yes.
+MMM.
+
+Pushp Jain   44:56
+Okay, then, so, yeah, we have a larger part right there.
+
+Chirag Patel   44:58
+Harmonization.
+Harmonization, harmonization, quality checks, huh, duplicate detection, identify.
+
+Pushp Jain   45:07
+The team point actually, team point actually, team point actually metadata, you know, columns are related, are we getting the good quality data right? Not the not the metadata, but this thing right? Duplication unique.
+
+Chirag Patel   45:19
+MMM.
+Quality, yes, yes, yes.
+Yes.
+
+Pushp Jain   45:29
+Post key missing versus zeros, unsupported time zone matrix definition, so and so forth, right?
+
+Chirag Patel   45:30
+Ha ha.
+
+Pushp Jain   45:35
+A rule engine plus ML handle duplicate detection, identity matching, and LLM proposes cleaning rules and explains what it changes, so probably AI right, and maybe some good sense you might have already some scripts available, right?
+
+Chirag Patel   45:44
+Right.
+MMM.
+Lego.
+We can define checkpoints or check rules here, based on the data and based on our experience increases, checkpoints update because checklist, so there are number of checklist.
+
+Pushp Jain   46:01
+Ai.
+
+Chirag Patel   46:14
+Checkpoints available in the checklist media data project check checklist checkpoints are same, but we will have to perform it for each project we can define checkpoints.
+Column variables.
+
+Pushp Jain   46:36
+HAM.
+Parul check, Parul check.
+Seriously, the scripts, the scripts.
+
+Chirag Patel   46:47
+Nay, but, but script, but script, what are the logical checks, naming convention, data, naming convention, 1st letter is capital, second is format, but...
+
+Pushp Jain   47:04
+But, but, but with the scripting, we can define rules, taxonomies, and...
+
+Chirag Patel   47:07
+Exactly, scripting, later stage, we standardize the format of the data, and then it was helping to like automate checks, automate, but...
+
+Pushp Jain   47:16
+Ha ha ha!
+HAM.
+Yeah, it's a it's a but actually taxonomy, they call it like marketing taxonomy, where you know that are coming from different sources may have different terminologies for the same same piece of information which should come in a common language, right?
+
+Chirag Patel   47:29
+Car.
+So, is CCO?
+Right, right, gradually improve starting with incorporate that is but human intervention is required initially system set or sub coach we know case of everything is coming in standard format or standard way.
+
+Pushp Jain   47:41
+OK.
+
+Chirag Patel   47:56
+Then, it's fine, we can rely on AI, but till initial.
+
+Pushp Jain   47:58
+Okay.
+Okay, okay, take care.
+So this is something again, your data check, then then comes your factory engineering, OK?
+
+Chirag Patel   48:08
+MMM Factory.
+Hi, it's my guy asking me another extract pictures.
+
+Pushp Jain   48:11
+This is a, this is a factor, factor harvesting.
+
+Chirag Patel   48:16
+Action topic, tone language, reuse content, mark it is the topic list, samples and classifies labels for accuracy.
+Is called to the element.
+Your coffee.
+
+Pushp Jain   48:36
+Uh huh, the end of the day, you, you, you, you, you factor some uh discover right up.
+
+Chirag Patel   48:38
+It's good.
+Calculator bus for you.
+KPA definition.
+MMM.
+
+Pushp Jain   48:58
+Analytics lead approves the formulas, denominators, and priority. Of course, it's basically, you know, deriving. You define the KPI. This is one of the KPI, and this will be the formula to calculate it, right? Or formula approve, you are using the right formula, right?
+
+Chirag Patel   49:03
+It.
+MMM.
+Right, right, right, or we'll need to keep checking every time KPIs generate define a randomly check formulas were correct or numbers be correct, but if new KPIs are getting added.
+
+Pushp Jain   49:36
+Ha.
+
+Chirag Patel   49:38
+If you're not going with, if you're going with AI, I'm going back just a second hand of checks Python that can prove calculation formula, but it is calculating correctly.
+
+Pushp Jain   49:57
+Correctly, got it. So, Amari Kolkata testing basically right? KPI calculator.
+
+Chirag Patel   49:58
+You get rounding.
+Rounding number rounding, 5 digits, numbers will be in digits as well, so the five digits round of number 3 digits, 4 digit number change.
+
+Pushp Jain   50:10
+MMM.
+MMM.
+
+Chirag Patel   50:21
+In KPI, we can define rule as well, 5 digit, whatever.
+
+Pushp Jain   50:27
+MMM.
+Is.
+
+Chirag Patel   50:30
+Pay, this is also fine.
+
+Pushp Jain   50:31
+And so, and I'm assuming this is mostly not happening dynamically on the fly. This will be a kind of initial onboard setting up setup. OK.
+
+Chirag Patel   50:42
+Huh, they could dynamically whenever uh, KPI changes, or...
+
+Pushp Jain   50:48
+But KPI will KPI will change if there are new factors coming in play and new variables are adding otherwise why you will have right? Which means which means you are adding a new source.
+
+Chirag Patel   50:54
+Ha ha, wait, wait, there are, there are two things, there are, there, there are two.
+Yeah, but there are two things here. Okay, let's say all inputs remain same, raw input, right? Raw data, that that remains same, right? And KPIs will remain same, but in case high basis on hypothesis, if assuming there is...
+
+Pushp Jain   51:05
+MMM.
+MMM.
+
+Chirag Patel   51:19
+No, there is no relevant KPI available in the data set with the current set of inputs, so hypothesis hypothesis error there, right? We can see permutation combination, as of now, we are believing permutation combination.
+
+Pushp Jain   51:27
+MMM.
+Okay, okay.
+Start Vidya.
+
+Chirag Patel   51:42
+It has defined KPIs, but there are chances some percent KPIs now weird, or variable change definitely raw data change, obviously we'll have to rework on how we will need to rework on that, yeah.
+
+Pushp Jain   51:45
+Yes, thank you.
+Right.
+APIs.
+So, this may be this may be cyclical in fashion for the improvement till it gets stabilized up to a certain extent, right? Which is OK, and the 7th step is hypothesis generation. OK.
+
+Chirag Patel   52:04
+Yes.
+Yes, yes, yes, yes.
+Yes, ohh.
+
+Pushp Jain   52:12
+So, Generative Ai combine factors and KPIs to suggest hypothesis. It adds known industry learnings and past enterprise learnings and flag duplicates. So, already known well known hypothesis.
+
+Chirag Patel   52:27
+It does a learning score. What it will do, just a number of KPIs and data we have, it would generate with permutation combination using this couple of variables or couple of KPIs, we can derive this learning. This learning can be helpful for...
+
+Pushp Jain   52:31
+Got it.
+
+Chirag Patel   52:47
+Hypothesis suggest hypothesis you can run if you.
+Are expecting this kind of question like business objective query from the client, so yeah, I think defined here knowledge based on that hypothesis on data or I think data set.
+
+Pushp Jain   53:00
+MMM.
+MMM.
+
+Chirag Patel   53:15
+Wahoo Abbey.
+
+Pushp Jain   53:17
+OK, and then last.
+
+Chirag Patel   53:18
+For marketers and analytics.
+Hobby hypothesis testing now hypothesis testing right to validate.
+
+Pushp Jain   53:21
+Haha.
+MMM.
+
+Chirag Patel   53:29
+Agent recommended the SQL test, ha, Malap, statistical test.
+
+Pushp Jain   53:31
+Text Run karne se pele.
+
+Chirag Patel   53:34
+Statistical test for hypothesis.
+
+Pushp Jain   53:37
+Ah, what kind of a statistical test you have to run for the hypothesis validation, right?
+
+Chirag Patel   53:42
+Yes, yes, yes, you validation, Kilia.
+
+Pushp Jain   53:45
+Haha, correct, correct, correct. So, are they are they do we need three different agents or three different modules to do this, or can this be done by one single agent? My question is that...
+
+Chirag Patel   53:46
+This is important.
+Single, single, single, ha ha ha.
+Ha ha ha, see, we know the source of data, right? Second thing automated auto profile spec define data.
+Update R.I. though, we can also check once it is arrived on our server here for our system, we can immediately check back with these specs.
+
+Pushp Jain   54:22
+And.
+
+PROSENJIT MONDAL   54:29
+Please, one question: Spec. What do you mean by spec? No, like...
+
+Chirag Patel   54:33
+specification, specification data types, raw counts, coverage, overlaps between data types, specification, specification would be like, we can define the specification form.
+Right, all the minute detail we will be mentioning, and we will get the approval with the client. These all things are expectation right, otherwise.
+
+Pushp Jain   54:54
+Okay.
+Correct.
+Correct, correct, correct, correct, Kriyesh.
+It's a it's a it's a business business. It's a.
+
+PROSENJIT MONDAL   55:08
+But, but okay, but...
+
+Pushp Jain   55:12
+How are they gonna person? See, let's say even agent to confirm karna hai ki tumhare pass ye profiles hai correct or ye available. Now, let's say human reviewer come and review, but against what it will review? See, let's say, let's say TCS goes into engagement with...
+
+Chirag Patel   55:13
+Sorry?
+
+Pushp Jain   55:31
+Let's say Walmart, for example, right now. Initially, Walmart defines that, okay, we will be giving you the information from these many sources, so let's say some initial due diligence happen between TCS marketing company or TCS account marketing, let's say right now.
+Then, will say we will make you available data available from our sales force, we will make you data available from our CRM or sales data, CRM data, and right or marketing campaign system, campaign management system, customer data system.
+So that discussion and agreement should happen. OK, if I have to give you the analytics to be done, our agent have to do the analytics on this data. We are supposed to receive these 100 fields of the data, 100 variable data, right?
+
+Chirag Patel   56:25
+Exit.
+
+Pushp Jain   56:26
+OK, that will be an agreement available, but when we integrate into their systems and we get that data, that's where whoever is the human reviewer has to look into that document, that agreement, that OK, are we receiving those data which were mentioned earlier as a human-to-human agreement, otherwise...
+
+PROSENJIT MONDAL   56:42
+Okay.
+So, mostly it's on a external connectivity-wise, right? So, are what about the things we should receive or not? Are you receiving or not in a desired format?
+
+Pushp Jain   56:51
+Receiving or not receiving exactly other.
+
+Chirag Patel   56:52
+Yes, yes, yes, so we contract type form in terms of these all things we would be expecting, like a kick off call, we can share that form, these all we can explain as well, details, which are the like mandatory to be aligned.
+
+Pushp Jain   56:56
+Contact, correct.
+
+Chirag Patel   57:12
+Between you and us, that these all information we will be receiving from your end and set of locations related and study related to this learning engine specific requirement information.
+Is already there, so in case they want, maybe we could check and then we can find it over there, yeah, already alignment as well as specs, specifications related to study related to data, related to deliverable, related to business problem.
+Which should be aligned from start as any key the later stage when we are running some iteration and that time we figure out information exactly.
+
+Pushp Jain   58:02
+Yeah, tiny, correct, correct, correct, correct, so.
+
+Chirag Patel   58:07
+Wake has a hotel.
+
+Pushp Jain   58:10
+So, three steps to make single step may convert, okay?
+
+Chirag Patel   58:10
+Parul.
+
+Pushp Jain   58:16
+Yeah, already available, Raja, we don't have to do anything, and steps at two and three, this is where data validation happens up to a certain extent, right?
+
+Chirag Patel   58:24
+Yeah, or yeah, we can keep this three-step as well, but for execution perspective only, but one step can then a further three-step just for what all things will be covered.
+
+Pushp Jain   58:35
+Exactly, exactly, exactly, exactly.
+So, see, see, from the simplification of expression, for the sake of simplification of expression, we can keep them three, one single step, maybe, like, you know, how that, you know, data profiling and it's...
+
+Chirag Patel   58:44
+HAM.
+Yes.
+Data sourcing, data sourcing, yeah, data sourcing and profiling.
+
+Pushp Jain   58:56
+Yeah, data sourcing and profiling, right? Data sourcing, profiling, and semantic mapping.
+I could get accepted.
+
+Chirag Patel   59:02
+Ha ha, exactly.
+
+Pushp Jain   59:06
+Ticket now this becomes one single step or three a charge steps to separate data validation of a factor engineering KPI definition hypothesis generation test specific hypothesis generate test.
+
+Chirag Patel   59:13
+Huh, you can run.
+Name, it's hypothesis different, add users consumes has more conversion rate than PSI users, right? So, this is hypothesis, right? This is just a hypothesis, but...
+
+Pushp Jain   59:38
+MMM.
+
+Chirag Patel   59:44
+Learning, but learning, learning when we will consider this as a learning once this hypothesis is tested and validated through statistical method and causal model.
+
+Pushp Jain   59:46
+MMM.
+MMM.
+
+Chirag Patel   1:00:05
+Okay, add users has more conversion than PSI users. This is 1 hypothesis that AI generated hypothesis not validated possibility, so already now test test run right.
+
+Pushp Jain   1:00:14
+MMM, yes, yes, yes, yes.
+
+Chirag Patel   1:00:24
+So, this is what this test specification and test controls test, just a chi-square test, logistical regression, test to promotion, test model will decide and propose right then we will, once we click on that run.
+
+Pushp Jain   1:00:24
+MMM.
+MMM.
+
+Chirag Patel   1:00:43
+To run data set, run raw data KPI is already relevant here.
+
+Pushp Jain   1:00:50
+In fact, in in fact, in fact, our data set will run, test specification should also probably cover what kind of data set it need, right?
+
+Chirag Patel   1:00:58
+And number of observations are not sufficient, and I think we have kept the option that we can decide.
+
+Pushp Jain   1:00:59
+Hello.
+MMM.
+Thank you.
+
+Chirag Patel   1:01:16
+Based on that, we can decide team hypothesis run, if it all or significant insignificant recheck.
+
+Pushp Jain   1:01:21
+But okay, okay.
+MMM.
+Got it, got it, got it, got it. Thank you. And let me see architecture diagram improved. So based on our morning's discussion, I thought I'll put it this way and system system visualize right?
+
+Chirag Patel   1:01:32
+The.
+MMM.
+Yes, yes, yes, you say, yeah.
+
+Pushp Jain   1:01:52
+Right, and and system transform, so this is probably giving a glimpse, and Prosenjit, this was for you also, right? You may explain transformation, this is what was I was having in my mind.
+
+PROSENJIT MONDAL   1:02:11
+A document.
+
+Pushp Jain   1:02:15
+Yeah, this is work in progress. I have some more thoughts around it, so that Devang can have sense of we are making some progress in direction, but final outcome, you have to also think through, try to do something, and you know, put that put in a more.
+Explainable way, so we'll get 3 hours of time though. I'll probably question about grouping. How those hypothesis were probably get grouped? What was the criteria? Because that is probably important. OK, data set.
+
+PROSENJIT MONDAL   1:02:50
+That you can say.
+
+Chirag Patel   1:02:51
+Hmm, huh, huh, number of the data sets in a data business hypothesis proposed key, just say data set one right hypothesis probable hypothesis.
+
+Pushp Jain   1:02:53
+MMM.
+Uh, Sarvesh.
+MMM.
+
+Chirag Patel   1:03:09
+Just say just a total 40 hypothesis example based on our KPI data 40 hypothesis hypothesis.
+
+Pushp Jain   1:03:13
+MMM.
+MMM.
+
+Chirag Patel   1:03:29
+One 50 variable total, including derived factor and raw data, suppose 150 variable, main database, suppose 40 variable you may use for set of hypothesis, total 40 hypothesis, 10 hypothesis, Charlie's variable, right?
+
+Pushp Jain   1:03:37
+MMM.
+MMM.
+MMM.
+
+Chirag Patel   1:03:48
+60 variables 60 variables data set to data set one was.
+
+Pushp Jain   1:03:54
+But both determine Kargudri is this hypothesis is set 40 variables, 40 concept variable criteria.
+
+Chirag Patel   1:04:02
+Hey, why do why do AI?
+
+Pushp Jain   1:04:05
+But, but, but, but, but, but, but, yeah.
+
+Chirag Patel   1:04:13
+But like it would be too complex hypothesis complex. I don't think 100% accurate here.
+
+Pushp Jain   1:04:19
+Complex with Jajoo.
+I.
+
+Chirag Patel   1:04:32
+We can get it validated, but we propose grouping 150 grouping hypothesis grouping versus your data set sub data set sets grouping model 150 variable data set relevant data.
+
+Pushp Jain   1:04:38
+Grouping, yeah, correct, correct.
+MMM.
+
+Chirag Patel   1:04:52
+If you want to edit anything in into the data, data set one, two, three.
+
+Pushp Jain   1:05:00
+Which is fine, which is fine. Editing all apart. See black box reasoning based on what underlying reasoning it arrived on that these hypothesis are grouped together and these are the columns and of course both columns it is more like a derived right KPI grouping.
+
+PROSENJIT MONDAL   1:05:21
+So suppose like you have already created your KPI factory and then there is another one, right? Like, like.
+There are two things, right? A factor.
+
+Pushp Jain   1:05:32
+dictionary and KPI dictionary.
+
+PROSENJIT MONDAL   1:05:36
+Huh, ticket factory engineering and KPI engineering, right? So, based on that, and also, so now your two things are ready, right? So, we are not going deep and okay, how that is going to be created or calculated and all this thing, and based on that, your hypothesis list is going to be created, right? So, once your hypothesis is going to be created and all, so there will be a base, right? So, either either it will be taking a base on a...
+
+Pushp Jain   1:05:48
+Okay, okay.
+Sorry.
+
+PROSENJIT MONDAL   1:06:00
+or the KPA. It can actually take the both or it could be only factors, right? And then one suppose like so we have created 10 hypothesis and also where maybe like 4-5 hypothesis and all, like the factors are actually common, right? So then, so whatever.
+be the things and all. So those five factors, right? So which is actually common. So based on that, we can do some groupings or maybe we can create the data set one and all. So OK, these are the things actually getting used for these five hypotheses and all. So maybe we can actually group them all together and we can create a data set one.
+
+Pushp Jain   1:06:38
+Ah, I got it, but problem application for visual data harmonization. View columns, none of the column is the raw factor here.
+
+PROSENJIT MONDAL   1:06:53
+MMM.
+
+Pushp Jain   1:06:57
+OK, now to raw factors, add test group. OK, then number of ads seem PCK, then ads ads by day and ads by hour. None of the column is talking about that, so I don't think we are in this.
+
+PROSENJIT MONDAL   1:07:14
+But, but, so then that's what I'm saying, right? So, basically, factors, yeah, like conversions, then...
+
+Pushp Jain   1:07:25
+Yeah, only say factors of KPI's calculation, that's correct. OK, but point is, how will you determine these are the columns or these are the variables you have to calculate? OK.
+
+PROSENJIT MONDAL   1:07:40
+MMM.
+
+Pushp Jain   1:07:41
+There is some some commonality between your factors and KPIs which has helped you group these 11 hypothesis. OK, I'm agreeing with that, but based on this group itself, how you arrived on this particular columns?
+You got my point now? How are you grouping this? This requires some, some, some kind of intelligence, no? If you can see the value correct?
+
+PROSENJIT MONDAL   1:08:08
+I told.
+
+Chirag Patel   1:08:08
+MMM, right.
+Agree, agree. I will have to check frequency method stats classify groups data frequency group you can create randomly but that we will need to decide.
+
+PROSENJIT MONDAL   1:08:15
+I'll be even in.
+
+Pushp Jain   1:08:23
+MMM.
+Ha ha ha ha ha, good.
+
+Chirag Patel   1:08:38
+One to five, 5 to 10, 10 to 15, 15 to 20, maximum interval, so that we can cover maximum of variation in the data, user grouping, we discussed one to 5, 5 to 10.
+
+Pushp Jain   1:08:46
+Yeah.
+MMM.
+Hmm, MMM, whatever.
+
+Chirag Patel   1:09:11
+But that we need to check underline reason that we need to validate, but variation similarly different data.
+
+Pushp Jain   1:09:13
+And...
+Hey.
+MMM.
+No, no, I agree. I agree. The point was, and can we convert into some kind of heuristics? OK, otherwise, dataset, that's a still big question. We'll think on it. OK, we'll find out. But dataset preparation and assumption, your dataset preparation probably can also be driven by your test specifications.
+
+Chirag Patel   1:09:30
+Huh.
+Ha.
+HAM.
+
+Pushp Jain   1:09:50
+You have a N number of hypothesis for every hypothesis you define, but what are your test specification? Probably test specification, it will indicate I need this kind of data to be available, right? And...
+
+Chirag Patel   1:09:51
+Ha ha ha ha ha.
+MMM.
+
+PROSENJIT MONDAL   1:10:01
+Hey, but then to push like, so now so discussion.
+
+Chirag Patel   1:10:04
+Lily.
+No, no, no, can I test hypothesis, test hypothesis validate, right? The hypothesis will link to your business problem, right? So, hypothesis data hypothesis possible AI.
+
+Pushp Jain   1:10:27
+Bubaniga, Bubaniga, correct, correct, correct, correct.
+
+Chirag Patel   1:10:28
+Right, right, or hypothesis test test specification.
+
+Pushp Jain   1:10:34
+Test statistical model run, and that will drive probably, and that will drive your data set structure, correct?
+
+Chirag Patel   1:10:41
+Ha, ha, ha, ha, custom business question type X hypothesis or hypothesis input, but define already data hypothesis already proposed.
+
+Pushp Jain   1:10:51
+What, what hating, man? MMM.
+MMM.
+Got it, got it, got it, got it, got it. Yeah.
+
+Chirag Patel   1:11:05
+No, no, I think percentage this is aligned, right?
+
+PROSENJIT MONDAL   1:11:10
+Thank you.
+
+Chirag Patel   1:11:11
+Yeah, out-of-the-box, we'll have to check again.
+
+Pushp Jain   1:11:16
+Mira, mira, mira assumption: hypothesis generation will be so exhaustive, it will be very difficult for any human to, based on a given N number of variables, identify a completely new question which AI has missed. OK, but that's an assumption. That's an assumption we have to OK.
+
+Chirag Patel   1:11:26
+Ha ha.
+Assumption, ha ha ha ha, but we can 5% ninety-five percent confidence, 5%, and I and that will improve once we have more number of data.
+
+Pushp Jain   1:11:39
+Ah, which is fine, which is fine, which is fine, correct, which is fine.
+Correct, correct, correct, correct, correct. Let's see, even if I provision a system, we might see some gaps. You may go and look into and improve your dictionary itself, right? Maybe again end up with the factor engineering.
+Hypothesis, formulation, test specification. Let's say, and then that is the so that will be an evolving part, right? But not that dynamically evolved. It will always be planned.
+Correctly, data source system and customer will inform you, otherwise, how your system will recognize new data is coming in and we have to process that as well, right? Well, Vivek.
+
+Chirag Patel   1:12:35
+MMM.
+Ha ha ha, agree, agree, every project will have different story.
+
+Pushp Jain   1:12:44
+Correct, correct, right.
+Definitely story, yeah, exactly, exactly. You know, let me try capturing this. OK, this story, I just want to quickly validate it is making sense or not. If it is making sense, let me capture it in some form and then we'll proceed on this. OK.
+
+Chirag Patel   1:12:49
+MMM.
+Sure, sure, sure. Jindal.
+
+Pushp Jain   1:13:02
+But hypothesis, I'm just working how things will happen in the real system up to part probably, right?
+
+Chirag Patel   1:13:08
+Haha.
+How about a maximum time harmonization, Dadhiya, hypothesis lab may will need some extra, yeah, but...
+
+Pushp Jain   1:13:17
+Good, good.
+So, hypothesis is more like computers and intensive, right? Correct. Let's see. OK.
+
+Chirag Patel   1:13:25
+Huh, but ha ha, exactly, exactly.
+
+Pushp Jain   1:13:33
+OK, so thank you guys, and so that we can discuss with Devang also on this one.
+
+Chirag Patel   1:13:33
+Thanks, yeah, yeah, thank you.
+Yep, yep, yep, yep, sure. Thank you, yeah, thank you, thank you.
+
+PROSENJIT MONDAL   1:13:40
+Okay, okay, bye. Thank you.
+
+Pushp Jain   1:13:41
+Okay, goodbye. Thank you. Thank you.
+
+PROSENJIT MONDAL stopped transcription
