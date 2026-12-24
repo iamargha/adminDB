@@ -616,6 +616,284 @@ button.src-tile.mdl{cursor:pointer}
 .cx-map{border-left:3px solid #b45309;padding-left:12px}
 .cause-line{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 2px;padding:8px 10px;border:1px dashed #d9b48a;border-radius:8px;background:rgba(180,83,9,.05)}
 @media (prefers-color-scheme:dark){.cause-line{background:rgba(180,83,9,.12);border-color:#7a4a12}}
+
+/* ===== Industry & enterprise knowledge ===== */
+:root{--kb:#0e7490;--kb-soft:#e4f4f8;--kb-line:#a9d9e5;--kb-ent:#4d7c0f;--kb-ent-soft:#eef6e2}
+.badge.kb{background:var(--kb-soft);color:var(--kb)}
+.kb-strip{display:flex;gap:22px;align-items:center;flex-wrap:wrap;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:var(--shadow);margin-bottom:16px}
+.kb-strip .evn{font-size:13px;color:var(--ink2)}.kb-strip .evn b{font-size:19px;color:var(--ink);margin-right:5px}.kb-strip .grow{flex:1}
+.kb-group+.kb-group{margin-top:20px}
+.kb-gh{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}.kb-gh h3{font-size:14.5px}
+.kb-dot{width:10px;height:10px;border-radius:3px;display:inline-block}
+.kbsrc.connected{border-color:var(--kb-line);background:linear-gradient(180deg,#fff,#f4fbfd)}
+.kbsrc.paused{background:#fafafa}.kbsrc.paused .conn-ico{opacity:.55}
+.kbsrc .conn-foot{flex-wrap:wrap}.kbsrc .conn-foot .actions{gap:6px}
+.ktags{display:flex;flex-wrap:wrap;gap:5px}
+.ktag{display:inline-flex;align-items:center;font-size:11.5px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink2);white-space:nowrap}
+button.ktag{cursor:pointer;font-family:inherit}button.ktag:hover{border-color:var(--kb);color:var(--kb)}button.ktag:focus-visible{outline:2px solid var(--kb);outline-offset:1px}
+.ktag.k-type.industry{background:var(--kb-soft);border-color:var(--kb-line);color:var(--kb);font-weight:600}
+.ktag.k-type.enterprise{background:var(--kb-ent-soft);border-color:#c7dfa5;color:var(--kb-ent);font-weight:600}
+.ktag.k-topic{background:var(--accent-soft);border-color:#c9d4fb;color:var(--accent)}
+.ktag.k-platform{background:#f4f5f9}
+.ktag.k-area{border-style:dashed}
+.ktag.k-source{color:var(--ink)}
+.ktag.k-stance.ok,.ktag.k-status.ok{background:var(--ok-soft);border-color:#a9dcbf;color:var(--ok)}
+.ktag.k-stance.warn{background:var(--warn-soft);border-color:#efd099;color:var(--warn)}
+.ktag.k-stance.bad,.ktag.k-status.bad{background:var(--bad-soft);border-color:#f1b9b3;color:var(--bad)}
+.ktag.k-status.accent{background:var(--accent-soft);border-color:#c9d4fb;color:var(--accent)}
+.ktag.k-status.neutral{background:var(--line2);color:var(--ink2)}
+/* Hypothesis Lab: what to test against */
+.evpick{display:grid;grid-template-columns:auto 1fr 1fr;gap:10px;align-items:stretch;margin-bottom:14px}
+.evpick-l{font-weight:700;font-size:13px;color:var(--ink2);align-self:center;padding-right:4px}
+.evopt{display:flex;gap:12px;align-items:flex-start;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:12px 14px;cursor:pointer;font:inherit;color:inherit}
+.evopt:hover{border-color:#b7c3ef}.evopt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.evo-ico{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-size:17px;background:var(--line2);flex:none}
+.evopt b{display:block;font-size:14px}.evopt small{display:block;font-size:12.5px;color:var(--ink2);margin-top:2px;line-height:1.45}
+.evopt.sel{border-color:var(--accent);background:var(--accent-soft)}.evopt.sel .evo-ico{background:#fff}
+.evopt.kb.sel{border-color:var(--kb);background:var(--kb-soft)}.evopt.kb.sel b{color:var(--kb)}
+@media(max-width:820px){.evpick{grid-template-columns:1fr}}
+/* comparison with a data test */
+.kbx{border:1.5px solid var(--kb-line);border-radius:12px;background:#fff;overflow:hidden}
+.kbx-head{display:flex;gap:12px;align-items:center;padding:12px 14px;background:var(--kb-soft);color:var(--kb)}
+.kbx-head b{font-size:14px}.kbx-head small{display:block;font-weight:500;color:var(--ink2);font-size:12.5px}
+.kbx-ico{width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.kbx-row{padding:12px 14px;border-top:1px solid var(--line2);display:flex;flex-direction:column;gap:10px}
+.kbx-cmp{display:grid;grid-template-columns:1fr 34px 1fr;gap:8px;align-items:stretch}
+.kbx-side{border:1px solid var(--line2);border-radius:10px;padding:9px 12px;background:#fafbfd;display:flex;flex-direction:column;gap:3px;min-width:0}
+.kbx-side b{font-size:13.5px;font-weight:600;line-height:1.4}.kbx-side small{font-size:12px;color:var(--ink2)}
+.kbx-lab{font-size:11.5px;font-weight:700;color:var(--muted)}
+.kbx-vs{display:grid;place-items:center;font-size:20px;font-weight:800;color:var(--muted)}
+.kbx-vs.ok{color:var(--ok)}.kbx-vs.bad{color:var(--bad)}.kbx-vs.accent{color:var(--accent)}
+.kbx-msg{font-size:13px;padding:8px 12px;border-radius:9px;line-height:1.5}
+.kbx-msg.ok{background:var(--ok-soft);color:#0a5a33}.kbx-msg.bad{background:var(--bad-soft);color:#8a1c13}.kbx-msg.accent{background:var(--accent-soft);color:var(--accent-2)}.kbx-msg.neutral{background:var(--line2);color:var(--ink2)}
+.kbx-done{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.kbx-done .kbcheck{flex:1;min-width:240px}
+.kbnote{margin-top:14px}.kbnote-list{display:flex;flex-direction:column;gap:6px;padding:12px 14px}
+.kbnote-i{display:flex;gap:8px;align-items:center;flex-wrap:wrap;text-align:left;border:1px solid var(--line2);background:#fff;border-radius:9px;padding:7px 10px;cursor:pointer;font:inherit;font-size:13px;color:inherit}
+.kbnote-i:hover{border-color:var(--kb-line);background:#fafdfe}.kbnote-t{flex:1;min-width:180px}
+details.odet>summary .kbsum{font-size:11.5px}
+@media(max-width:820px){.kbx-cmp{grid-template-columns:1fr}.kbx-vs{display:none}}
+/* library */
+.kbcard{border-color:var(--kb-line)}.kbcard.overridden,.kbcard.rejected{background:#fcfcfd}.kbcard.overridden .lt,.kbcard.rejected .lt{color:var(--ink2)}
+.kbcard .kbst{font-size:13.5px;line-height:1.55;color:var(--ink2)}
+.kbmore>summary{cursor:pointer;font-size:12.5px;font-weight:600;color:var(--accent)}.kbmore[open]>summary{margin-bottom:8px}
+.kbcheck{font-size:12.5px;line-height:1.5;border-left:3px solid var(--ok);background:#f6fbf8;padding:7px 10px;border-radius:0 8px 8px 0}
+.kbcheck.bad{border-color:var(--bad);background:#fdf6f5}.kbcheck.neutral{border-color:#8a93ad;background:#f8f9fc}.kbcheck.accent{border-color:var(--accent);background:var(--accent-soft)}
+.kbhist{list-style:none;margin:0;padding:0;font-size:12px;color:var(--ink2)}.kbhist li{padding:3px 0;border-bottom:1px solid var(--line2)}.kbhist li:last-child{border:0}
+.kb-tagbar{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--ink2)}
+/* add a source */
+.kb-kinds{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.kb-kinds .ca-type.sel{border-color:var(--kb);background:var(--kb-soft)}.kb-kinds .ca-type.sel b{color:var(--kb)}
+.kb-fh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:16px 0 6px;flex-wrap:wrap}.kb-fh>div{flex:1;min-width:240px}
+.kb-paste{margin:4px 0 6px;font-size:12.5px}.kb-paste>summary{cursor:pointer;color:var(--accent);font-weight:600;margin-bottom:6px}
+.kb-rows{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.kb-row{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fafbfd;display:flex;flex-direction:column;gap:8px}
+.kb-row textarea{min-height:50px}
+.kb-row-s{display:grid;grid-template-columns:2.2fr 1.1fr 1fr 1fr 1fr auto;gap:6px}
+.kb-row-s select,.kb-row-s input{padding:6px 8px;font-size:12.5px}
+@media(max-width:820px){.kb-row-s{grid-template-columns:1fr 1fr}}
+.conn-grid>.card.kbsrc{margin-top:0}
+
+.conn-grid>.card.kbsrc{margin-top:0}
+.kbsrc.st-processed{background:#fbfbfd;border-color:var(--line)}.kbsrc.st-expired{background:#fdf8f7;border-color:#f1c4be}
+.kbsrc-valid{font-size:12.5px;color:var(--ink2)}.kbsrc-valid.warn{color:var(--warn);font-weight:600}.kbsrc-valid.bad{color:var(--bad);font-weight:600}
+.badge.pend{background:#fff4e0;color:#9a5a00}
+/* Hypothesis Lab: learning sources */
+.kbs-h{font-size:12.5px;font-weight:700;color:var(--ink2);margin:6px 0 8px}
+.kbsrow{display:grid;grid-template-columns:28px 1fr auto auto;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.kbsrow+.kbsrow{margin-top:8px}.kbsrow.st-processed{background:#fbfbfd}.kbsrow.st-expired{background:#fdf8f7}
+.kbsrow-t{min-width:0;display:flex;flex-direction:column;gap:2px}.kbsrow-t b{font-size:14px}.kbsrow-t small{font-size:12px;color:var(--ink2)}
+.kbsrow.flash{box-shadow:0 0 0 3px var(--kb-line)}
+.kbs-done{margin-top:12px}.kbs-done>summary{cursor:pointer;font-size:12.5px;font-weight:600;color:var(--ink2);margin-bottom:8px}
+.kbdir{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;font-size:11px;font-weight:800;flex:none}
+.kbdir.ok{background:var(--ok-soft);color:var(--ok)}.kbdir.bad{background:var(--bad-soft);color:var(--bad)}.kbdir.neutral{background:var(--line2);color:var(--ink2)}
+.kbdir.sm{width:18px;height:18px;font-size:9px;border-radius:5px;display:inline-grid;margin-right:6px;vertical-align:-3px}
+.kbfinds{display:flex;flex-direction:column;gap:6px}
+.kbf{display:grid;grid-template-columns:24px 1fr auto;gap:10px;align-items:start;padding:8px 10px;border:1px solid var(--line2);border-radius:10px;background:#fff}
+.kbf-t p{font-size:13.5px;line-height:1.45}.kbf-t small{color:var(--muted);font-size:12px}
+.kb-revlist{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.kbrr{display:grid;grid-template-columns:24px 1fr auto;gap:12px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.kbrr.approved{border-color:#a9dcbf;background:#fbfefc}.kbrr.rejected{opacity:.65}
+.kbrr-t{display:flex;flex-direction:column;gap:5px;min-width:0}.kbrr-t p{font-size:13.5px;line-height:1.45;font-weight:600}
+.kbrr-m{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.kbrr-a{display:flex;gap:6px;align-items:center}
+.ktag.k-direction.ok{background:var(--ok-soft);border-color:#a9dcbf;color:var(--ok)}.ktag.k-direction.bad{background:var(--bad-soft);border-color:#f1b9b3;color:var(--bad)}
+.ktag.k-region{background:#f6f0fd;border-color:#dccdf6;color:#5b3cc4}.ktag.k-format,.ktag.k-timing,.ktag.k-theme{background:#fff8ea;border-color:#efd9a8;color:#7a4f00}
+.kb-comb{margin-top:10px;border:1px dashed var(--kb-line);border-radius:10px;padding:10px 12px;background:#f7fcfd}
+.kb-comb>summary{cursor:pointer;font-weight:600;font-size:13px;color:var(--kb)}.kb-comb[open]>summary{margin-bottom:8px}
+.kb-comb.lib{padding:14px 16px;border-style:solid}
+.kbg{border:1px solid var(--line2);border-radius:10px;padding:10px 12px;background:#fff}.kbg+.kbg{margin-top:8px}.kbg.conflict{border-color:#f1b9b3}.kbg.varies{border-color:#efd099}
+.kbg-h{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:4px}.kbg p{font-size:13px;line-height:1.5;color:var(--ink2)}
+.kbg details>summary{cursor:pointer;font-size:12px;color:var(--accent);margin-top:4px}.kbg-l{margin:6px 0 0;padding-left:0;list-style:none;font-size:12.5px;line-height:1.6}
+/* supporting evidence in a data test */
+.kbx>.kbx-msg{margin:12px 14px 0}
+.kbx-list{display:flex;flex-direction:column;gap:6px;padding:10px 14px}
+.kbx-i{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:8px 10px;border:1px solid var(--line2);border-radius:9px}
+.kbx-i p{font-size:13.5px;line-height:1.45}.kbx-i small{font-size:12px;color:var(--ink2)}
+.kbx-sum{margin:0 14px 8px;font-size:13px;padding:8px 12px;background:#f8f9fc;border-radius:8px}
+.kbx-msg.warn{background:var(--warn-soft);color:#6b4100}
+.kbx-foot{padding:8px 14px;border-top:1px solid var(--line2);font-size:12px;color:var(--muted);background:#fafbfd}
+/* library categories */
+.lib-cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.libcat{display:flex;flex-direction:column;gap:2px;text-align:left;border:1.5px solid var(--line);border-top:4px solid var(--c);border-radius:12px;background:#fff;padding:12px 14px;cursor:pointer;font:inherit;color:inherit}
+.libcat:hover{border-color:#c5cbe0;border-top-color:var(--c)}.libcat.sel{background:#fafbff;box-shadow:0 0 0 2px var(--c) inset;border-color:var(--c)}
+.libcat-l{font-weight:700;font-size:13px;color:var(--ink2)}.libcat-v{font-size:26px;font-weight:800;color:var(--c);line-height:1.15}.libcat-v small{font-size:12.5px;font-weight:600;color:var(--muted)}
+.libcat-s{font-size:12px;color:var(--muted)}
+.kbcard.industry{border-top:3px solid var(--kb)}.kbcard.enterprise{border-top:3px solid var(--kb-ent)}.kbcard.expired{background:#fdfafa}
+@media(max-width:820px){.lib-cats{grid-template-columns:1fr 1fr}.kbsrow{grid-template-columns:28px 1fr}.kbsrow>.badge,.kbsrow>.btn{grid-column:2;justify-self:start}}
+/* upload form */
+.kb-valid{display:grid;grid-template-columns:200px 1fr;gap:12px;align-items:end;margin-top:12px;padding:12px;border:1px solid var(--kb-line);border-radius:10px;background:var(--kb-soft)}
+.kb-row-top{display:grid;grid-template-columns:1fr auto;gap:6px;align-items:start}
+.kb-row-s{display:grid;grid-template-columns:repeat(4,1fr) 1fr;gap:6px}.kb-row-h{display:grid;grid-template-columns:3fr 1fr;gap:6px}
+.kb-row-h select{padding:6px 8px;font-size:12.5px}
+@media(max-width:820px){.kb-valid,.kb-row-h{grid-template-columns:1fr}.kb-row-s{grid-template-columns:1fr 1fr}}
+/* Decisions tab */
+.di2{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:14px;align-items:start}
+.di2-main{display:flex;flex-direction:column;gap:14px;min-width:0}.di2-main>.card+.card,.di2-side>.card+.card{margin-top:0}
+.di2-side{display:flex;flex-direction:column;gap:14px;position:sticky;top:12px}
+.di2-init h3{margin:0}.di2-ih{display:flex;justify-content:space-between;gap:10px;margin-bottom:12px}
+.di2-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.4fr;gap:10px}
+.di2-qs{display:flex;flex-wrap:wrap;gap:6px}.di2-qs .chip{text-align:left}
+.di2 .di-chat{min-height:440px}
+.di2-empty{text-align:center;margin:auto;max-width:640px;padding:20px 10px}.di2-empty h2{margin:10px 0 4px}
+.di2-how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 12px;text-align:left}
+.di2-how div{border:1px solid var(--line2);border-radius:10px;padding:10px 12px;background:#fafbfd;display:flex;flex-direction:column;gap:3px}.di2-how b{font-size:13px}.di2-how span{font-size:12.5px;color:var(--ink2)}
+.di2-lib{font-size:13px;color:var(--ink2)}
+.di2-seg{display:flex}.di2-seg button{flex:1}
+.di2-ev{margin-top:12px}.di2-ev .di-row span{display:flex;align-items:center;gap:6px}.di2-ev .di-row.sub{padding-left:14px;font-size:12px;color:var(--ink2)}
+.di2-tips{margin:0;padding-left:18px;font-size:12.5px;color:var(--ink2);line-height:1.6}
+.di2-ans p+p{margin-top:8px}.di2-ans p{font-size:14px;line-height:1.6}.di2-ans .di-lead{font-size:15px}
+.badge.kb{background:var(--kb-soft);color:var(--kb)}
+@media(max-width:980px){.di2{grid-template-columns:1fr}.di2-side{position:static}.di2-grid{grid-template-columns:1fr 1fr}.di2-how{grid-template-columns:1fr}}
+/* Decision tab v14: single chat box, suggested questions, short answer + Detailed */
+.dc{max-width:860px;margin:0 auto;display:flex;flex-direction:column;min-height:calc(100vh - 230px)}
+.dc-thread{flex:1;display:flex;flex-direction:column;gap:18px;padding:4px 0 18px}
+.dc-hello{text-align:center;padding:40px 12px 18px}
+.dc-hello h2{font-size:24px;letter-spacing:-.015em;margin:0 0 8px}
+.dc-hello p{color:var(--ink2);max-width:560px;margin:0 auto;font-size:14.5px;line-height:1.6}
+.dc-sugg{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:22px}
+.dc-sugg.left{justify-content:flex-start;margin-top:0}
+.dc-s{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 13px;font-size:13.5px;color:var(--ink);cursor:pointer;text-align:left;line-height:1.35}
+.dc-s:hover{border-color:var(--accent);color:var(--accent-2);background:var(--accent-soft)}
+.dc-s:focus-visible,.dc-more:focus-visible,.dc-send:focus-visible,.dc-new:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.dc-q{align-self:flex-end;background:var(--accent);color:#fff;padding:10px 15px;border-radius:16px 16px 4px 16px;max-width:78%;font-size:14.5px;line-height:1.5}
+.dc-a{align-self:flex-start;max-width:92%;width:100%}
+.dc-ans{background:#fff;border:1px solid var(--line);border-radius:4px 16px 16px 16px;padding:16px 18px;box-shadow:var(--shadow)}
+.dc-short{font-size:15.5px;line-height:1.6;margin:0}
+.dc-meta{display:flex;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}
+.dc-sure{font-size:12.5px;color:var(--ink2);display:inline-flex;align-items:center;gap:6px}
+.dc-sure i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.dc-sure.hi i{background:var(--ok)}.dc-sure.md i{background:#d08a12}.dc-sure.lo i{background:var(--muted)}
+.dc-more{margin-left:auto;border:1px solid var(--line);background:#fafbfd;border-radius:8px;padding:5px 12px;font-size:13px;font-weight:600;color:var(--accent-2);cursor:pointer}
+.dc-more:hover{border-color:var(--accent)}
+.dc-detail{margin-top:14px;padding-top:14px;border-top:1px solid var(--line2)}
+.dc-detail[hidden]{display:none}
+.dc-detail h4{font-size:13.5px;margin:16px 0 6px;color:var(--ink)}
+.dc-detail h4:first-child{margin-top:0}
+.dc-detail p,.dc-detail li{font-size:14px;line-height:1.65;color:var(--ink2)}
+.dc-detail p{margin:0}.dc-detail ul{margin:0;padding-left:18px}.dc-detail li+li{margin-top:6px}
+.dc-src{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.dc-src .ibtn{margin-left:4px}
+.dc-note{background:var(--warn-soft);border-radius:8px;padding:10px 12px;color:#6b4200!important}
+.dc-follow{margin-top:10px}
+.dc-follow span{display:block;font-size:12.5px;color:var(--muted);margin:0 0 6px 2px}
+.dc-bar{position:sticky;bottom:0;background:linear-gradient(to bottom,rgba(245,246,250,0),var(--bg) 22px);padding:22px 0 14px}
+.dc-box{display:flex;align-items:flex-end;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 8px 8px 14px;box-shadow:0 2px 10px rgba(16,24,40,.06)}
+.dc-box:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.dc-box textarea{flex:1;border:0;outline:0;resize:none;min-height:0;height:34px;box-shadow:none;border-radius:0;font-size:15px;line-height:1.5;padding:6px 0;max-height:160px;background:transparent}
+.dc-send{border:0;background:var(--accent);color:#fff;border-radius:10px;padding:8px 16px;font-weight:600;cursor:pointer;font-size:14px}
+.dc-send:hover{background:var(--accent-2)}
+.dc-foot{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);margin-top:8px;padding:0 4px;gap:10px}
+.dc-new{border:0;background:none;color:var(--accent-2);cursor:pointer;font-size:12.5px;padding:0}
+@media(max-width:640px){.dc-q{max-width:90%}.dc-a{max-width:100%}.dc-hello h2{font-size:20px}.dc-more{margin-left:0}}
+/* v16: answer builder — evidence lanes merge into the summary */
+.dc-gen{margin:0 0 4px}
+.dc-genh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}.dc-genh b{font-size:13.5px}.dc-genh span{font-size:12.5px;color:var(--muted)}
+.dc-lanes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.dc-lane{border:1px solid var(--line);border-top:3px solid var(--lc);border-radius:9px;padding:8px 10px 10px;background:#fff;min-height:92px;transition:opacity .2s}
+.dc-lane .lt{font-size:12.5px;font-weight:700;color:var(--ink);display:flex;align-items:center;gap:6px}.dc-lane .lt i{width:8px;height:8px;border-radius:50%;background:var(--lc)}
+.dc-lane .ls{font-size:11.5px;color:var(--muted);margin:1px 0 7px}
+.dc-lane .lc{display:flex;flex-wrap:wrap;gap:4px}
+.dc-lane.off{background:#fafbfd;border-top-color:var(--line);border-style:dashed}.dc-lane.off .lt{color:var(--muted)}.dc-lane.off .lt i{background:var(--line)}
+.t-data{--lc:var(--accent);--lsoft:var(--accent-soft)}.t-causal{--lc:#6d3fd1;--lsoft:#f1ecfd}.t-industry{--lc:#0e7490;--lsoft:#e3f3f7}.t-enterprise{--lc:#4d7c0f;--lsoft:#edf5e1}
+.dc-chip{font-size:11.5px;font-weight:600;font-variant-numeric:tabular-nums;padding:2px 7px;border-radius:6px;background:var(--lsoft);color:var(--lc);border:1px solid transparent;transition:transform .15s,box-shadow .15s}
+.dc-chip.hl{border-color:var(--lc);box-shadow:0 0 0 3px var(--lsoft);transform:translateY(-1px)}
+.dc-gen.focus .dc-chip:not(.hl){opacity:.35}
+.dc-merge{display:block;width:100%;height:40px;overflow:visible}
+.dc-merge .p{fill:none;stroke:var(--lc);stroke-width:2;vector-effect:non-scaling-stroke;stroke-dasharray:1200;stroke-dashoffset:0}
+.dc-merge .p.off{stroke:var(--line);stroke-dasharray:3 4}
+.dc-hub{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 auto;width:max-content;max-width:100%;font-size:12.5px;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 14px}
+.dc-hub .pulse{width:9px;height:9px;border-radius:50%;background:conic-gradient(var(--accent) 0 25%,#6d3fd1 0 50%,#0e7490 0 75%,#4d7c0f 0)}
+.dc-gen.none .dc-hub .pulse{background:var(--line)}
+.dc-sum{margin:14px 0 0;font-size:15px;line-height:1.75;color:var(--ink)}
+.dc-sen{border-radius:4px;transition:background .15s}.dc-sen[data-ids]:not([data-ids=""]):hover{background:#f3f5fb}
+.dc-tag{font-style:normal;font-size:10.5px;font-weight:700;color:var(--lc);background:var(--lsoft);border-radius:5px;padding:1px 5px;margin-left:2px;vertical-align:1px;white-space:nowrap}
+.dc-id{font-style:normal;font-size:11px;font-weight:700;color:var(--ink2);background:var(--line2);border-radius:5px;padding:1px 6px;margin-right:2px}
+@media(prefers-reduced-motion:no-preference){
+ .dc-gen.anim .dc-lane,.dc-gen.anim .dc-chip,.dc-gen.anim .dc-hub,.dc-gen.anim .dc-sen{opacity:0}
+ .dc-gen.anim .dc-merge .p:not(.off){stroke-dashoffset:1200}.dc-gen.anim .dc-merge .p.off{opacity:0}
+ .dc-gen.in .dc-lane{animation:dcIn .3s ease-out forwards;animation-delay:calc(var(--i)*.14s)}
+ .dc-gen.in .dc-lane.off{animation-name:dcInOff}
+ .dc-gen.in .dc-chip{animation:dcPop .28s cubic-bezier(.3,1.5,.6,1) forwards;animation-delay:calc(.5s + var(--j)*.09s)}
+ .dc-gen.in .dc-merge .p:not(.off){animation:dcStroke .6s ease-in-out forwards;animation-delay:calc(1s + var(--i)*.12s)}
+ .dc-gen.in .dc-merge .p.off{animation:dcFade .3s forwards;animation-delay:1s}
+ .dc-gen.in .dc-hub{animation:dcIn .3s ease-out forwards,dcGlow 1s ease-out forwards;animation-delay:1.55s,1.7s}
+ .dc-gen.in .dc-hub .pulse{animation:dcSpin .9s linear 2;animation-delay:1.6s}
+ .dc-gen.in .dc-sen{animation:dcIn .35s ease-out forwards;animation-delay:calc(2.1s + var(--k)*.38s)}
+ @keyframes dcInOff{from{opacity:0}to{opacity:.75}}
+ @keyframes dcPop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+ @keyframes dcStroke{to{stroke-dashoffset:0}}
+ @keyframes dcGlow{0%{box-shadow:0 0 0 0 rgba(47,91,234,.35)}100%{box-shadow:0 0 0 10px rgba(47,91,234,0)}}
+ @keyframes dcSpin{to{transform:rotate(360deg)}}}
+.dc-lane.off{opacity:.75}
+@media(max-width:700px){.dc-lanes{grid-template-columns:1fr 1fr}.dc-merge{height:26px}.dc-lane{min-height:0}}
+/* v15: animated sources at the end of each answer */
+.dc-srcs{margin-top:16px;padding-top:14px;border-top:1px solid var(--line2)}
+.dc-srch{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.dc-srch b{font-size:13.5px}.dc-srch span{font-size:12.5px;color:var(--muted)}
+.dc-flow{display:grid;grid-template-columns:minmax(170px,230px) 56px 1fr;align-items:stretch;margin-top:10px}
+.dc-node{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff;display:flex;flex-direction:column;gap:3px;position:relative;align-self:start}
+.dc-node .t{font-size:11.5px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.dc-node .t i{width:9px;height:9px;border-radius:3px;display:inline-block}
+.dc-node .n{font-size:13.5px;font-weight:600;color:var(--ink);line-height:1.35}
+.dc-node .m{font-size:12px;color:var(--muted);line-height:1.4}
+.dc-node.t-data{border-color:#c9d6fb;background:var(--accent-soft)}.dc-node.t-data .t{color:var(--accent-2)}.dc-node.t-data .t i{background:var(--accent)}
+.dc-node.t-industry{border-color:#b6dde6;background:#eef8fa}.dc-node.t-industry .t{color:#0e7490}.dc-node.t-industry .t i{background:#0e7490}
+.dc-node.t-enterprise{border-color:#cfe0b4;background:#f3f8ec}.dc-node.t-enterprise .t{color:#4d7c0f}.dc-node.t-enterprise .t i{background:#4d7c0f}
+.dc-node.t-missing{border-style:dashed;background:#fafbfd}.dc-node.t-missing .t{color:var(--muted)}.dc-node.t-missing .t i{background:transparent;border:1.5px dashed var(--muted)}
+.dc-wire{position:relative;align-self:start;height:44px}
+.dc-wire:before{content:"";position:absolute;left:0;right:6px;top:21px;height:2px;background:var(--line);transform-origin:left;border-radius:2px}
+.dc-wire:after{content:"";position:absolute;right:0;top:17px;border:5px solid transparent;border-left:7px solid var(--line);border-right:0}
+.dc-wire .dot{position:absolute;top:17px;left:0;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);opacity:0}
+.dc-flow.t-industry .dc-wire .dot{background:#0e7490;box-shadow:0 0 0 4px #d6eef3}.dc-flow.t-enterprise .dc-wire .dot{background:#4d7c0f;box-shadow:0 0 0 4px #e3efd2}
+.dc-flow.t-missing .dc-wire:before{background:repeating-linear-gradient(90deg,var(--line) 0 5px,transparent 5px 9px)}
+.dc-infs{display:flex;flex-direction:column;gap:6px}
+.dc-inf{border:1px solid var(--line);border-left:3px solid var(--line);border-radius:8px;padding:8px 11px;background:#fff;font-size:13.5px;line-height:1.5;color:var(--ink)}
+.dc-inf .r{display:block;font-size:11.5px;font-weight:600;margin-bottom:2px;color:var(--muted)}
+.dc-inf.lead{border-left-color:var(--ok)}.dc-inf.lead .r{color:var(--ok)}
+.dc-inf.support{border-left-color:var(--accent)}.dc-inf.support .r{color:var(--accent-2)}
+.dc-inf.context{border-left-color:#0e7490}.dc-inf.context .r{color:#0e7490}
+.dc-inf.caution{border-left-color:#d08a12;background:var(--warn-soft)}.dc-inf.caution .r{color:#9a5a00}
+.dc-inf.dc-gapi{border-style:dashed;border-left-style:dashed;color:var(--ink2)}
+.dc-flow:hover .dc-node{box-shadow:0 0 0 3px rgba(47,91,234,.10)}.dc-flow:hover .dc-wire:before{background:var(--accent)}.dc-flow.t-industry:hover .dc-wire:before{background:#0e7490}.dc-flow.t-enterprise:hover .dc-wire:before{background:#4d7c0f}
+.dc-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin-top:12px}
+.dc-legend span{display:inline-flex;align-items:center;gap:5px}.dc-legend i{width:10px;height:3px;border-radius:2px;display:inline-block}
+@media(prefers-reduced-motion:no-preference){
+ .dc-srcs.anim .dc-node,.dc-srcs.anim .dc-inf{opacity:0}
+ .dc-srcs.anim .dc-wire:before{transform:scaleX(0)}
+ .dc-srcs.anim .dc-wire:after{opacity:0}
+ .dc-srcs.in .dc-wire:after{animation:dcFade .2s ease-out forwards;animation-delay:calc(var(--i)*.45s + .6s)}
+ @keyframes dcFade{to{opacity:1}}
+ .dc-srcs.in .dc-node{animation:dcIn .35s ease-out forwards;animation-delay:calc(var(--i)*.45s)}
+ .dc-srcs.in .dc-wire:before{animation:dcDraw .4s ease-out forwards;animation-delay:calc(var(--i)*.45s + .25s)}
+ .dc-srcs.in .dc-wire .dot{animation:dcTravel .55s ease-in-out forwards;animation-delay:calc(var(--i)*.45s + .25s)}
+ .dc-srcs.in .dc-inf{animation:dcIn .35s ease-out forwards;animation-delay:calc(var(--i)*.45s + .6s + var(--j)*.12s)}
+ @keyframes dcIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+ @keyframes dcDraw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+ @keyframes dcTravel{0%{left:0;opacity:1}85%{opacity:1}100%{left:calc(100% - 12px);opacity:0}}}
+@media(max-width:700px){.dc-flow{grid-template-columns:1fr}.dc-wire{height:22px;margin-left:18px;width:2px}
+ .dc-wire:before{left:0;right:auto;top:0;bottom:4px;width:2px;height:auto;transform-origin:top}.dc-wire:after{right:auto;left:-4px;top:auto;bottom:-2px;border:5px solid transparent;border-top:7px solid var(--line);border-bottom:0}
+ .dc-wire .dot{display:none}
+ @media(prefers-reduced-motion:no-preference){.dc-srcs.anim .dc-wire:before{transform:scaleY(0)}@keyframes dcDraw{from{transform:scaleY(0)}to{transform:scaleY(1)}}}}
+@media(prefers-reduced-motion:no-preference){.dc-detail:not([hidden]){animation:dcOpen .18s ease-out}@keyframes dcOpen{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}}
 </style>
 </head>
 <body>
@@ -652,6 +930,9 @@ button.src-tile.mdl{cursor:pointer}
     <div class="grid conn-grid" id="connGrid"></div>
 
     <div id="lockedGrid" hidden></div>
+    <div class="section-title" id="kbSection"><div><h2 style="margin:0">Industry &amp; enterprise knowledge</h2><span class="muted small">Reports, playbooks and past reviews. Set how long each stays valid when you upload it, then process it into learnings in the Hypothesis Lab</span></div>
+      <div class="actions"><button class="btn" id="kbResetBtn" onclick="kbReset()">Restore sample reports</button><button class="btn primary" onclick="kbOpenAdd()">+ Upload knowledge source</button></div></div>
+    <div id="kbRoot"></div>
     <div class="section-title"><div><h2 style="margin:0">More data sources</h2><span class="muted small">Available to connect: not part of CMP-002</span></div></div>
     <div class="grid conn-grid" id="moreGrid"></div>
 
@@ -695,10 +976,12 @@ button.src-tile.mdl{cursor:pointer}
     <div class="page-head">
       <div>
         <h1>Hypothesis Lab</h1>
-        <p class="sub">Start from a business objective to get every relevant hypothesis and run them together, or ask your own business questions in plain English. Every hypothesis that passes is explained with a causal model from the Causal Model Atlas, and its learning combines the hypothesis test with the causal analysis. Review and approve the resulting learnings here too.</p>
+        <p class="sub">Work with your connected data or with industry and enterprise learning sources. On data, start from a business objective or ask your own business questions in plain English; every hypothesis that passes is explained with a causal model from the Causal Model Atlas. Learning sources are processed into one learning per finding, which you approve or reject. Review and approve the resulting learnings here too.</p>
       </div>
     </div>
     <div id="labBanner"></div>
+    <div id="evPicker"></div>
+    <div id="kbLab" style="display:none"></div>
     <div class="modebar"><button class="modebtn" data-mode="obj" onclick="setLabMode('obj')">🎯 By business objective</button><button class="modebtn" data-mode="q" onclick="setLabMode('q')">💬 By business question</button><button class="modebtn" data-mode="review" onclick="setLabMode('review')">🧾 Learning review<span class="tabcount" id="revCount"></span></button></div>
     <div id="labObj">
       <div class="card">
@@ -707,7 +990,7 @@ button.src-tile.mdl{cursor:pointer}
         <label class="lbl" for="objText" style="margin-top:14px">Or describe the objective in your own words <span class="muted" style="font-weight:400">(optional)</span></label>
         <textarea id="objText" style="min-height:64px" placeholder="e.g. Lift LinkedIn engagement rate next quarter without posting more"></textarea>
         <div class="row" style="margin-top:12px;justify-content:space-between">
-          <div class="hint">Every hypothesis that serves the objective is listed, including ones your data can't test yet.</div>
+          <div class="hint" id="objHint">Every hypothesis that serves the objective is listed, including ones your data can't test yet.</div>
           <div class="actions"><button class="btn" onclick="clearObjective()">Clear</button><button class="btn primary" onclick="findObjHyps()">Find all hypotheses</button></div>
         </div>
       </div>
@@ -720,7 +1003,7 @@ button.src-tile.mdl{cursor:pointer}
       <textarea id="q" placeholder="e.g. Which platform engages best? Do photos beat video on LinkedIn? Which daypart works best?"></textarea>
       <div style="margin-top:10px" class="chips" id="exChips"></div>
       <div class="row" style="margin-top:14px;justify-content:space-between">
-        <div class="hint">Tip: you can ask several questions at once. Questions needing data you haven't connected (or don't own) will be flagged.</div>
+        <div class="hint" id="qHint">Tip: you can ask several questions at once. Questions needing data you haven't connected (or don't own) will be flagged.</div>
         <div class="actions">
           <button class="btn" onclick="clearLab()">Clear</button>
           <button class="btn primary" onclick="generateHypotheses()">Generate hypotheses</button>
@@ -751,7 +1034,7 @@ button.src-tile.mdl{cursor:pointer}
     <div class="page-head">
       <div>
         <h1>Learning Library</h1>
-        <p class="sub">Approved statistical and causal learnings with their domain, applicable platforms, activation tools and validity window. Marketing truths decay, so each learning expires and gets flagged for re-testing.</p>
+        <p class="sub">Approved statistical and causal learnings from your data, and short learnings from industry and enterprise knowledge, each with its tags, sources and validity window. Marketing truths decay, so each learning expires and gets flagged for re-testing.</p>
       </div>
       <div class="actions">
         <button class="btn" onclick="openGateRules()">⚙ Gating rules</button>
@@ -759,6 +1042,7 @@ button.src-tile.mdl{cursor:pointer}
         <button class="btn primary" onclick="downloadLearnings()">Export library (.xlsx)</button>
       </div>
     </div>
+    <div class="lib-cats" id="libCats" role="group" aria-label="Learning categories"></div>
     <div class="kpis" id="libKpis" style="margin-bottom:14px"></div>
     <div class="filters">
       <input type="text" id="libSearch" placeholder="Search learnings…" oninput="renderLibrary()">
@@ -766,14 +1050,15 @@ button.src-tile.mdl{cursor:pointer}
       <select id="libStatus" onchange="renderLibrary()">
         <option value="">All statuses</option><option value="active">Active</option><option value="expiring">Expiring ≤ 45 days</option><option value="expired">Expired – re-test</option><option value="superseded">Superseded</option><option value="override">Gate overridden</option>
       </select>
-      <select id="libEvidence" onchange="renderLibrary()"><option value="">Statistical and causal</option><option value="stat">Statistical only</option><option value="causal">Causal only</option></select>
+      <select id="libEvidence" onchange="renderLibrary()"><option value="">All evidence</option><option value="stat">Statistical only</option><option value="causal">Causal only</option><option value="industry">Industry knowledge</option><option value="enterprise">Enterprise knowledge</option></select>
+      <select id="libTag" onchange="renderLibrary()" aria-label="Filter by knowledge tag"><option value="">All knowledge tags</option></select>
     </div>
     <div class="grid lib-grid" id="libGrid"></div>
   </section>
 
   <!-- ============ IDEATION ============ -->
   <section class="page" id="page-ideation">
-    <div class="page-head"><div><h1>Decision Intelligence</h1><p class="sub">Plan your next campaign. Describe it, then ask what it should do in plain language. The decision agent answers only from approved statistical and causal learnings, cites each one, rates its confidence and says when no learning covers the question.</p></div></div>
+    <div class="page-head"><div><h1>Decision Intelligence</h1><p class="sub">Ask any marketing question in plain words and get a clear, evidence-backed answer.</p></div></div>
     <div id="diRoot"></div>
     <div hidden><div id="objChips"></div><select id="prod"></select><textarea id="obj"></textarea><div id="ideOut"></div></div>
   </section>
@@ -7735,7 +8020,7 @@ function diAnswer(q){const pn=(ST.diPlan.name||'').trim(),qr=pn?q.split(pn).join
   const cav=[...new Set(items.flatMap(i=>[i.l.simulated?'Some evidence is estimated on simulated demo data for the external sources.':null,i.l.causalVerdict==='caveat'||(i.l.gate&&i.l.gate.decision==='caveats')?'Some learnings passed with caveats.':null,i.l.evidence!=='causal'&&i.l.causal&&i.l.causal.status==='assoc'?'One learning shows a pattern, not proven cause.':null]).filter(Boolean))];
   const p=ST.diPlan,frame=`${p.name||'Next campaign'} · ${p.cats==='both'?'All platforms':p.cats} · ${DI_MONTHS[p.month]} · ${DI_GOALS[p.goal]}`;
   return{q,why,lead,support,items,conf,cav,gaps,frame,suggest:diSuggest()}}
-ST.diPlan=Object.assign({name:'Q1 2024 content calendar',cats:'both',month:0,goal:'engagement'},store.get('ll_diplan',{}));
+ST.diPlan=Object.assign({name:'Q1 2027 content calendar',cats:'both',month:0,goal:'engagement'},store.get('ll_diplan',{}));
 const DI_GOALS={engagement:'Lift audience engagement',conversion:'Build brand awareness',efficiency:'Improve content & publishing efficiency',retention:'Strengthen employer brand',aov:'Maximise campaign & sponsorship impact'};
 function diPlanQs(){const p=ST.diPlan,n=p.name||'the next content calendar',mo=DI_MONTHS[p.month],on=p.cats==='both'?'':` on ${p.cats}`,qs=[`Which platform should ${n} prioritise?`,`Which formats should ${n} use${on}?`,`Which days should ${n} publish most${on}?`,`Which time of day should ${n} post${on}?`];
   qs.push(`How long should captions be in ${n}?`,`How many hashtags should ${n} use?`,`Should ${n} lead with people stories or sponsorship content?`,`How should ${n} handle viral outliers in reporting?`,`What should ${n} fix in the data before ${mo}?`);return qs}
@@ -8191,6 +8476,508 @@ rebuild();renderLab();updateReviewCount();
 try{const old=l=>/^(CA-|EX-|WHY-)/.test(String(l.templateId));if(ST.learnings.some(old)){ST.learnings=ST.learnings.filter(l=>!old(l));persistL()}ST.review=ST.review.filter(e=>!/^causal:(CA-|EX-|WHY-)/.test(e.key||''));persistReview();
   if(!store.get('ll_cx3',false)){ST.learnings=ST.learnings.filter(l=>l.source!=='Sample').concat(seedLearnings());persistL();store.set('ll_cx3',true)}}catch(e){console.error(e)}
 renderStatus();updateReviewCount();
+
+/* =====================================================================
+   INDUSTRY & ENTERPRISE KNOWLEDGE (v2)
+   Reports and playbooks are uploaded under Data Sources with a validity
+   date set by the person who uploads them. In the Hypothesis Lab each
+   report is a learning source: "Process" pulls out every finding as its
+   own learning (mostly segments that over- or under-perform), and the
+   marketer approves or rejects each one. There is no statistical test,
+   because a report has no raw data behind it. When the whole report
+   expires, every learning from it expires. When a test on connected data
+   covers the same ground, the report findings are shown and recorded as
+   supporting (or contrary) evidence, not re-validated.
+   Knowledge learnings use templateId "KB:<finding id>" so the statistical
+   gate and supersede logic for data learnings never touch them.
+====================================================================== */
+const KB_KIND={industry:{label:'Industry knowledge',short:'Industry',abbr:'IN',color:'#0e7490',based:'Based on industry knowledge'},
+  enterprise:{label:'Enterprise knowledge',short:'Enterprise',abbr:'EN',color:'#4d7c0f',based:'Based on enterprise knowledge'}};
+const KB_DIR={over:{label:'Over-performer',cls:'ok',ico:'▲'},under:{label:'Under-performer',cls:'bad',ico:'▼'},info:{label:'Guidance',cls:'neutral',ico:'•'}};
+const KB_STANCE={supports:{label:'Backs it',cls:'ok'},partly:{label:'Partly backs it',cls:'warn'},contradicts:{label:'Goes against it',cls:'bad'}};
+const KB_TOPICS=['Platform','Region','Format','Timing','Copy','Hashtags','Cadence','Campaign','Employer brand','Audience','Measurement'];
+const KB_PLATFORMS=['All platforms','LinkedIn','Twitter','Instagram','Facebook','YouTube'];
+const KB_REGIONS=['All regions','North America','UK & Europe','Latin America','Asia Pacific','India & Middle East'];
+const KB_TOPIC_DOMAIN={Platform:'Platform & account',Region:'Platform & account',Audience:'Platform & account',Cadence:'Platform & account',Format:'Content format',Timing:'Day-of-week timing',
+  Copy:'Message & campaign',Hashtags:'Message & campaign',Campaign:'Message & campaign','Employer brand':'Message & campaign',Measurement:'Data validity'};
+const KB_TOPIC_INTENT={Platform:['engagement','conversion'],Region:['engagement','conversion'],Audience:['engagement'],Cadence:['efficiency','engagement'],Format:['engagement','efficiency'],Timing:['engagement','efficiency'],
+  Copy:['engagement'],Hashtags:['engagement'],Campaign:['aov','conversion'],'Employer brand':['retention'],Measurement:['acquisition']};
+
+const kbClone=o=>JSON.parse(JSON.stringify(o));
+const KB_PROPER=/^(LinkedIn|Twitter|X\/Twitter|Instagram|Facebook|YouTube|Life at TCS|TCS|Formula|Reels|Asia|Latin|India|UK|North)\b/;
+const kbLc=s=>{s=String(s||'');const w=s.split(/\s/)[0];return KB_PROPER.test(s)||/[A-Z]/.test(w.slice(1))?s:s.charAt(0).toLowerCase()+s.slice(1)};
+const kbUc=s=>{s=String(s||'');return s.charAt(0).toUpperCase()+s.slice(1)};
+const kbEnd=s=>{s=String(s||'').trim();return s&&!/[.!?]$/.test(s)?s+'.':s};
+const kbList=a=>a.length<2?(a[0]||''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+const kbBase=id=>String(id&&typeof id==='object'?id.id:id||'').split('|')[0];
+const isKB=l=>!!(l&&l.evidence==='knowledge'&&l.kb&&l.kb.findingId);
+const kbTpl=id=>{const t=TPL[kbBase(id)];return t&&t.reg?t:null};
+const kbPlat=p=>p==='Twitter'?'X/Twitter':p;
+const kbDate=s=>s?new Date(String(s).length<=10?s+'T23:59:59':s):null;
+const kbExpired=s=>!!(s&&s.expiresOn&&kbDate(s.expiresOn)<new Date());
+const kbDaysLeft=s=>s&&s.expiresOn?Math.round((kbDate(s.expiresOn)-new Date())/864e5):null;
+const kbSrc=id=>ST.kb.find(s=>s.id===id)||null;
+
+/* ---------- sample sources: findings generated from each report's tables ---------- */
+function kbIdx(id,idx,seg,lead,subject,verb,base,ref,topic,links){const d=idx-100,dir=idx>=110?'over':idx<=90?'under':null;if(!dir)return null;
+  return{id,claim:`${lead}${subject} ${verb} ${Math.abs(d)}% ${d>0?'more':'less'} engagement than ${base}.`,direction:dir,segment:seg,topic,metric:'Engagement index',ref,links:links||{}}}
+function kbGenSources(){const D=days=>new Date(Date.now()-days*864e5),iso=d=>d.toISOString(),plus=(d,m)=>{const x=new Date(d);x.setMonth(x.getMonth()+m);return x.toISOString().slice(0,10)};const S=[];
+  {const up=D(60),f=[],plat={LinkedIn:1.9,Instagram:0.9,Facebook:0.6,Twitter:0.2},reg={
+      LinkedIn:{'North America':2.2,'UK & Europe':2.4,'Latin America':2.1,'Asia Pacific':1.4,'India & Middle East':1.6},
+      Instagram:{'North America':0.8,'UK & Europe':0.7,'Latin America':1.4,'Asia Pacific':1.1,'India & Middle East':1.2},
+      Facebook:{'North America':0.4,'UK & Europe':0.5,'Latin America':0.9,'Asia Pacific':0.6,'India & Middle East':0.8},
+      Twitter:{'North America':0.25,'UK & Europe':0.2,'Latin America':0.15,'Asia Pacific':0.16,'India & Middle East':0.3}};let n=1;
+    Object.entries(reg).forEach(([p,rs])=>Object.entries(rs).forEach(([r,v])=>{const m=plat[p],rel=v/m;if(rel<1.1&&rel>0.9)return;
+      f.push({id:'I1-'+(n++),claim:`In ${r}, ${kbPlat(p)} engagement rate for B2B brands is ${v}%, ${v>m?'above':'below'} the ${m}% median for ${kbPlat(p)} across regions.`,
+        direction:v>m?'over':'under',segment:{platform:p,region:r},topic:'Region',metric:'Engagement rate',ref:'Ch. 3, Regional benchmarks',links:{}})}));
+    f.push({id:'I1-'+(n++),claim:'LinkedIn has the highest engagement rate of the four platforms in every region.',direction:'over',segment:{platform:'LinkedIn',region:'All regions'},topic:'Platform',metric:'Engagement rate',ref:'Ch. 2, Platform benchmarks',links:{B1:'supports'}});
+    f.push({id:'I1-'+(n++),claim:'X/Twitter brand accounts reach large audiences but turn very little of that reach into likes, comments or shares.',direction:'under',segment:{platform:'Twitter',region:'All regions'},topic:'Platform',metric:'Engagement rate',ref:'Ch. 2, Platform benchmarks',links:{B2:'supports'}});
+    f.push({id:'I1-'+(n++),claim:'Accounts that post more than twice a day get 18% fewer engagements per post.',direction:'under',segment:{platform:'All platforms'},topic:'Cadence',metric:'Engagements per post',ref:'Ch. 5, Posting frequency',links:{B7:'supports'}});
+    f.push({id:'I1-'+(n++),claim:'Regional B2B accounts earn a higher engagement rate than global brand accounts on the same platform.',direction:'over',segment:{platform:'All platforms',region:'All regions'},topic:'Audience',metric:'Engagement rate',ref:'Ch. 3, Regional benchmarks',links:{B4:'supports'}});
+    f.push({id:'I1-'+(n++),claim:'Boosted sponsorship content costs 35% less per engagement than boosted corporate news.',direction:'over',segment:{platform:'LinkedIn',theme:'Sports sponsorship'},topic:'Campaign',metric:'Cost per engagement',ref:'Ch. 6, Paid amplification',links:{U3:'supports'}});
+    S.push({id:'KS-I1',kind:'industry',sample:true,name:'B2B Social Media Benchmarks 2026',publisher:'Industry benchmark study',format:'PDF report',published:'Sep 2026',uploadedAt:iso(up),expiresOn:plus(up,12),
+      summary:'Engagement, reach and posting frequency for B2B brands, by platform and region.',findings:f})}
+  {const up=D(150),f=[],T={LinkedIn:[['native video posts',130,'Video',{C1:'contradicts'}],['document (PDF carousel) posts',122,'Document',{C2:'partly'}],['text-only posts',72,'Text',{C7:'supports'}],['posts with an outbound link',62,'Link',{C8:'supports'}],['poll posts',84,'Poll',{}]],
+      Instagram:[['carousels',140,'Carousel',{C4:'supports'}],['Reels',126,'Reel',{}],['single-image posts',88,'Photo',{}]],
+      Facebook:[['Reels',135,'Reel',{C6:'supports'}],['native video posts',116,'Video',{}],['posts with an outbound link',66,'Link',{}]],
+      Twitter:[['video posts',121,'Video',{}],['text-only posts',84,'Text',{C7:'supports'}],['posts with an outbound link',76,'Link',{}]]};let n=1;
+    Object.entries(T).forEach(([p,rows])=>rows.forEach(([subj,idx,fm,links])=>{const x=kbIdx('I2-'+(n++),idx,{platform:p,format:fm},`On ${kbPlat(p)}, `,subj,'earn',`the average ${kbPlat(p)} post`,`${kbPlat(p)} section`,'Format',links);if(x)f.push(x)}));
+    f.push({id:'I2-'+(n++),claim:'Video reaches more people than photos on every major platform.',direction:'over',segment:{platform:'All platforms',format:'Video'},topic:'Format',metric:'Reach',ref:'Cross-platform summary',links:{C5:'supports'}});
+    S.push({id:'KS-I2',kind:'industry',sample:true,name:'Platform Algorithm & Format Guide 2026',publisher:'Social platform research digest',format:'Web guide',published:'Jul 2026',uploadedAt:iso(up),expiresOn:plus(up,12),
+      summary:'How each platform’s feed ranks posts, and which formats it favours this year.',findings:f})}
+  {const up=D(5),f=[],T={LinkedIn:[['weekday mornings (8 to 11 am local)',125,{E3:'contradicts'}],['weekday lunchtimes',114,{}],['weekday evenings',86,{}],['weekends',70,{D3:'supports'}]],
+      Instagram:[['weekday evenings',120,{}],['weekends',126,{D4:'supports'}],['weekday mornings',84,{}]],
+      Facebook:[['weekends',115,{D4:'supports'}],['weekday lunchtimes',112,{}],['weekday mornings',88,{}]],
+      Twitter:[['weekday mornings',120,{}],['weekends',78,{}]]};let n=1;
+    Object.entries(T).forEach(([p,rows])=>rows.forEach(([slot,idx,links])=>{const x=kbIdx('I3-'+(n++),idx,{platform:p,timing:kbUc(slot.split(' (')[0])},`On ${kbPlat(p)}, `,`posts published on ${slot}`,'earn',`the average ${kbPlat(p)} post`,'Weekly and daily patterns','Timing',links);if(x)f.push(x)}));
+    f.push({id:'I3-'+(n++),claim:'Asia Pacific audiences peak three to five hours before European audiences, so posts should be scheduled by local time zone.',direction:'info',segment:{platform:'All platforms',region:'Asia Pacific'},topic:'Timing',metric:'Peak hour',ref:'Method notes',links:{E5:'supports'}});
+    S.push({id:'KS-I3',kind:'industry',sample:true,name:'Best Times to Post: B2B Edition 2026',publisher:'Social scheduling benchmark',format:'PDF report',published:'Nov 2026',uploadedAt:iso(up),expiresOn:plus(up,12),
+      summary:'When B2B audiences engage on each platform, by day of the week and time of day.',findings:f})}
+  {const up=D(430);S.push({id:'KS-I4',kind:'industry',sample:true,name:'Social Copywriting Practices Review 2025',publisher:'Content marketing research panel',format:'PDF report',published:'Oct 2025',uploadedAt:iso(up),expiresOn:plus(up,12),
+      summary:'What caption length, hashtags and calls to action do to engagement.',findings:[
+      {id:'I4-1',claim:'Captions under 150 characters earn 22% more engagement than the average post.',direction:'over',segment:{platform:'All platforms'},topic:'Copy',metric:'Engagement index',ref:'Caption length',links:{M1:'contradicts'}},
+      {id:'I4-2',claim:'Captions over 600 characters earn 15% less engagement than the average post.',direction:'under',segment:{platform:'All platforms'},topic:'Copy',metric:'Engagement index',ref:'Caption length',links:{M1:'contradicts'}},
+      {id:'I4-3',claim:'On LinkedIn, posts with three to five hashtags earn 12% more engagement than posts with none.',direction:'over',segment:{platform:'LinkedIn'},topic:'Hashtags',metric:'Engagement index',ref:'Hashtags',links:{M2:'partly'}},
+      {id:'I4-4',claim:'Posts with eight or more hashtags earn 20% less engagement than the average post.',direction:'under',segment:{platform:'All platforms'},topic:'Hashtags',metric:'Engagement index',ref:'Hashtags',links:{M2:'supports'}},
+      {id:'I4-5',claim:'Posts with no caption text earn 30% less engagement than posts with a caption.',direction:'under',segment:{platform:'All platforms'},topic:'Copy',metric:'Engagement index',ref:'Caption length',links:{M4:'supports'}},
+      {id:'I4-6',claim:'On Instagram, captions that end with a question earn 25% more comments.',direction:'over',segment:{platform:'Instagram'},topic:'Copy',metric:'Comments',ref:'Calls to action',links:{}}]})}
+  {const up=D(200);S.push({id:'KS-E1',kind:'enterprise',sample:true,name:'Corporate Social Media Playbook v5',publisher:'Corporate Marketing, Social team',format:'Internal guideline',published:'Mar 2026',uploadedAt:iso(up),expiresOn:plus(up,24),
+      summary:'House rules for the corporate accounts, with the results behind them: links, hashtags, cadence and publishing.',findings:[
+      {id:'E1-1',claim:'On our LinkedIn accounts, posts with a link in the caption earn about 20% less engagement than posts that put the link in the first comment.',direction:'under',segment:{platform:'LinkedIn',format:'Link'},topic:'Copy',metric:'Engagement index',ref:'§3.2 Links',links:{M3:'contradicts',C8:'supports'}},
+      {id:'E1-2',claim:'Posts with more than three hashtags under-perform on our accounts.',direction:'under',segment:{platform:'All platforms'},topic:'Hashtags',metric:'Engagement index',ref:'§3.4 Hashtags',links:{M2:'partly'}},
+      {id:'E1-3',claim:'Accounts that post more than twice a day see engagement per post drop.',direction:'under',segment:{platform:'All platforms'},topic:'Cadence',metric:'Engagements per post',ref:'§4.1 Cadence',links:{B7:'supports'}},
+      {id:'E1-4',claim:'Posts published by a named team member out-perform automatic imports.',direction:'over',segment:{platform:'All platforms'},topic:'Copy',metric:'Engagement rate',ref:'§2.3 Publishing workflow',links:{M8:'supports'}},
+      {id:'E1-5',claim:'Posts that tag the employees featured in them earn more shares than posts that do not.',direction:'over',segment:{platform:'LinkedIn'},topic:'Employer brand',metric:'Shares',ref:'§3.6 Tagging',links:{}},
+      {id:'E1-6',claim:'Posts that go out without a campaign tag cannot be reported on, so every post must carry one.',direction:'info',segment:{platform:'All platforms'},topic:'Measurement',metric:'Tag coverage',ref:'§5.1 Tagging rules',links:{A9:'partly'}}]})}
+  {const up=D(90),f=[],reg=['Global','North America','UK & Europe','Latin America','Asia Pacific'],T={'Sports sponsorship':[[135,140,150,120,85],{M6:'supports'}],'Financial results':[[70,75,80,65,90],{M7:'supports'}],
+      'Employer brand & people':[[120,110,115,130,125],{M9:'supports'}],'CSR & community':[[95,85,105,125,112],{}],'Thought leadership':[[100,115,95,80,104],{}]};let n=1;
+    Object.entries(T).forEach(([th,[vals,links]])=>vals.forEach((v,i)=>{const r=reg[i],x=kbIdx('E2-'+(n++),v,{theme:th,region:r==='Global'?'All regions':r},r==='Global'?'Across all regions, ':`In ${r}, `,`${kbLc(th)} posts`,'earned','the programme average','Slides 8 to 14','Campaign',r==='Global'?links:{});if(x)f.push(x)}));
+    f.push({id:'E2-'+(n++),claim:'Global accounts delivered most of the programme’s reach.',direction:'over',segment:{platform:'All platforms',region:'All regions'},topic:'Platform',metric:'Reach',ref:'Slide 6',links:{B5:'supports'}});
+    f.push({id:'E2-'+(n++),claim:'Planned, named campaigns reached far more people than always-on posts.',direction:'over',segment:{platform:'All platforms'},topic:'Campaign',metric:'Reach',ref:'Slide 9',links:{M5:'supports'}});
+    f.push({id:'E2-'+(n++),claim:'Link posts drove most of the social traffic to tcs.com in a Q4 pilot measured with UTM tags.',direction:'over',segment:{platform:'LinkedIn',format:'Link'},topic:'Measurement',metric:'Site visits',ref:'Slide 18',links:{U1:'supports'}});
+    S.push({id:'KS-E2',kind:'enterprise',sample:true,name:'2025 Social Programme Review',publisher:'Brand & Marketing Analytics',format:'Internal review deck',published:'Sep 2026',uploadedAt:iso(up),expiresOn:plus(up,18),
+      summary:'What worked and what did not across the 2025 corporate social programme, by theme and region.',findings:f})}
+  {const up=D(30);S.push({id:'KS-E3',kind:'enterprise',sample:true,name:'Employer Brand Content Guide',publisher:'Talent Brand team',format:'Internal guideline',published:'Nov 2026',uploadedAt:iso(up),expiresOn:plus(up,12),
+      summary:'How to plan people stories and the Life at TCS channel, with what has worked so far.',findings:[
+      {id:'E3-1',claim:'Employee and people stories are shared twice as often as corporate news.',direction:'over',segment:{platform:'All platforms',theme:'Employer brand & people'},topic:'Employer brand',metric:'Share rate',ref:'p. 4',links:{M9:'supports'}},
+      {id:'E3-2',claim:'Life at TCS is our most engaging account on X/Twitter.',direction:'over',segment:{platform:'Twitter'},topic:'Employer brand',metric:'Engagement rate',ref:'p. 7',links:{B6:'supports'}},
+      {id:'E3-3',claim:'Weeks with more people stories brought more career-site visits in the 2025 pilot.',direction:'over',segment:{platform:'All platforms'},topic:'Employer brand',metric:'Career-site visits',ref:'p. 9',links:{U2:'supports'}},
+      {id:'E3-4',claim:'On LinkedIn, short videos made by employees earn 40% more engagement than studio-produced hiring videos.',direction:'over',segment:{platform:'LinkedIn',format:'Video'},topic:'Employer brand',metric:'Engagement index',ref:'p. 11',links:{}},
+      {id:'E3-5',claim:'Generic “we’re hiring” posts earn 35% less engagement than posts about a named team or role.',direction:'under',segment:{platform:'All platforms'},topic:'Employer brand',metric:'Engagement index',ref:'p. 12',links:{}},
+      {id:'E3-6',claim:'In Latin America, people stories earn the highest engagement of any employer brand content.',direction:'over',segment:{platform:'All platforms',region:'Latin America'},topic:'Employer brand',metric:'Engagement rate',ref:'p. 14',links:{}}]})}
+  S.forEach(s=>s.status='ready');return S}
+const KB_SEED_PROCESSED=[]; /* v15: every sample report starts unprocessed; process and approve them in the Hypothesis Lab */
+
+ST.kb=(()=>{const s=store.get('ll_kb2',null);return Array.isArray(s)?s:null})();
+ST.kbRev=store.get('ll_kbrev2',{});
+function kbSave(){store.set('ll_kb2',ST.kb);store.set('ll_kbrev2',ST.kbRev)}
+ST.ev=store.get('ll_ev','data')==='kb'?'kb':'data';
+ST.kbRevF={src:'',dir:'',q:'',state:'pending'};
+
+/* ---------- tags ---------- */
+const KB_TAG_KIND={type:'Knowledge type',direction:'Performance',topic:'Topic',platform:'Platform',region:'Region',format:'Format',timing:'Timing',theme:'Theme',source:'Source',status:'Status'};
+function kbTagsFor(src,f){const dir=KB_DIR[f.direction||'info'],t=[{k:'type',t:KB_KIND[src.kind].label,cls:src.kind},{k:'direction',t:dir.label,cls:dir.cls}];
+  if(f.topic)t.push({k:'topic',t:f.topic});const sg=f.segment||{};
+  if(sg.platform)t.push({k:'platform',t:kbPlat(sg.platform)});if(sg.region)t.push({k:'region',t:sg.region});
+  if(sg.format)t.push({k:'format',t:sg.format});if(sg.timing)t.push({k:'timing',t:sg.timing});if(sg.theme)t.push({k:'theme',t:sg.theme});
+  t.push({k:'source',t:src.name});return t}
+function kbAllTags(L){const ex=learningStatus(L)==='expired';return [...(L.kb.tags||[]),{k:'status',t:ex?'Expired':'Active',cls:ex?'bad':'ok'}]}
+const KB_TAG_ORD=['type','direction','topic','platform','region','format','timing','theme','status','source'];
+function kbTagHTML(tags,click){return `<div class="ktags">${[...tags].sort((a,b)=>KB_TAG_ORD.indexOf(a.k)-KB_TAG_ORD.indexOf(b.k)).map(x=>{const c=`ktag k-${x.k}${x.cls?' '+x.cls:''}`;
+    return click?`<button class="${c}" title="Show all learnings tagged “${esc(x.t)}”" data-t="${esc(x.t)}" onclick="kbFilterTag(this.dataset.t)">${esc(x.t)}</button>`:`<span class="${c}" title="${esc(KB_TAG_KIND[x.k]+': '+x.t)}">${esc(x.t)}</span>`}).join('')}</div>`}
+
+/* ---------- one learning per finding, in the report's own words ---------- */
+function kbMakeLearning(src,f,opts={}){const created=opts.createdAt||new Date(),links=Object.entries(f.links||{}).filter(([k,v])=>kbTpl(k)&&KB_STANCE[v]),tp=links.length?kbTpl(links[0][0]):null;
+  const exp=kbDate(src.expiresOn)||addMonths(created,12),months=Math.max(1,Math.round((exp-created)/(30.44*864e5)));
+  return{id:opts.id||('K-'+Math.random().toString(36).slice(2,7).toUpperCase()),templateId:'KB:'+f.id,evidence:'knowledge',title:String(f.claim).replace(/\.$/,''),
+    statement:`${kbEnd(f.claim)} Source: ${src.name}${f.ref?', '+f.ref:''}.`,question:'',hypothesis:tp?(tp.statement||tp.title):'',
+    verdict:'supported',model:'Report finding (no statistical test)',p:null,n:null,effect:'',lift:f.metric||'',confidence:'Medium',
+    domain:tp?tp.domain:(KB_TOPIC_DOMAIN[f.topic]||'Platform & account'),kpi:f.metric||'',intents:tp?[...(tp.intents||[])]:[...(KB_TOPIC_INTENT[f.topic]||['engagement'])],
+    products:[],tools:tp?[...(tp.tools||[])]:[],playbook:null,validityMonths:months,createdAt:created.toISOString(),expiresAt:exp.toISOString(),source:opts.source||'Knowledge',gate:null,
+    kb:{kind:src.kind,srcId:src.id,srcName:src.name,findingId:f.id,ref:f.ref||'',direction:f.direction||'info',segment:kbClone(f.segment||{}),topic:f.topic||'',metric:f.metric||'',
+      links:Object.fromEntries(links),tags:kbTagsFor(src,f),comparisons:[]}}}
+function kbApproveFinding(src,f,createdAt){const old=ST.learnings.find(l=>isKB(l)&&l.kb.findingId===f.id);ST.learnings=ST.learnings.filter(l=>!(isKB(l)&&l.kb.findingId===f.id));
+  const L=kbMakeLearning(src,f,{createdAt,source:src.sample?'Sample knowledge':'Knowledge'});if(old)L.kb.comparisons=old.kb.comparisons||[];ST.learnings.push(L);return L}
+
+/* ---------- first load: sample sources, some of them already processed ---------- */
+(function kbInit(){try{if(!ST.kb){ST.kb=kbGenSources();ST.kbRev={};ST.learnings=ST.learnings.filter(l=>l.evidence!=='knowledge');
+    KB_SEED_PROCESSED.forEach(id=>{const s=kbSrc(id);s.status='processed';s.processedAt=new Date(new Date(s.uploadedAt).getTime()+2*864e5).toISOString();
+      ST.kbRev[id]={};s.findings.forEach(f=>{ST.kbRev[id][f.id]='approved';kbApproveFinding(s,f,new Date(s.processedAt))})});persistL();kbSave()}
+  else ST.learnings=ST.learnings.filter(l=>l.evidence!=='knowledge'||isKB(l))}catch(e){console.error(e)}})();
+/* v15 one-time migration: reset sample reports saved as processed to unprocessed, and drop their pre-approved learnings */
+(function kbUnprocessSamples(){try{if(store.get('ll_kb_unproc17',false))return;const keep=(ST.kb||[]).filter(x=>!x.sample),fresh=kbGenSources().filter(x=>x.sample);
+  ST.kbRev=ST.kbRev||{};fresh.forEach(x=>{x.status='ready';delete x.processedAt;delete ST.kbRev[x.id]});
+  ST.learnings=ST.learnings.filter(l=>!(isKB(l)&&String(l.source).startsWith('Sample')));ST.kb=fresh.concat(keep);
+  if(Array.isArray(ST.review))ST.review=ST.review.filter(e=>!/^kb:/i.test(e.key||''));persistL();kbSave();store.set('ll_kb_unproc17',true)}catch(e){console.error(e)}})();
+
+/* ---------- Data Sources: industry and enterprise knowledge ---------- */
+function kbState(s){return kbExpired(s)?'expired':s.status==='processed'?'processed':'ready'}
+const KB_STATE={ready:{label:'Ready to process',cls:'accent'},processed:{label:'Processed',cls:'neutral'},expired:{label:'Expired',cls:'bad'}};
+function kbRevCounts(s){const r=ST.kbRev[s.id]||{},v=Object.values(r);return{approved:v.filter(x=>x==='approved').length,rejected:v.filter(x=>x==='rejected').length,pending:v.filter(x=>x==='pending').length}}
+function kbStateBadge(s){const st=kbState(s),K=KB_STATE[st];return `<span class="badge ${K.cls}">${st==='ready'?'● ':''}${K.label}</span>`}
+function kbExpiryText(s){const d=kbDaysLeft(s);if(d==null)return 'No expiry set';return d<0?`Expired ${fmtDate(kbDate(s.expiresOn))}`:`Valid until ${fmtDate(kbDate(s.expiresOn))}${d<=60?` (${d} days left)`:''}`}
+function kbRenderSources(){const root=$('kbRoot');if(!root)return;const st=ST.kb.map(kbState),c=k=>st.filter(x=>x===k).length,nF=ST.kb.reduce((a,s)=>a+(s.findings||[]).length,0);
+  const group=k=>{const list=ST.kb.filter(s=>s.kind===k);return `<div class="kb-group"><div class="kb-gh"><span class="kb-dot" style="background:${KB_KIND[k].color}"></span><h3>${KB_KIND[k].label}</h3>
+    <span class="muted small">${k==='industry'?'Outside benchmarks, research and platform guidance':'Your own playbooks, guidelines and past campaign reviews'}</span></div>
+    <div class="grid conn-grid">${list.map(kbSrcCard).join('')||`<div class="card empty" style="grid-column:1/-1;padding:22px">No ${KB_KIND[k].short.toLowerCase()} sources yet. <button class="lnk" onclick="kbOpenAdd(null,'${k}')">Upload one</button></div>`}</div></div>`};
+  root.innerHTML=`<div class="kb-strip"><span class="evn"><b>${c('ready')}</b>ready to process</span><span class="evn"><b>${c('processed')}</b>processed</span><span class="evn"><b style="${c('expired')?'color:var(--bad)':''}">${c('expired')}</b>expired</span><span class="evn"><b>${nF}</b>findings in total</span>
+      <span class="grow"></span><button class="btn sm" onclick="kbGoLab()">Process in the Hypothesis Lab →</button></div>
+    ${ST.kb.some(s=>s.sample)?'<p class="hint" style="margin:-6px 0 14px">The sample reports hold illustrative findings. Replace them with your own reports and playbooks.</p>':''}
+    ${group('industry')}${group('enterprise')}`}
+function kbSrcCard(s){const K=KB_KIND[s.kind]||KB_KIND.industry,st=kbState(s),rc=kbRevCounts(s),n=(s.findings||[]).length,topics=[...new Set((s.findings||[]).map(i=>i.topic).filter(Boolean))].slice(0,5);
+  const meta=[s.format,s.published?'published '+s.published:'',s.uploadedAt?'uploaded '+fmtDate(s.uploadedAt):''].filter(Boolean).map(esc).join(' · ');
+  const proc=st==='processed'?`Processed ${fmtDate(s.processedAt)}: ${rc.approved} approved, ${rc.rejected} rejected${rc.pending?`, ${rc.pending} waiting`:''}`:st==='expired'?(s.processedAt?`Its ${rc.approved} learnings have expired with it`:'Extend the validity date to process it'):`${n} findings ready to turn into learnings`;
+  return `<div class="card conn kbsrc st-${st}"><div class="conn-top"><div class="conn-ico" style="background:${K.color}">${K.abbr}</div>
+      <div style="flex:1;min-width:0"><h3>${esc(s.name)}</h3><div class="muted small">${esc(s.publisher||K.label)}</div></div></div>
+    ${s.summary?`<div class="small" style="color:var(--ink2)">${esc(s.summary)}</div>`:''}
+    <div class="ktags">${topics.map(t=>`<span class="ktag k-topic">${esc(t)}</span>`).join('')}${s.sample?'<span class="ktag">Sample</span>':''}</div>
+    <div class="muted small">${meta}</div>
+    <div class="kbsrc-valid ${st==='expired'?'bad':kbDaysLeft(s)<=60?'warn':''}">⏱ ${esc(kbExpiryText(s))}</div>
+    <div class="small" style="color:var(--ink2)">${esc(proc)}</div>
+    <div class="conn-foot">${kbStateBadge(s)}<span class="actions"><button class="btn sm" onclick="kbView('${s.id}')">View</button><button class="btn sm" onclick="kbOpenAdd('${s.id}')">Edit</button>
+      ${st==='ready'?`<button class="btn sm primary" onclick="kbGoLab('${s.id}')">Process</button>`:''}</span></div></div>`}
+function kbAfterSourceChange(){kbSave();kbRenderSources();renderStatus();if(ST.ev==='kb')kbRenderLab();renderEvPicker();if($('page-library').classList.contains('active'))renderLibrary()}
+function kbGoLab(id){ST.ev='kb';store.set('ll_ev','kb');showTab('lab');if(id)setTimeout(()=>{const e=$('kbsrow-'+id);if(e){e.scrollIntoView({behavior:'smooth',block:'center'});e.classList.add('flash')}},120)}
+function kbView(id){const s=kbSrc(id);if(!s)return;const K=KB_KIND[s.kind]||KB_KIND.industry,r=ST.kbRev[s.id]||{};
+  openModal(`<div class="modal-head"><div class="conn-ico" style="background:${K.color}">${K.abbr}</div><div style="flex:1;min-width:0"><h2 style="margin:0">${esc(s.name)}</h2>
+      <div class="muted small">${esc(K.label)} · ${esc(s.publisher||'')}${s.format?' · '+esc(s.format):''} · ${esc(kbExpiryText(s))}</div></div>${kbStateBadge(s)}</div>
+    ${s.summary?`<p class="sub" style="margin-bottom:12px">${esc(s.summary)}</p>`:''}
+    <div class="kbfinds">${(s.findings||[]).map(f=>{const D=KB_DIR[f.direction||'info'],rv=r[f.id];return `<div class="kbf"><span class="kbdir ${D.cls}" title="${D.label}">${D.ico}</span><div class="kbf-t"><p>${esc(f.claim)}</p>
+        <small>${f.ref?esc(f.ref)+' · ':''}${esc(f.topic||'')}${Object.keys(f.links||{}).filter(kbTpl).length?' · relates to '+Object.keys(f.links).filter(kbTpl).join(', '):''}</small></div>
+        ${rv?`<span class="badge ${rv==='approved'?'ok':rv==='rejected'?'neutral':'pend'}">${rv==='approved'?'Approved':rv==='rejected'?'Rejected':'Waiting'}</span>`:''}</div>`}).join('')}</div>
+    <div class="modal-foot"><button class="btn danger" id="kbDelBtn" onclick="kbRemove('${s.id}')">Remove source</button><span style="flex:1"></span>
+      <button class="btn" onclick="kbOpenAdd('${s.id}')">Edit</button>${kbState(s)==='ready'?`<button class="btn" onclick="closeModal();kbGoLab('${s.id}')">Process in the Lab</button>`:''}<button class="btn primary" onclick="closeModal()">Close</button></div>`);$('modal').classList.add('wide')}
+function kbRemove(id){if(!confirmInline('kbDelBtn'))return;const s=kbSrc(id);ST.kb=ST.kb.filter(x=>x.id!==id);delete ST.kbRev[id];closeModal();kbAfterSourceChange();
+  toast(`${s?s.name:'Source'} removed. Learnings already approved from it stay in the library until they expire.`)}
+function kbReset(){if(!confirmInline('kbResetBtn'))return;const keep=ST.kb.filter(s=>!s.sample);ST.learnings=ST.learnings.filter(l=>!(isKB(l)&&String(l.source).startsWith('Sample')));
+  ST.kb=null;store.set('ll_kb2',null);ST.kb=kbGenSources();KB_SEED_PROCESSED.forEach(id=>{const s=kbSrc(id);s.status='processed';s.processedAt=new Date(new Date(s.uploadedAt).getTime()+2*864e5).toISOString();
+    ST.kbRev[id]={};s.findings.forEach(f=>{ST.kbRev[id][f.id]='approved';kbApproveFinding(s,f,new Date(s.processedAt))})});ST.kb.forEach(x=>delete ST.kbRev[x.id]);
+  ST.kb=ST.kb.concat(keep);persistL();kbAfterSourceChange();toast('Sample reports restored')}
+
+/* ---------- upload or edit a report: details, validity, findings ---------- */
+function kbAddMonthsISO(m){const d=new Date();d.setMonth(d.getMonth()+m);return d.toISOString().slice(0,10)}
+function kbBlankRow(claim){const r={claim:claim||'',dir:'over',topic:'',platform:'All platforms',region:'All regions',tid:'',stance:'supports',ref:''};if(claim)kbSuggest(r);return r}
+function kbBestTpl(claim){const ct=new Set(diTok(claim)),low=' '+String(claim).toLowerCase()+' ';let best=null;
+  TEMPLATES.filter(t=>t.reg).forEach(t=>{const kw=(t.kw||[]).filter(k=>new RegExp('(^|[^a-z])'+escRe(k)).test(low)).length,ov=new Set(diTok((t.title||'')+' '+(t.statement||t.h1||''))),hit=[...ct].filter(w=>ov.has(w)).length,
+    pl=['linkedin','twitter','instagram','facebook','youtube'].filter(p=>String(t.title).toLowerCase().includes(p)&&!low.includes(p)).length,sc=kw*1.5+hit-pl*2;if(sc>=3&&(!best||sc>best.sc))best={id:t.id,sc}});return best?best.id:null}
+function kbSuggest(r){const t=r.claim.toLowerCase();if(!r.tid){const id=kbBestTpl(r.claim);if(id){r.tid=id;r.auto=true}}
+  r.dir=/\b(less|lower|fewer|below|worse|weakest|under-?perform|drop|declin)/.test(t)?'under':/\b(more|higher|above|better|best|highest|out-?perform|over-?perform|most)\b/.test(t)?'over':'info';
+  if(!r.topic)r.topic=/hashtag/.test(t)?'Hashtags':/\b(morning|evening|night|weekends?|weekdays?|hours?|monday|tuesday|wednesday|thursday|friday|saturday|sunday|lunchtime|time)\b/.test(t)?'Timing':/\b(video|photos?|carousels?|reels?|documents?|format|image)\b/.test(t)?'Format':/\b(captions?|copy|links?|text)\b/.test(t)?'Copy':/\b(campaign|sponsor\w*|results)\b/.test(t)?'Campaign':/\b(employee|people|talent|career|hiring)\b/.test(t)?'Employer brand':/\b(per day|cadence|frequency|often)\b/.test(t)?'Cadence':KB_REGIONS.slice(1).some(x=>t.includes(x.toLowerCase()))?'Region':'Platform';
+  const pl=['LinkedIn','Twitter','Instagram','Facebook','YouTube'].find(p=>t.includes(p.toLowerCase()));if(pl)r.platform=pl;const rg=KB_REGIONS.slice(1).find(x=>t.includes(x.toLowerCase()));if(rg)r.region=rg}
+function kbOpenAdd(editId,kind){const s=editId?kbSrc(editId):null;
+  ST.kbForm=s?{id:s.id,kind:s.kind,name:s.name,publisher:s.publisher||'',format:s.format||'',published:s.published||'',summary:s.summary||'',expiresOn:s.expiresOn||kbAddMonthsISO(12),
+      rows:(s.findings||[]).map(f=>{const ls=Object.entries(f.links||{}),p=ls[0]||['',''],sg=f.segment||{};return{id:f.id,claim:f.claim,dir:f.direction||'info',topic:f.topic||'',platform:sg.platform||'All platforms',region:sg.region||'All regions',
+        extraSeg:Object.fromEntries(Object.entries(sg).filter(([k])=>k!=='platform'&&k!=='region')),metric:f.metric||'',tid:p[0],stance:p[1]||'supports',extra:Object.fromEntries(ls.slice(1)),ref:f.ref||''}})}
+    :{kind:kind||'industry',name:'',publisher:'',format:'',published:'',summary:'',expiresOn:kbAddMonthsISO(12),rows:[kbBlankRow()]};kbFormRender()}
+function kbFormRender(){const f=ST.kbForm,hyps=TEMPLATES.filter(t=>t.reg),grp=[...new Set(hyps.map(t=>t.groupName||'Other'))];
+  const hopt=sel=>`<option value="">No hypothesis</option>`+grp.map(g=>`<optgroup label="${esc(g)}">${hyps.filter(t=>(t.groupName||'Other')===g).map(t=>`<option value="${t.id}" ${sel===t.id?'selected':''}>${esc(t.id+' · '+t.title)}</option>`).join('')}</optgroup>`).join('');
+  const opt=(arr,sel)=>arr.map(x=>`<option ${sel===x?'selected':''}>${esc(x)}</option>`).join('');
+  openModal(`<div class="modal-head"><div style="font-size:26px">📚</div><div><h2 style="margin:0">${f.id?'Edit knowledge source':'Upload a knowledge source'}</h2>
+      <div class="muted small">Add a report, guideline or review, set how long it stays valid, and list its findings. Each finding becomes its own learning when the report is processed.</div></div></div>
+    <label class="lbl">Type of knowledge</label>
+    <div class="kb-kinds">${Object.entries(KB_KIND).map(([k,K])=>`<button class="ca-type ${f.kind===k?'sel':''}" onclick="kbFormRead();ST.kbForm.kind='${k}';kbFormRender()"><b>${K.label}</b><span>${k==='industry'?'Benchmarks, research reports, platform guidance':'Playbooks, brand guidelines, past campaign reviews'}</span></button>`).join('')}</div>
+    <div class="form-grid"><div><label class="lbl" for="kbN">Name</label><input type="text" id="kbN" value="${esc(f.name)}" placeholder="e.g. LinkedIn B2B Benchmark 2027"></div>
+      <div><label class="lbl" for="kbP">Publisher or owner</label><input type="text" id="kbP" value="${esc(f.publisher)}" placeholder="e.g. Social team, research firm"></div>
+      <div><label class="lbl" for="kbFm">Format</label><input type="text" id="kbFm" value="${esc(f.format)}" placeholder="e.g. PDF report, internal guideline"></div>
+      <div><label class="lbl" for="kbU">Published</label><input type="text" id="kbU" value="${esc(f.published)}" placeholder="e.g. Jan 2027"></div></div>
+    <label class="lbl" for="kbS" style="margin-top:12px">What it covers <span class="muted" style="font-weight:400">(one line)</span></label><input type="text" id="kbS" value="${esc(f.summary)}" placeholder="e.g. Engagement benchmarks for B2B brands by platform and region">
+    <div class="kb-valid"><div><label class="lbl" for="kbX">Valid until</label><input type="date" id="kbX" value="${esc(f.expiresOn)}"></div>
+      <div class="kb-valid-r"><div class="chips">${[[6,'6 months'],[12,'1 year'],[24,'2 years']].map(([m,l])=>`<button class="chip" onclick="$('kbX').value='${kbAddMonthsISO(m)}'">${l} from today</button>`).join('')}</div>
+      <div class="hint" style="margin-top:4px">When this date passes, the whole report expires and so does every learning taken from it.</div></div></div>
+    <div class="kb-fh"><div><b>Findings</b><div class="muted small">One finding per row, as written in the report. Capture every segment, region or format that over- or under-performs. Linking a finding to a hypothesis is optional.</div></div>
+      <label class="btn sm">Import from a text file<input type="file" accept=".txt,.md,.csv" hidden onchange="kbImportFile(this.files)"></label></div>
+    <details class="kb-paste"><summary>Paste several findings at once</summary><textarea id="kbPaste" style="min-height:70px" placeholder="Paste findings here, one per line"></textarea>
+      <button class="btn sm" style="margin-top:6px" onclick="kbSplitPaste()">Add as findings</button></details>
+    <div class="kb-rows">${f.rows.map((r,i)=>`<div class="kb-row"><div class="kb-row-top"><textarea rows="2" placeholder="e.g. In Latin America, Instagram carousels earn 40% more engagement than the average post." onchange="kbRowClaim(${i},this.value)">${esc(r.claim)}</textarea>
+        <button class="btn sm danger" title="Remove this finding" aria-label="Remove this finding" onclick="kbFormRead();ST.kbForm.rows.splice(${i},1);kbFormRender()">✕</button></div>
+      <div class="kb-row-s"><select id="kbD-${i}" aria-label="Performance" onchange="ST.kbForm.rows[${i}].dir=this.value">${Object.entries(KB_DIR).map(([k,v])=>`<option value="${k}" ${r.dir===k?'selected':''}>${v.label}</option>`).join('')}</select>
+        <select id="kbTp-${i}" aria-label="Topic" onchange="ST.kbForm.rows[${i}].topic=this.value"><option value="">Topic</option>${opt(KB_TOPICS,r.topic)}</select>
+        <select id="kbPl-${i}" aria-label="Platform" onchange="ST.kbForm.rows[${i}].platform=this.value">${opt(KB_PLATFORMS,r.platform)}</select>
+        <select id="kbRg-${i}" aria-label="Region" onchange="ST.kbForm.rows[${i}].region=this.value">${opt(KB_REGIONS,r.region)}</select>
+        <input type="text" aria-label="Page or section" placeholder="Page or section" value="${esc(r.ref)}" oninput="ST.kbForm.rows[${i}].ref=this.value"></div>
+      <div class="kb-row-h"><select id="kbT-${i}" aria-label="Related hypothesis" onchange="ST.kbForm.rows[${i}].tid=this.value;ST.kbForm.rows[${i}].auto=false;$('kbH-${i}').style.display='none'">${hopt(r.tid)}</select>
+        <select aria-label="What the finding says about the hypothesis" onchange="ST.kbForm.rows[${i}].stance=this.value">${Object.entries(KB_STANCE).map(([k,v])=>`<option value="${k}" ${r.stance===k?'selected':''}>${v.label}</option>`).join('')}</select></div>
+      <div class="hint" id="kbH-${i}" style="margin-top:0;${r.auto&&r.tid?'':'display:none'}">Related hypothesis suggested from the wording. Change it if it is not right.</div></div>`).join('')}</div>
+    <button class="btn sm" style="margin-top:8px" onclick="kbFormRead();ST.kbForm.rows.push(kbBlankRow());kbFormRender()">+ Add a finding</button>
+    <div class="modal-foot"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" onclick="kbFormSave()">${f.id?'Save changes':'Upload source'}</button></div>`);$('modal').classList.add('wide')}
+function kbFormRead(){const f=ST.kbForm;if(!f||!$('kbN'))return;f.name=$('kbN').value.trim();f.publisher=$('kbP').value.trim();f.format=$('kbFm').value.trim();f.published=$('kbU').value.trim();f.summary=$('kbS').value.trim();f.expiresOn=$('kbX').value}
+function kbRowClaim(i,v){const r=ST.kbForm.rows[i];if(!r)return;r.claim=v.trim();if(r.auto)r.tid='';kbSuggest(r);const set=(id,val)=>{const el=$(id);if(el)el.value=val};
+  set('kbT-'+i,r.tid||'');set('kbTp-'+i,r.topic||'');set('kbPl-'+i,r.platform);set('kbRg-'+i,r.region);set('kbD-'+i,r.dir);const h=$('kbH-'+i);if(h)h.style.display=r.auto&&r.tid?'':'none'}
+function kbSplitPaste(){kbFormRead();kbAddLines(($('kbPaste')||{}).value||'')}
+function kbAddLines(t){const lines=String(t).split(/\r?\n/).map(x=>x.replace(/^[\s>*•\-–\d.)]+/,'').trim()).filter(x=>x.length>12);if(!lines.length){toast('No findings found. Put one finding on each line.');return}
+  const f=ST.kbForm;f.rows=f.rows.filter(r=>r.claim);lines.forEach(l=>f.rows.push(kbBlankRow(l)));kbFormRender();toast(`${lines.length} finding${lines.length===1?'':'s'} added. Check the performance and segment of each.`)}
+function kbImportFile(fl){const fi=fl&&fl[0];if(!fi)return;kbFormRead();const f=ST.kbForm;if(!f.name)f.name=fi.name.replace(/\.[^.]+$/,'').replace(/[_-]+/g,' ');
+  const r=new FileReader();r.onload=()=>kbAddLines(r.result);r.onerror=()=>toast('Could not read that file');r.readAsText(fi)}
+function kbFormSave(){kbFormRead();const f=ST.kbForm;if(!f.name){toast('Give the source a name');return}if(!f.expiresOn){toast('Set the date until which this source is valid');return}
+  const rows=f.rows.filter(r=>r.claim);if(!rows.length){toast('Add at least one finding');return}
+  const id=f.id||('KS-U'+Date.now().toString(36).slice(-5).toUpperCase()),old=f.id?kbSrc(f.id):null;
+  const src={id,kind:f.kind,name:f.name,publisher:f.publisher,format:f.format,published:f.published,summary:f.summary,expiresOn:f.expiresOn,sample:old?!!old.sample:false,
+    uploadedAt:old?old.uploadedAt:new Date().toISOString(),status:old?old.status:'ready',processedAt:old?old.processedAt:null,
+    findings:rows.map((r,i)=>{const links=Object.assign({},r.extra||{});if(r.tid)links[r.tid]=r.stance;const seg=Object.assign({},r.extraSeg||{},{platform:r.platform});if(r.region&&r.region!=='All regions')seg.region=r.region;
+      return{id:r.id||id+'-'+(i+1),claim:kbEnd(r.claim),direction:r.dir||'info',segment:seg,topic:r.topic||'Platform',metric:r.metric||'',ref:r.ref,links}})};
+  if(old){const ix=ST.kb.indexOf(old);ST.kb[ix]=src;const rv=ST.kbRev[id]||{};src.findings.forEach(fd=>{if(rv[fd.id]==='approved')kbApproveFinding(src,fd,new Date(ST.learnings.find(l=>isKB(l)&&l.kb.findingId===fd.id)?.createdAt||Date.now()))});
+    if(src.status==='processed'&&src.findings.some(fd=>!rv[fd.id]))src.status='ready';persistL()}else ST.kb.push(src);
+  closeModal();kbAfterSourceChange();toast(old?`${src.name} saved. Its learnings now expire on ${fmtDate(kbDate(src.expiresOn))}.`:`${src.name} uploaded with ${src.findings.length} findings. Process it in the Hypothesis Lab to turn them into learnings.`)}
+
+/* ---------- Hypothesis Lab: what to test against ---------- */
+function renderEvPicker(){const el=$('evPicker');if(!el)return;const ready=ST.kb.filter(s=>kbState(s)==='ready').length,pend=ST.kb.reduce((a,s)=>a+kbRevCounts(s).pending,0);
+  el.style.display=ST.ev==='data'&&ST.labMode==='review'?'none':'';
+  el.innerHTML=`<div class="evpick" role="radiogroup" aria-label="What to test hypotheses against"><div class="evpick-l">Work with</div>
+    <button class="evopt ${ST.ev==='data'?'sel':''}" role="radio" aria-checked="${ST.ev==='data'}" onclick="kbSetEv('data')"><span class="evo-ico" aria-hidden="true">📊</span><span><b>Connected data sources</b>
+      <small>Test hypotheses on the CMP-002 post data. You get detailed learnings with the numbers, quality checks and causal analysis.</small></span></button>
+    <button class="evopt kb ${ST.ev==='kb'?'sel':''}" role="radio" aria-checked="${ST.ev==='kb'}" onclick="kbSetEv('kb')"><span class="evo-ico" aria-hidden="true">📚</span><span><b>Industry &amp; enterprise learning sources</b>
+      <small>Process reports and playbooks into learnings, one per finding. ${ready?`${ready} source${ready===1?' is':'s are'} ready to process`:'Nothing new to process'}${pend?`, ${pend} learning${pend===1?'':'s'} waiting for review`:''}.</small></span></button></div>`}
+function kbSetEv(v){if(ST.ev===v)return;ST.ev=v;store.set('ll_ev',v);renderLab()}
+function kbApplyLabView(){const kb=ST.ev==='kb',show=(id,on)=>{const e=$(id);if(e)e.style.display=on?'':'none'};
+  const mb=document.querySelector('#page-lab .modebar');if(mb)mb.style.display=kb?'none':'';
+  if(kb){show('labObj',false);show('labQ',false);show('labReview',false);show('kbLab',true);$('labBanner').innerHTML='';kbRenderLab()}
+  else{show('kbLab',false);_setLabModeKB(ST.labMode)}}
+
+/* ---------- learning sources list ---------- */
+function kbRenderLab(){const el=$('kbLab');if(!el)return;const by=k=>ST.kb.filter(s=>kbState(s)===k),ready=by('ready'),done=by('processed'),exp=by('expired');
+  const pend=ST.kb.reduce((a,s)=>a+kbRevCounts(s).pending,0);
+  const row=s=>{const K=KB_KIND[s.kind]||KB_KIND.industry,st=kbState(s),rc=kbRevCounts(s),n=(s.findings||[]).length,ov=(s.findings||[]).filter(f=>f.direction==='over').length,un=(s.findings||[]).filter(f=>f.direction==='under').length;
+    const act=st==='ready'?`<button class="btn primary sm" onclick="kbProcess('${s.id}')">Process</button>`:st==='processed'?(rc.pending?`<button class="btn sm" onclick="kbRevFocus('${s.id}')">Review ${rc.pending} waiting</button>`:`<button class="btn sm" onclick="kbReprocess('${s.id}')">Process again</button>`)
+      :`<button class="btn sm" onclick="kbOpenAdd('${s.id}')">Extend validity</button>`;
+    return `<div class="kbsrow st-${st}" id="kbsrow-${s.id}"><div class="conn-ico sm" style="background:${K.color}">${K.abbr}</div>
+      <div class="kbsrow-t"><div><span class="badge kb">📚 Learning source</span> <span class="badge neutral">${K.short}</span></div><b>${esc(s.name)}</b>
+        <small>${n} findings (${ov} over-performing, ${un} under-performing) · ${esc(kbExpiryText(s))}${st==='processed'?` · processed ${fmtDate(s.processedAt)}: ${rc.approved} approved, ${rc.rejected} rejected`:''}</small></div>
+      ${kbStateBadge(s)}${act}</div>`};
+  el.innerHTML=`<div class="card"><div class="ohead"><div><h2 style="margin:0">Learning sources</h2><div class="muted small" style="max-width:760px">Industry and enterprise reports are sources of learnings. Processing a report pulls out every finding as its own learning, mainly the segments, regions and formats that over- or under-perform. Reports have no raw data behind them, so there is no statistical test: you approve or reject each learning.</div></div>
+      <div class="otools"><button class="btn sm" onclick="kbOpenAdd()">+ Upload a source</button><button class="btn primary" onclick="kbProcessAll()" ${ready.length?'':'disabled'}>Process all ready sources (${ready.length})</button></div></div>
+    ${ready.length?`<div class="kbs-h">Ready to process</div>${ready.map(row).join('')}`:'<p class="hint">No new sources to process. Upload a report under Data Sources, or here.</p>'}
+    ${done.length?`<details class="kbs-done" ${ready.length?'':'open'}><summary>Processed (${done.length}) · no longer active as sources</summary>${done.map(row).join('')}</details>`:''}
+    ${exp.length?`<details class="kbs-done"><summary>Expired (${exp.length}) · their learnings have expired too</summary>${exp.map(row).join('')}</details>`:''}</div>
+    <div id="kbRev">${kbReviewHTML()}</div>`}
+function kbProcess(id,quiet){const s=kbSrc(id);if(!s)return 0;if(kbExpired(s)){toast(`${s.name} has expired. Extend its validity date before processing it.`);return 0}
+  const r=ST.kbRev[id]=ST.kbRev[id]||{};let n=0;(s.findings||[]).forEach(f=>{if(!r[f.id]){r[f.id]='pending';n++}});s.status='processed';s.processedAt=new Date().toISOString();
+  if(!quiet){kbSave();ST.kbRevF={src:id,dir:'',q:'',state:'pending'};kbAfterSourceChange();toast(`${s.name} processed: ${n} learning${n===1?'':'s'} extracted for your review`);setTimeout(()=>{const e=$('kbRev');if(e)e.scrollIntoView({behavior:'smooth',block:'start'})},80)}return n}
+function kbProcessAll(){const ids=ST.kb.filter(s=>kbState(s)==='ready').map(s=>s.id);const n=ids.reduce((a,id)=>a+kbProcess(id,true),0);kbSave();ST.kbRevF={src:'',dir:'',q:'',state:'pending'};kbAfterSourceChange();
+  toast(`${ids.length} source${ids.length===1?'':'s'} processed: ${n} learnings extracted for your review`);setTimeout(()=>{const e=$('kbRev');if(e)e.scrollIntoView({behavior:'smooth',block:'start'})},80)}
+function kbReprocess(id){const s=kbSrc(id);if(!s)return;const r=ST.kbRev[id]||{},rej=Object.keys(r).filter(k=>r[k]==='rejected');rej.forEach(k=>r[k]='pending');kbSave();ST.kbRevF={src:id,dir:'',q:'',state:'pending'};kbAfterSourceChange();
+  toast(rej.length?`${rej.length} rejected learning${rej.length===1?'':'s'} from ${s.name} are back for review`:`Every finding in ${s.name} is already approved`)}
+function kbRevFocus(id){ST.kbRevF={src:id,dir:'',q:'',state:'pending'};kbRenderLab();const e=$('kbRev');if(e)e.scrollIntoView({behavior:'smooth',block:'start'})}
+
+/* ---------- review: approve or reject each extracted learning ---------- */
+function kbRevItems(){const F=ST.kbRevF,q=(F.q||'').toLowerCase(),out=[];ST.kb.forEach(s=>{const r=ST.kbRev[s.id]||{};if(F.src&&F.src!==s.id)return;
+  (s.findings||[]).forEach(f=>{const st=r[f.id];if(!st)return;if(F.state&&st!==F.state)return;if(F.dir&&(f.direction||'info')!==F.dir)return;
+    if(q&&!(f.claim+' '+f.topic+' '+Object.values(f.segment||{}).join(' ')).toLowerCase().includes(q))return;out.push({s,f,st})})});return out}
+function kbReviewHTML(){const all=ST.kb.flatMap(s=>Object.values(ST.kbRev[s.id]||{})),pend=all.filter(x=>x==='pending').length;if(!all.length)return '';
+  const F=ST.kbRevF,items=kbRevItems(),pendShown=items.filter(x=>x.st==='pending'),srcs=ST.kb.filter(s=>ST.kbRev[s.id]);
+  const groups=kbGroups(items.map(x=>({src:x.s,f:x.f})),2);
+  return `<div class="card" style="margin-top:14px"><div class="ohead"><div><h2 style="margin:0">Review extracted learnings</h2><div class="muted small">${pend} waiting for review. Approved learnings go to the Learning Library and stay valid until their source expires.</div></div></div>
+    <div class="rv-tools" style="margin-top:4px"><input type="text" placeholder="Search findings, segments, regions…" value="${esc(F.q)}" oninput="ST.kbRevF.q=this.value;kbRevRefresh()">
+      <select onchange="ST.kbRevF.src=this.value;kbRevRefresh(true)"><option value="">All sources</option>${srcs.map(s=>`<option value="${s.id}" ${F.src===s.id?'selected':''}>${esc(s.name)}</option>`).join('')}</select>
+      <select onchange="ST.kbRevF.dir=this.value;kbRevRefresh(true)"><option value="">Over- and under-performers</option>${Object.entries(KB_DIR).map(([k,v])=>`<option value="${k}" ${F.dir===k?'selected':''}>${v.label}s</option>`).join('')}</select>
+      <select onchange="ST.kbRevF.state=this.value;kbRevRefresh(true)">${[['pending','Waiting for review'],['approved','Approved'],['rejected','Rejected'],['','All']].map(([k,l])=>`<option value="${k}" ${F.state===k?'selected':''}>${l}</option>`).join('')}</select></div>
+    <div class="rv-bulk"><span class="grow small">${items.length} learning${items.length===1?'':'s'} shown${pendShown.length?`, ${pendShown.length} waiting`:''}.</span>
+      <button class="btn sm ok" onclick="kbRevBulk('approved')" ${pendShown.length?'':'disabled'}>✓ Approve all shown (${pendShown.length})</button><button class="btn sm" onclick="kbRevBulk('rejected')" ${pendShown.length?'':'disabled'}>Reject all shown</button></div>
+    ${groups.length?`<details class="kb-comb"><summary>Where these findings overlap or conflict (${groups.length})</summary>${groups.map(kbGroupHTML).join('')}</details>`:''}
+    <div class="kb-revlist" id="kbRevList">${items.map(kbRevRow).join('')||`<div class="empty" style="padding:24px">${F.state==='pending'&&!pend?'Nothing is waiting for review. Process a source above, or change the filter to see approved learnings.':'No learnings match these filters.'}</div>`}</div></div>`}
+function kbRevRefresh(full){const e=$('kbRev');if(!e)return;if(full){e.innerHTML=kbReviewHTML();return}const l=$('kbRevList');if(l){const it=kbRevItems();l.innerHTML=it.map(kbRevRow).join('')||'<div class="empty" style="padding:24px">No learnings match these filters.</div>'}}
+function kbRevRow({s,f,st}){const D=KB_DIR[f.direction||'info'],K=KB_KIND[s.kind],k=`${s.id}|${f.id}`,tags=kbTagsFor(s,f).filter(t=>t.k!=='source'&&t.k!=='type'&&t.k!=='direction');
+  const links=Object.keys(f.links||{}).filter(kbTpl);
+  return `<div class="kbrr ${st}"><span class="kbdir ${D.cls}" title="${D.label}">${D.ico}</span><div class="kbrr-t"><p>${esc(f.claim)}</p>
+      <div class="kbrr-m"><span class="badge ${D.cls==='neutral'?'neutral':D.cls}">${D.label}</span><span class="muted small">${esc(K.short)} · ${esc(s.name)}${f.ref?' · '+esc(f.ref):''}${links.length?' · relates to '+links.join(', '):''}</span></div>
+      ${kbTagHTML(tags)}</div>
+    <div class="kbrr-a">${st==='pending'?`<button class="btn sm ok" onclick="kbRevSet('${k}','approved')">✓ Approve</button><button class="btn sm" onclick="kbRevSet('${k}','rejected')">Reject</button>`
+      :`<span class="badge ${st==='approved'?'ok':'neutral'}">${st==='approved'?'Approved':'Rejected'}</span><button class="lnk" onclick="kbRevSet('${k}','pending')">Undo</button>`}</div></div>`}
+function kbRevApply(sid,fid,to){const s=kbSrc(sid),f=s&&(s.findings||[]).find(x=>x.id===fid);if(!f)return;const r=ST.kbRev[sid];const was=r[fid];r[fid]=to;
+  if(to==='approved')kbApproveFinding(s,f);else if(was==='approved')ST.learnings=ST.learnings.filter(l=>!(isKB(l)&&l.kb.findingId===fid))}
+function kbRevSet(k,to){const [sid,fid]=k.split('|');kbRevApply(sid,fid,to);persistL();kbSave();renderStatus();renderEvPicker();kbRenderLab()}
+function kbRevBulk(to){const it=kbRevItems().filter(x=>x.st==='pending');it.forEach(x=>kbRevApply(x.s.id,x.f.id,to));persistL();kbSave();renderStatus();renderEvPicker();kbRenderLab();
+  toast(`${it.length} learning${it.length===1?'':'s'} ${to==='approved'?'approved and saved to the Learning Library':'rejected'}`)}
+
+/* ---------- combine overlapping or conflicting findings into one summary ---------- */
+function kbSubject(f){const sg=f.segment||{},links=Object.keys(f.links||{}).filter(kbTpl);
+  if(sg.theme)return{key:'theme|'+sg.theme,label:sg.theme+' content',seg:sg.region||'all regions'};
+  if(sg.format&&sg.platform&&sg.platform!=='All platforms')return{key:'fmt|'+sg.platform+'|'+sg.format,label:`${sg.format} posts on ${kbPlat(sg.platform)}`,seg:''};
+  if(sg.format)return{key:'fmt|any|'+sg.format,label:`${sg.format} posts`,seg:kbPlat(sg.platform||'')};
+  if(sg.timing)return{key:'tim|'+sg.platform,label:`Posting times on ${kbPlat(sg.platform)}`,seg:sg.timing};
+  if(f.topic==='Region'&&sg.platform)return{key:'reg|'+sg.platform,label:`${kbPlat(sg.platform)} engagement by region`,seg:sg.region};
+  if(links.length)return{key:'h|'+links[0],label:kbTpl(links[0]).title,seg:kbPlat(sg.platform||'')};
+  return{key:'top|'+f.topic+'|'+(sg.platform||''),label:`${f.topic}${sg.platform&&sg.platform!=='All platforms'?' on '+kbPlat(sg.platform):''}`,seg:sg.region||''}}
+function kbGroups(list,min){const m=new Map();list.forEach(x=>{const sb=kbSubject(x.f);let g=m.get(sb.key);if(!g)m.set(sb.key,g={key:sb.key,label:sb.label,items:[]});g.items.push(Object.assign({seg:sb.seg},x))});
+  return [...m.values()].filter(g=>g.items.length>=(min||2)).map(g=>{const o=g.items.filter(x=>x.f.direction==='over'),u=g.items.filter(x=>x.f.direction==='under'),srcs=[...new Set(g.items.map(x=>x.src.name))],segs=a=>[...new Set(a.map(x=>x.seg).filter(Boolean))];
+    const bySeg={};g.items.forEach(x=>{(bySeg[x.seg||'']=bySeg[x.seg||'']||[]).push(x)});
+    const clash=Object.entries(bySeg).filter(([,xs])=>xs.some(x=>x.f.direction==='over')&&xs.some(x=>x.f.direction==='under'));g.srcs=srcs;
+    if(clash.length){g.kind='conflict';g.summary=clash.map(([sg,xs])=>`Sources disagree${sg?' on '+sg:''}: ${kbList([...new Set(xs.filter(x=>x.f.direction!=='info').map(x=>`${x.src.name} reports ${x.f.direction==='over'?'over':'under'}-performance`))])}.`).join(' ')+' Check which source is closer to our audience, or test it on our own data.'}
+    else if(o.length&&u.length){g.kind='varies';g.summary=`Varies by segment. Strongest: ${kbList(segs(o))||'some segments'}. Weakest: ${kbList(segs(u))||'others'}. Plan by segment rather than one rule for everyone.`}
+    else{g.kind='consistent';const sg=segs(g.items);g.summary=`Consistent. ${g.items.length} findings from ${kbList(srcs)} all point the same way${o.length?': over-performing':u.length?': under-performing':''}${sg.length&&sg.length<6?' in '+kbList(sg):''}.`}
+    g.conflict=g.kind==='conflict';return g}).sort((a,b)=>({conflict:0,varies:1,consistent:2}[a.kind]-{conflict:0,varies:1,consistent:2}[b.kind])||(b.items.length-a.items.length))}
+function kbGroupHTML(g){return `<div class="kbg ${g.kind}"><div class="kbg-h"><span class="badge ${g.kind==='conflict'?'bad':g.kind==='varies'?'warn':'ok'}">${g.kind==='conflict'?'Conflicting':g.kind==='varies'?'Varies by segment':'Consistent'}</span><b>${esc(g.label)}</b><span class="muted small">${g.items.length} findings · ${g.srcs.length} source${g.srcs.length===1?'':'s'}</span></div>
+  <p>${esc(g.summary.replace(/^(Varies by segment|Consistent)\.\s*/,''))}</p><details><summary>Show the findings</summary><ul class="kbg-l">${g.items.map(x=>`<li><span class="kbdir sm ${KB_DIR[x.f.direction||'info'].cls}">${KB_DIR[x.f.direction||'info'].ico}</span>${esc(x.f.claim)} <span class="muted">(${esc(x.src.name)})</span></li>`).join('')}</ul></details></div>`}
+
+/* ---------- data tests: report findings shown and recorded as supporting evidence ---------- */
+function kbDataRead(h){const v=h&&h.result&&h.result.R?h.result.R.verdict:null;return v==='supported'?'holds':v==='opposite'?'against':'unclear'}
+function kbDataSummary(h){try{let t=String(cxStrip(h.result.text||''));t=t.split(/\s*Recommendation:/)[0];
+    t=t.replace(/\s*\((?:[^()]|\([^()]*\))*?(?:test|n =|p [<=]|ρ =|z =)(?:[^()]|\([^()]*\))*\)/g,'');t=kbEnd(plain(t).replace(/\s+([.,;])/g,'$1'));return t.length>8?t:h.tp.title}catch(e){return h.tp.title}}
+function kbRelated(tid){const id=kbBase(tid),now=new Date();return ST.learnings.filter(l=>isKB(l)&&l.kb.links&&l.kb.links[id]&&learningStatus(l,now)!=='expired')}
+function kbRelation(h,L){const d=kbDataRead(h),s=L.kb.links[kbBase(h.tp.id)];if(d==='unclear')return 'unclear';const pro=s!=='contradicts';return (d==='holds')===pro?'agrees':'disagrees'}
+const KB_REL={agrees:{cls:'ok',label:'Agrees with our data'},disagrees:{cls:'bad',label:'Disagrees with our data'},unclear:{cls:'neutral',label:'Our data is not conclusive'}};
+function kbCred(h,ls){const r=ls.map(L=>kbRelation(h,L)),a=r.filter(x=>x==='agrees').length,d=r.filter(x=>x==='disagrees').length;
+  if(!ls.length)return null;if(kbDataRead(h)==='unclear')return{cls:'neutral',text:`Our data does not give a clear answer here, so the ${ls.length} report finding${ls.length===1?'':'s'} below ${ls.length===1?'is':'are'} the best outside guide for now.`};
+  if(a&&!d)return{cls:'ok',text:`${a} report finding${a===1?' points':'s point'} the same way as our data. That makes this result more credible.`};
+  if(d&&!a)return{cls:'bad',text:`${d} report finding${d===1?' points':'s point'} the other way. Our data reflects our own audience, so rely on it for CMP-002 and keep the reports as outside context.`};
+  return{cls:'warn',text:`${a} report finding${a===1?' agrees':'s agree'} with our data and ${d} disagree${d===1?'s':''}. Our data reflects our own audience; the agreeing reports add credibility.`}}
+function kbEvPanel(h){if(!h||!h.result)return '';const ls=kbRelated(h.tp.id);if(!ls.length)return '';const c=kbCred(h,ls),groups=kbGroups(ls.map(L=>({src:{name:L.kb.srcName},f:{claim:L.title,direction:L.kb.direction,segment:L.kb.segment,topic:L.kb.topic,links:L.kb.links}})),2);
+  return `<div class="kbx" id="kbx-${h.id}"><div class="kbx-head"><span class="kbx-ico" aria-hidden="true">📚</span><div><b>Supporting evidence from industry &amp; enterprise knowledge</b>
+      <small>Approved report findings about the same question. They are not re-tested; they show whether outside evidence backs this result.</small></div></div>
+    <div class="kbx-msg ${c.cls}">${esc(c.text)}</div>
+    <div class="kbx-list">${ls.map(L=>{const R=KB_REL[kbRelation(h,L)],K=KB_KIND[L.kb.kind];return `<div class="kbx-i"><span class="badge ${R.cls}">${R.label}</span><div><p>${esc(L.title)}</p><small><span class="badge kb">${K.based}</span> ${esc(L.kb.srcName)}${L.kb.ref?' · '+esc(L.kb.ref):''} · ${esc(L.id)}</small></div></div>`}).join('')}</div>
+    ${groups.length?groups.map(g=>`<div class="kbx-sum"><b>Overall:</b> ${esc(g.summary)}</div>`).join(''):''}
+    <div class="kbx-foot">Recorded with this test and on each finding in the Learning Library.</div></div>`}
+function kbRecord(h){if(!h||!h.result||!h.runId||h._kbRec===h.runId)return;h._kbRec=h.runId;const ls=kbRelated(h.tp.id);if(!ls.length)return;const tid=kbBase(h.tp.id),now=new Date().toISOString(),data=kbDataSummary(h);
+  ls.forEach(L=>{L.kb.comparisons=(L.kb.comparisons||[]).filter(c=>c.runId!==h.runId);L.kb.comparisons.push({at:now,test:tid,runId:h.runId,relation:kbRelation(h,L),data});if(L.kb.comparisons.length>8)L.kb.comparisons.shift()});persistL()}
+function kbEvidenceFor(h){const ls=kbRelated(h.tp.id);if(!ls.length)return null;const c=kbCred(h,ls);return{credibility:c.text,items:ls.map(L=>({id:L.id,title:L.title,kind:L.kb.kind,src:L.kb.srcName,relation:kbRelation(h,L)}))}}
+function kbAttach(L,h){if(!L||!h)return;const e=kbEvidenceFor(h);if(e)L.kbEvidence=e;else delete L.kbEvidence}
+function kbEvDt(L){const e=L&&L.kbEvidence;if(!e||!e.items||!e.items.length)return '';const a=e.items.filter(i=>i.relation==='agrees').length,d=e.items.filter(i=>i.relation==='disagrees').length;
+  return `<dt>Outside evidence</dt><dd>${a?`<span class="badge ok">${a} report finding${a===1?'':'s'} agree${a===1?'s':''}</span> `:''}${d?`<span class="badge bad">${d} disagree${d===1?'s':''}</span> `:''}<span class="small">${esc(e.credibility)}</span></dd>`}
+
+/* ---------- Learning Library: categories, counts, knowledge cards, combined view ---------- */
+ST.libCat=store.get('ll_libcat','all');
+const kbCatOf=l=>isKB(l)?l.kb.kind:'derived';
+const KB_CAT={derived:{label:'Derived from our data',sub:'Statistical and causal learnings from CMP-002',color:'var(--accent)'},industry:{label:'Industry knowledge',sub:'From outside benchmarks and research',color:'var(--kb)'},enterprise:{label:'Enterprise knowledge',sub:'From our own playbooks and reviews',color:'var(--kb-ent)'}};
+function kbLibCats(){const el=$('libCats');if(!el)return;const now=new Date(),act=l=>{const s=learningStatus(l,now);return s==='active'||s==='expiring'};
+  const card=(k,lab,sub,col)=>{const list=k==='all'?ST.learnings:ST.learnings.filter(l=>kbCatOf(l)===k),a=list.filter(act).length,ex=list.filter(l=>learningStatus(l,now)==='expired').length;
+    return `<button class="libcat ${ST.libCat===k?'sel':''}" style="--c:${col}" onclick="kbSetCat('${k}')" aria-pressed="${ST.libCat===k}"><span class="libcat-l">${lab}</span><span class="libcat-v">${a}<small> active</small></span><span class="libcat-s">${sub}${ex?` · ${ex} expired`:''}</span></button>`};
+  el.innerHTML=card('all','All learnings',`${ST.learnings.length} in the library`,'var(--ink)')+Object.entries(KB_CAT).map(([k,c])=>card(k,c.label,c.sub,c.color)).join('')}
+function kbSetCat(k){ST.libCat=k;store.set('ll_libcat',k);const s=$('libEvidence');if(s)s.value=k==='industry'||k==='enterprise'?k:'';renderLibrary()}
+function kbLibCard(l,now){const k=l.kb,D=KB_DIR[k.direction||'info'],K=KB_KIND[k.kind],s=learningStatus(l,now),days=Math.round((new Date(l.expiresAt)-now)/864e5),src=kbSrc(k.srcId),
+    life=Math.max(0,Math.min(1,(new Date(l.expiresAt)-now)/(new Date(l.expiresAt)-new Date(l.createdAt)))),links=Object.entries(k.links||{}).filter(([t])=>kbTpl(t));
+  const lb=s==='expired'?`<span class="badge bad">Expired with its source ${-days}d ago</span>`:s==='expiring'?`<span class="badge warn">Source expires in ${days}d</span>`:`<span class="badge ok">Active · ${days}d left</span>`;
+  const cmp=(k.comparisons||[]).slice(-3).reverse().map(c=>`<li><span class="badge ${KB_REL[c.relation].cls}">${KB_REL[c.relation].label}</span> test ${esc(c.test)}, ${fmtDate(c.at)}</li>`).join('');
+  return `<div class="card lcard kbcard ${k.kind} ${s}"><div class="meta"><span class="badge kb">📚 ${K.label}</span><span class="badge ${D.cls}">${D.ico} ${D.label}</span>${lb}<span class="muted small" style="margin-left:auto">${esc(l.id)}${String(l.source).startsWith('Sample')?' · sample':''}</span></div>
+    <div class="lt">${esc(l.title)}${ibtn('lib',l.id)}</div>
+    <div class="small" style="color:var(--ink2)">${esc(k.srcName)}${k.ref?', '+esc(k.ref):''}${src?` · source valid until ${fmtDate(kbDate(src.expiresOn))}`:''}</div>
+    ${kbTagHTML(kbAllTags(l),true)}
+    ${cmp?`<div class="kbcheck"><b>Compared with our data</b><ul class="kbhist">${cmp}</ul></div>`:''}
+    <dl class="kv"><dt>Evidence</dt><dd>Report finding, approved by a marketer. No statistical test.</dd>${links.length?`<dt>Relates to</dt><dd>${links.map(([t,v])=>`${esc(t)} · ${esc(kbTpl(t).title)} <span class="badge ${KB_STANCE[v].cls}">${KB_STANCE[v].label}</span>`).join('<br>')}</dd>`:''}
+      <dt>Validity</dt><dd>${fmtDate(l.createdAt)} → ${fmtDate(l.expiresAt)} (set by the source)</dd></dl>
+    <div class="lifebar ${s==='expired'?'bad':s==='expiring'?'warn':''}"><i style="width:${life*100}%"></i></div>
+    <div class="actions">${links.length&&!kbTpl(links[0][0]).unavailable?`<button class="btn sm" onclick="kbTestOnData('${links[0][0]}')">↻ Test ${esc(links[0][0])} on our data</button>`:''}${src&&s==='expired'?`<button class="btn sm" onclick="kbOpenAdd('${src.id}')">Extend source validity</button>`:''}<button class="btn sm danger" onclick="delL('${l.id}')">Delete</button></div></div>`}
+function kbTestOnData(tid){const tp=kbTpl(tid);if(!tp)return;if(tp.unavailable){toast(`${tid} needs data that no connected source provides yet`);return}ST.ev='data';store.set('ll_ev','data');retestTemplate(tp.id,`Check against knowledge: ${tp.id}`);renderEvPicker()}
+function kbFilterTag(t){const s=$('libTag');if(!s)return;if(![...s.options].some(o=>o.value===t))s.insertAdjacentHTML('beforeend',`<option>${esc(t)}</option>`);s.value=t;renderLibrary();window.scrollTo({top:0,behavior:'smooth'})}
+function kbTagIndex(list){const m={};list.filter(isKB).forEach(l=>kbAllTags(l).forEach(t=>{(m[t.k]=m[t.k]||new Set()).add(t.t)}));return m}
+
+/* ---------- Decisions tab ---------- */
+if(/Q1 2024/.test(ST.diPlan.name||''))ST.diPlan.name=ST.diPlan.name.replace('Q1 2024','Q1 2027');if(!ST.diPlan.name)ST.diPlan.name='Q1 2027 content calendar';store.set('ll_diplan',ST.diPlan);
+if(!['both','data','kb'].includes(ST.diMode))ST.diMode='both';
+const kbEvLabel=l=>isKB(l)?KB_KIND[l.kb.kind].based:l.evidence==='causal'?'Causal analysis of our data':isCausalL(l)?'Our data, with causal analysis':'Our data, statistical test';
+const kbEvCls=l=>isKB(l)?'kb':isCausalL(l)?'causal':'stat';
+function kbDiCounts(){const now=new Date(),ok=l=>!l.supersededBy&&learningStatus(l,now)!=='expired',L=ST.learnings.filter(ok);
+  return{stat:L.filter(l=>!isKB(l)&&!isCausalL(l)).length,causal:L.filter(l=>!isKB(l)&&isCausalL(l)).length,industry:L.filter(l=>isKB(l)&&l.kb.kind==='industry').length,enterprise:L.filter(l=>isKB(l)&&l.kb.kind==='enterprise').length}}
+function kbDiRec(a){const p=ST.diPlan,name=p.name||'this initiative',on=p.cats==='both'?'':` on ${p.cats}`,lcd=s=>kbLc(String(s||'').replace(/[.\s]+$/,''));
+  const items=a.items,data=items.filter(i=>!isKB(i.l)),kb=items.filter(i=>isKB(i.l)),top=data[0]||items[0];const P=[];
+  if(a.why)P.push(`Here is the most likely reason, for ${name}${on}: ${kbEnd(top.x.found)}`);
+  else if(!isKB(top.l))P.push(`For ${name}${on}, we recommend that you ${lcd(top.x.todo)}. Our data shows why: ${kbLc(kbEnd(String(top.x.found).split(' In numbers:')[0]))}`);
+  else P.push(`For ${name}${on}, the reports we hold suggest this: ${kbEnd(top.l.title)} We have not seen this in our own data yet, so treat it as a starting point.`);
+  const more=items.filter(i=>i!==top).slice(0,2).map(i=>isKB(i.l)?`${KB_KIND[i.l.kb.kind].short} knowledge adds that ${kbLc(kbEnd(i.l.title))}`:`You should also ${lcd(i.x.todo)}.`);
+  if(more.length)P.push(more.join(' '));
+  if(data.length&&kb.length)P.push('Our own post data and outside reports are both behind this answer, which makes it more credible.');
+  return P}
+function kbDiWhy(i){const l=i.l;if(isKB(l))return `${esc(kbEnd(l.title))} <span class="muted">(${esc(l.kb.srcName)}, an ${l.kb.kind} source)</span>`;
+  return `${esc(kbEnd(i.x.found))} <span class="muted">(${l.evidence==='causal'||isCausalL(l)?'found in our CMP-002 data, with a causal explanation':'found in our CMP-002 post data'})</span>`}
+renderDI=function(){const root=$('diRoot');if(!root)return;const p=ST.diPlan,c=kbDiCounts(),th=ST.di.thread,qs=diSuggest();
+  const sel=(k,arr,cur,fn)=>`<select id="${k}" onchange="${fn}">${arr.map(([v,l])=>`<option value="${v}" ${String(cur)===String(v)?'selected':''}>${esc(l)}</option>`).join('')}</select>`;
+  const empty=`<div class="di2-empty"><div class="di-ava big">DI</div><h2>Ask what ${esc(p.name||'your initiative')} should do</h2>
+      <p class="muted">Pick a question above or type your own below. Answers come only from approved learnings in your library, and every one is cited.</p>
+      <div class="di2-how"><div><b>1 · Recommendation</b><span>A plain answer you can act on, framed for this initiative.</span></div><div><b>2 · Why</b><span>The learnings behind it, from our data and from industry or enterprise reports.</span></div><div><b>3 · What to watch</b><span>Caveats, gaps in the evidence and the next step.</span></div></div>
+      <div class="di2-lib">Your library today: <b>${c.stat+c.causal}</b> learnings from our data, <b>${c.industry}</b> from industry reports and <b>${c.enterprise}</b> from enterprise sources.</div></div>`;
+  root.innerHTML=`<div class="di2"><div class="di2-main">
+    <div class="card di2-init"><div class="di2-ih"><div><h3>Marketing initiative</h3><span class="muted small">Describe what you are planning. Every answer is framed for it.</span></div></div>
+      <div class="di2-grid"><div><label class="lbl" for="diN">Name</label><input type="text" id="diN" value="${esc(p.name)}" onchange="diSetPlan('name',this.value)"></div>
+        <div><label class="lbl" for="diP">Platform</label>${sel('diP',[['both','All platforms'],['LinkedIn','LinkedIn'],['Twitter','X/Twitter'],['Instagram','Instagram'],['Facebook','Facebook']],p.cats,"diSetPlan('cats',this.value)")}</div>
+        <div><label class="lbl" for="diM">Launch month</label>${sel('diM',DI_MONTHS.map((m,i)=>[i,m]),p.month,"diSetPlan('month',+this.value)")}</div>
+        <div><label class="lbl" for="diG">Objective</label>${sel('diG',Object.entries(DI_GOALS),p.goal,"diSetPlan('goal',this.value)")}</div></div>
+      <label class="lbl" style="margin-top:12px">Questions to decide</label><div class="di2-qs">${qs.map(x=>`<button class="chip" onclick="diAsk(${esc(JSON.stringify(x))})">${esc(x)}</button>`).join('')||'<span class="small muted">All suggested questions asked. Type your own below.</span>'}</div></div>
+    <div class="card di-chat"><div id="diThread" class="di-thread">${th.length?th.map(diMsg).join(''):empty}</div>
+      <div class="di-input"><textarea id="diQ" rows="2" placeholder="Ask about ${esc(p.name||'the initiative')}, e.g. Which days should get more posts?" onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();diAsk()}"></textarea><button class="btn primary" onclick="diAsk()">Ask</button></div></div></div>
+  <aside class="di2-side"><div class="card"><h3 style="margin:0 0 4px">Evidence used in answers</h3><p class="small muted" style="margin-bottom:10px">Choose which learnings the answers can draw on.</p>
+      <div class="seg di2-seg" role="group" aria-label="Evidence used">${[['both','All'],['data','Our data'],['kb','Reports']].map(([k,l])=>`<button class="${ST.diMode===k?'active':''}" onclick="ST.diMode='${k}';store.set('ll_dimode','${k}');renderDI()">${l}</button>`).join('')}</div>
+      <div class="di2-ev"><div class="di-row"><span><i class="dot" style="background:var(--accent)"></i> From our data</span><b>${c.stat+c.causal}</b></div><div class="di-row sub"><span>Statistical</span><span>${c.stat}</span></div><div class="di-row sub"><span>With causal analysis</span><span>${c.causal}</span></div>
+        <div class="di-row"><span><i class="dot" style="background:var(--kb)"></i> Industry knowledge</span><b>${c.industry}</b></div><div class="di-row"><span><i class="dot" style="background:var(--kb-ent)"></i> Enterprise knowledge</span><b>${c.enterprise}</b></div></div>
+      <div class="actions" style="margin-top:12px"><button class="btn sm" onclick="showTab('library')">Learning Library</button><button class="btn sm" onclick="showTab('lab')">Hypothesis Lab</button></div></div>
+    <div class="card"><h3 style="margin:0 0 6px">How answers work</h3><ul class="di2-tips"><li>Only approved, unexpired learnings are used.</li><li>Our own data comes first; reports add context and credibility.</li><li>If nothing covers a question, the agent says so rather than guess.</li></ul>
+      ${th.length?`<button class="btn sm" style="margin-top:10px" onclick="ST.di.thread=[];renderDI()">Clear conversation</button>`:''}</div></aside></div>`;
+  const t=$('diThread');if(t)t.scrollTop=t.scrollHeight};
+diMsg=function(m){const q=`<div class="di-q"><div class="di-bubble">${esc(m.q)}</div></div>`,a=m.a;
+  if(a.none)return q+`<div class="di-a"><div class="di-ava">DI</div><div class="di-card"><p><b>No approved learning answers this yet.</b> I only answer from the Learning Library, so I won’t guess.</p>
+    ${a.gaps.map(g=>`<p class="di-gap">⊘ ${esc(g[2])}</p>`).join('')}<p class="small" style="margin-top:8px">To get an answer, test the question on our data in the Hypothesis Lab, or process an industry or enterprise report that covers it, then approve the learnings.</p></div></div>`;
+  const P=kbDiRec(a),p=ST.diPlan,on=p.cats==='both'?'':' on '+p.cats;
+  const next=`Build this into the ${DI_MONTHS[p.month]} plan${on}. After launch, track progress on “${DI_GOALS[p.goal]||'the objective'}” and re-test in the Hypothesis Lab, so the next answer rests on fresh data.`;
+  return q+`<div class="di-a"><div class="di-ava">DI</div><div class="di-card di2-ans"><div class="di-frame">For ${esc(p.name||'this initiative')} · ${esc(p.cats==='both'?'All platforms':p.cats)} · ${DI_MONTHS[p.month]} · ${esc(DI_GOALS[p.goal]||'')}</div>
+    <div class="di-h">${a.why?'Answer':'Recommendation'} <span class="badge ${a.conf==='High'?'ok':a.conf==='Medium'?'warn':'neutral'}">Confidence: ${a.conf}</span></div>${P.map((t,i)=>`<p class="${i?'':'di-lead'}">${esc(t)}</p>`).join('')}
+    ${a.gaps.length?a.gaps.map(g=>`<p class="di-gap">⊘ ${esc(g[2])}</p>`).join(''):''}
+    <div class="di-h" style="margin-top:12px">Why we think so</div><ul class="di-list">${a.items.map(i=>`<li>${kbDiWhy(i)}</li>`).join('')}</ul>
+    <div class="di-h" style="margin-top:12px">Next step</div><p>${esc(next)}</p>
+    ${a.cav.length?`<div class="di-h" style="margin-top:12px">Keep in mind</div>${a.cav.map(c=>`<p class="small">• ${esc(c)}</p>`).join('')}`:''}
+    <div class="di-h" style="margin-top:12px">Based on</div>${a.items.map(i=>`<div class="di-ev"><span class="badge ${kbEvCls(i.l)}">${esc(kbEvLabel(i.l))}</span><span class="ref ${isCausalL(i.l)?'c':''}">${esc(i.l.id)}</span><span class="di-evt">${esc(i.l.title)}</span>${ibtn('lib',i.l.id)}</div>`).join('')}</div></div>`};
+const _diDocsKB=diDocs;diDocs=function(){const m=ST.diMode;ST.diMode='both';let d;try{d=_diDocsKB()}finally{ST.diMode=m}
+  if(m==='data')d=d.filter(x=>!isKB(x.l));else if(m==='kb')d=d.filter(x=>isKB(x.l));
+  return d.map(x=>{if(isKB(x.l)){const tp=kbTpl(Object.keys(x.l.kb.links||{})[0])||{};diTok([(tp.kw||[]).join(' '),tp.title||'',kbAllTags(x.l).map(t=>t.t).join(' ')].join(' ')).forEach(t=>x.toks.add(t));diTok(tp.title||'').forEach(t=>x.tw.add(t))}return x})};
+const _diAnswerKB=diAnswer;diAnswer=function(q){const a=_diAnswerKB(q);if(a&&a.items&&a.items.some(i=>isKB(i.l))&&!a.items.some(i=>!isKB(i.l)))a.cav=[...(a.cav||[]),'This answer rests only on industry or enterprise reports. None of it has been seen in our own data yet.'];return a};
+const _explainLKB=explainL;explainL=function(L){if(!isKB(L))return _explainLKB(L);const k=L.kb,K=KB_KIND[k.kind],cmp=(k.comparisons||[]).slice(-1)[0];
+  return{found:kbEnd(L.title),why:`It comes from ${k.srcName}, an ${k.kind} source, not from our own post data. ${DOMAIN_PLAIN[L.domain]||''}`.trim(),
+    sure:cmp?(cmp.relation==='agrees'?`Fairly sure. Our own data pointed the same way in test ${cmp.test}.`:cmp.relation==='disagrees'?`Use with care. Our own data pointed the other way in test ${cmp.test}.`:'Not sure. Our own data was not conclusive.'):'A marketer approved it from the report. It has no statistical test behind it.',
+    lvl:cmp&&cmp.relation==='agrees'?2:1,todo:`${K.short} knowledge says: ${kbEnd(L.title)} Use it alongside our own data when planning.`,tools:[...new Set((L.tools||[]).map(t=>TOOL_PLAIN[t]||plain(t)).filter(Boolean))],
+    foot:`It expires with its source on ${fmtDate(L.expiresAt)}.`}};
+
+/* ---------- hooks ---------- */
+const _renderSourcesKB=renderSources;renderSources=function(){_renderSourcesKB();kbRenderSources()};
+const _renderStatusKB=renderStatus;renderStatus=function(){_renderStatusKB();const el=$('status'),r=ST.kb.filter(s=>kbState(s)==='ready').length;if(el)el.insertAdjacentHTML('beforeend',`<span class="spill">📚 ${ST.kb.length} knowledge source${ST.kb.length===1?'':'s'}${r?` · ${r} to process`:''}</span>`)};
+const _setLabModeKB=setLabMode;setLabMode=function(m){if(ST.ev==='kb'){ST.labMode=m==='causal'?'obj':m;store.set('ll_labmode',ST.labMode);kbApplyLabView();return}_setLabModeKB(m);const p=$('evPicker');if(p)p.style.display=ST.labMode==='review'?'none':''};
+const _renderLabKB=renderLab;renderLab=function(){_renderLabKB();renderEvPicker();kbApplyLabView()};
+const _resultHTMLKB=resultHTML;resultHTML=function(h){let s=_resultHTMLKB(h);let p='';try{kbRecord(h);p=kbEvPanel(h)}catch(e){console.error(e)}if(!p)return s;const i=s.indexOf('<div class="learn">');return i>=0?s.slice(0,i)+p+s.slice(i):s+p};
+const _buildDraftKB=buildDraft;buildDraft=function(h){const o=_buildDraftKB(h);try{kbAttach(o.L,h)}catch(e){}return o};
+const _approveKB=approve;approve=function(id,ov){_approveKB(id,ov);if(ST.saveDraft&&ST.saveDraft.hid===id)kbAttach(ST.saveDraft.L,ST.hyps[id])};
+const _openBulkSaveKB=openBulkSave;openBulkSave=function(){_openBulkSaveKB();(ST.bulk||[]).forEach(b=>kbAttach(b.L,ST.hyps[b.hid]))};
+const _libCardKB=libCard;libCard=function(l,now){if(isKB(l))return kbLibCard(l,now);let s=_libCardKB(l,now);const e=kbEvDt(l);if(e)s=s.replace('<dt>Impact</dt>',e+'<dt>Impact</dt>');if(l.kbEvidence&&l.kbEvidence.items.some(i=>i.relation==='agrees'))s=s.replace('<div class="meta">','<div class="meta"><span class="badge kb" title="Outside reports agree with this result">📚 Backed by reports</span>');return s};
+const _renderLibraryKB=renderLibrary;
+renderLibrary=function(){const sel=$('libEvidence'),ts=$('libTag'),all=ST.learnings;let ev=sel?sel.value:'';
+  if(ev==='industry'||ev==='enterprise'){ST.libCat=ev;store.set('ll_libcat',ev)}else if((ST.libCat==='industry'||ST.libCat==='enterprise')&&sel&&ev!==ST.libCat&&ev!==''){ST.libCat='derived'}
+  const cat=ST.libCat;let keep=cat==='all'?all:all.filter(l=>kbCatOf(l)===cat);
+  if(ev==='stat'||ev==='causal')keep=keep.filter(l=>!isKB(l));
+  if(ts){const cur=ts.value,idx=kbTagIndex(keep);ts.style.display=keep.some(isKB)?'':'none';
+    ts.innerHTML='<option value="">All knowledge tags</option>'+KB_TAG_ORD.filter(k=>idx[k]).map(k=>`<optgroup label="${KB_TAG_KIND[k]}">${[...idx[k]].sort().map(t=>`<option ${t===cur?'selected':''}>${esc(t)}</option>`).join('')}</optgroup>`).join('');
+    if(cur&&![...ts.options].some(o=>o.value===cur))ts.insertAdjacentHTML('beforeend',`<option selected>${esc(cur)}</option>`)}
+  const tag=ts?ts.value:'';if(tag)keep=keep.filter(l=>isKB(l)&&kbAllTags(l).some(t=>t.t===tag));
+  const hide=ev==='industry'||ev==='enterprise';if(hide)sel.value='';ST.learnings=keep;try{_renderLibraryKB()}finally{ST.learnings=all;if(hide)sel.value=ev}
+  kbLibCats();const g=$('libGrid');if(!g)return;
+  if(tag)g.insertAdjacentHTML('afterbegin',`<div class="kb-tagbar" style="grid-column:1/-1">Showing learnings tagged <span class="ktag k-topic">${esc(tag)}</span><button class="lnk" onclick="$('libTag').value='';renderLibrary()">Clear tag</button></div>`);
+  const kbl=keep.filter(l=>isKB(l)&&learningStatus(l)!=='expired');if(kbl.length>1&&cat!=='derived'){const groups=kbGroups(kbl.map(L=>({src:{name:L.kb.srcName},f:{claim:L.title,direction:L.kb.direction,segment:L.kb.segment,topic:L.kb.topic,links:L.kb.links}})),2);
+    if(groups.length)g.insertAdjacentHTML('afterbegin',`<details class="card kb-comb lib" style="grid-column:1/-1"><summary><b>Combined view</b> <span class="muted small">${groups.length} topics where report findings overlap, ${groups.filter(x=>x.kind==='conflict').length} conflicting, ${groups.filter(x=>x.kind==='varies').length} varying by segment</span></summary>${groups.map(kbGroupHTML).join('')}</details>`)}};
+const _showTabKB=showTab;showTab=function(t){_showTabKB(t);if(t==='sources')kbRenderSources()};
+/* export with knowledge columns; no crash on learnings without a p-value */
+downloadLearnings=function(){const num=v=>typeof v==='number'&&isFinite(v)?+v.toPrecision(4):'';
+  const rows=[['id','category','title','statement','domain','kpi','verdict','model','p_value','n','effect','impact','confidence','products','activation_tools','validity_months','created','valid_until','status','source','question','gate_decision','gate_score','gate_caveats','gate_override','superseded_by','causal_result','knowledge_source','performance','knowledge_tags','related_hypotheses','compared_with_data','outside_evidence'],
+    ...ST.learnings.map(l=>{const k=isKB(l)?l.kb:null;return[l.id,k?KB_KIND[k.kind].label:'Derived from our data',l.title,l.statement,l.domain,l.kpi,l.verdict,l.model,num(l.p),l.n,l.effect,l.lift,l.confidence,(l.products||[]).join(', '),(l.tools||[]).join(', '),l.validityMonths,String(l.createdAt).slice(0,10),String(l.expiresAt).slice(0,10),learningStatus(l),l.source,l.question,
+      l.gate?(l.gate.override?'overridden':l.gate.decision):k?'not applicable':'not evaluated',l.gate?l.gate.score:null,l.gate?l.gate.checks.filter(c=>c.status!=='pass'&&c.status!=='na').map(c=>c.name).join('; '):'',l.gate&&l.gate.override?`${l.gate.override.by}: ${l.gate.override.reason}`:'',l.supersededBy||'',l.causalAnalysis?l.causalAnalysis.label:'',
+      k?`${k.srcName}${k.ref?', '+k.ref:''}`:'',k?KB_DIR[k.direction||'info'].label:'',k?kbAllTags(l).map(t=>t.t).join('; '):'',k?Object.keys(k.links||{}).join(', '):'',k?(k.comparisons||[]).map(c=>`${c.test}: ${c.relation}`).join('; '):'',
+      l.kbEvidence?l.kbEvidence.items.map(i=>`${i.id} ${i.relation}`).join('; '):'']})];
+  downloadBlob(buildXlsx([{name:'Learnings',rows,widths:[9,20,40,70,22,20,12,26,10,8,24,30,12,20,30,10,12,12,10,16,36,14,10,30,30,16,22,40,16,60,16,30,30]}]),'learning_library.xlsx','application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');toast('Library exported')};
+/* ---------- start-up ---------- */
+renderSources();renderLab();renderStatus();
 </script>
 
 <script>
@@ -8565,5 +9352,264 @@ renderStatus();updateReviewCount();
   render();
 })();
 </script>
+<script>
+/* =====================================================================
+   DECISION TAB v14
+   One chat box. Suggested questions. Any business question, not only the
+   next campaign. Short answer first, with a "Detailed" button that opens a
+   fuller explanation in business language. No drop-down menus: platform,
+   region and topic are read from the question itself.
+   Answers still come only from approved, unexpired learnings.
+====================================================================== */
+(function(){
+const DC_GENERIC=new Set(['plan','use','need','work','good','great','better','worse','well','right','next','now','new','time','way','thing','want','try','go','give','take','look','know','think','idea','start','keep','change','improve','increase','grow','raise','lower','offer','focus','effort','priorit','prioritise','prioritize','spend','put','also','just','much','many','often','ever','still','very','really','some','all','each','every','other','own','same','one','two','three','first','last','year','month','week','2026','2027','tc','company','business','team','customer','people']);
+const DC_PLATFORMS=[['linkedin','LinkedIn'],['twitter','Twitter'],[' x ','Twitter'],['instagram','Instagram'],['facebook','Facebook'],['youtube','YouTube']];
+
+/* Topics no learning covers yet. Wording is for business readers. */
+const DC_TOPICS=[
+ {k:'pricing',src:'Sales and pricing data',w:['price','prices','pricing','priced','premium','cheaper','expensive','charge','fee','fees','rate card','margin','margins','willingness to pay'],
+  says:'We don’t have evidence on pricing yet.',
+  why:'Everything in the library today comes from social media performance and marketing reports. None of it shows how customers react to a price, a price change or a premium tier, so any pricing advice would be a guess.',
+  need:'Sales or quote data that records the price each customer saw and whether they bought, or an industry pricing study added to the knowledge base. Once a learning on pricing is approved, this question will get a full answer.'},
+ {k:'bundles',src:'Order or deal data',w:['bundle','bundles','bundled','bundling','package','packages','packaged','cross-sell','cross sell','upsell','add-on','add on','combo'],
+  says:'We don’t have evidence on product bundles yet.',
+  why:'The library has no data on which products customers buy together or how bundle offers have performed, so it can’t say which combinations to offer.',
+  need:'Order or deal data that shows products bought together, or a report on bundle offers in your market. With that approved, I can recommend which bundles to test first.'},
+ {k:'discounts',src:'Past offers and their results',w:['discount','discounts','promotion','promotions','promo','coupon','voucher','sale','deal','deals','offer','offers','free trial'],
+  says:'We don’t have evidence on discounts or promotional offers yet.',
+  why:'No learning records what was offered to customers or what happened to sales afterwards, so the library can’t compare one offer with another.',
+  need:'Records of past offers with the sales or sign-ups that followed, or a report on promotions in your category.'},
+ {k:'traffic',src:'Website analytics',w:['click','clicks','traffic','website','site visit','visits','session','sessions','landing page'],
+  says:'We can’t say much about website visits yet.',
+  why:'Website analytics are not connected, so we can’t see how many people go from a post to tcs.com.',
+  need:'Website analytics with tracked links on each post.'},
+ {k:'sales',src:'Lead and deal records',w:['lead','leads','enquiry','enquiries','pipeline','opportunity','opportunities','revenue','sales','sell','conversion','roi','return on'],
+  says:'We can’t link marketing to leads or revenue yet.',
+  why:'The sales system is not connected, so no learning connects a post or campaign to a lead, a deal or revenue.',
+  need:'Lead and deal records from the sales system, linked to the campaign or post that brought each one in.'},
+ {k:'paid',src:'Ad spend records',w:['paid','boost','boosted','ad spend','media spend','budget','sponsored post','cost per','cpm','cpc'],
+  says:'We can’t advise on paid spend yet.',
+  why:'Paid and unpaid posts are not separated in our data and no spend is recorded, so we can’t tell what money buys.',
+  need:'Spend per post or campaign, with paid and unpaid posts marked.'},
+ {k:'followers',src:'Follower counts over time',w:['follower','followers','audience growth','audience size','subscribers'],
+  says:'We can’t say what grows our follower base yet.',
+  why:'Our social data has no follower counts over time.',
+  need:'Daily or weekly follower counts for each account.'},
+ {k:'brand',src:'Brand survey results',w:['awareness','recall','consideration','perception','brand lift','brand health','reputation'],
+  says:'We can’t measure how people see the brand yet.',
+  why:'No brand survey or brand lift study is connected. The closest measure we have is how many people a post reached.',
+  need:'Results from a brand survey or brand lift study.'},
+ {k:'hiring',src:'Careers and applicant data',w:['application','applications','applicant','hire','hiring','recruit','recruiting','recruitment','candidate','candidates','talent'],
+  says:'We can’t link posts to hiring results yet.',
+  why:'Careers-site and applicant data are not connected, so we can’t see whether people stories bring in more applicants.',
+  need:'Careers-site visits and applications, tagged by source.'},
+ {k:'retention',src:'Customer renewal history',w:['churn','retention','renewal','renewals','loyalty','repeat purchase','cancel','cancellation'],
+  says:'We don’t have evidence on customer retention yet.',
+  why:'Nothing in the library tracks customers over time, so it can’t say what keeps them or what makes them leave.',
+  need:'Customer or contract history showing renewals and cancellations.'}];
+
+/* What kind of question is it? Used to put the most relevant learning first. */
+const DC_INTENT=[[/platform|channel|network|linkedin|instagram|facebook|twitter|youtube|where should/i,['Platform & account']],
+ [/format|video|photo|image|carousel|reel|document|poll|visual|type of (post|content)|kind of (post|content)/i,['Content format']],
+ [/time of day|what time|hour|morning|evening|night|afternoon/i,['Dayparting']],
+ [/\bday\b|days|weekday|weekend|monday|tuesday|wednesday|thursday|friday|saturday|sunday|schedul|calendar|when should/i,['Day-of-week timing','Dayparting']],
+ [/caption|copy|hashtag|wording|length|long|short|write/i,['Message & campaign']],
+ [/sponsor|campaign|theme|topic|story|stories|people|employer|results|csr|thought leadership|marathon|racing/i,['Message & campaign']],
+ [/region|europe|america|asia|latin|india|middle east|apac|latam/i,['Platform & account','Message & campaign']],
+ [/how often|how many posts|frequency|cadence|post more|post less|per day|per week/i,['Platform & account']],
+ [/data|measure|tracking|report|fix|quality|trust the numbers/i,['Data validity']],
+ [/viral|top posts|best posts|outlier|boost what works/i,['Hidden structure']]];
+
+const DC_SUGGEST=['Which social platform should we put most effort into?','What kind of content works best on LinkedIn?','When is the best time to post?','How long should our captions be?','Should we change our pricing?','Which product bundles should we offer?','Do sponsorship stories beat other topics?','Which regions respond best to people stories?','How often should we post each day?','Why does LinkedIn do better than other platforms?','Should we put links in our posts?','Which formats work best on Instagram?','Can we run a discount offer to drive sign-ups?','What should we fix in our marketing data first?'];
+
+const lc0=s=>{s=String(s||'');return /^(LinkedIn|Twitter|X\/Twitter|Instagram|Facebook|YouTube|TCS|Life at TCS|Reels|North|Latin|Asia|India|UK|Europe|CSR)\b/.test(s)?s:s.charAt(0).toLowerCase()+s.slice(1)};
+const uc0=s=>{s=String(s||'');return s.charAt(0).toUpperCase()+s.slice(1)};
+const end=s=>{s=String(s||'').trim();return s&&!/[.!?]$/.test(s)?s+'.':s};
+const noDot=s=>String(s||'').trim().replace(/[.\s]+$/,'');
+const has=(ql,w)=>w.includes(' ')||w.includes('-')?ql.includes(w):new RegExp('\\b'+w.replace(/[-]/g,'\\-')+'\\b').test(ql);
+
+/* --- plain-language rewriting of learnings --- */
+function dcJargon(s){return String(s||'')
+  .replace(/\bX\/Twitter\b/g,'X (Twitter)').replace(/\ba (higher|lower) engagement rate\b/gi,'$1 engagement').replace(/\bengagement rate\b/gi,'engagement').replace(/\bthe ([\d.]+%) median\b/g,'the typical $1')
+  .replace(/\bmedian\b/gi,'typical').replace(/\bUTM tags\b/g,'tracked links').replace(/\bout-engage\b/g,'get more engagement than').replace(/\bout-reaches\b/g,'reaches more people than')
+  .replace(/\bdaypart(s)?\b/gi,'time$1 of day').replace(/\bnative video\b/gi,'video uploaded directly').replace(/\bPDF carousel\b/g,'slide-style').replace(/\bprogramme average\b/g,'average across our programme')
+  .replace(/\balways-on posts\b/g,'everyday posts').replace(/\bB2B\b/g,'business-to-business')}
+function dcLabel(s){s=String(s||'').trim().replace(/\s+posts?$/i,'');let m=s.match(/^Caption length\s+(\d+)\s*[–-]\s*(\d+)/i);
+  if(m)return{t:`captions of ${(Math.round(+m[1]/100)*100).toLocaleString()}+ characters`,raw:s,cap:true,lo:+m[1],hi:+m[2]};return{t:lc0(s),raw:s}}
+function dcNumbers(l,found){const m=String(found).match(/In numbers:\s*([+-]?[\d.]+)\s*(percentage points)?\s*(?:\(([+-]?[\d.]+)%\))?,\s*comparing\s+(.+?)\s+with\s+(.+?)\.(?:\s|$)/);if(!m)return null;
+  const pp=parseFloat(m[1]),isPP=!!m[2],pct=m[3]!=null?parseFloat(m[3]):null,A=dcLabel(m[4]),B=dcLabel(m[5]),title=String(l.title||'').toLowerCase();
+  const rel=l.domain==='Dayparting'||[A.raw,B.raw].some(x=>x.split(/\s+/).some(w=>w.length>3&&title.includes(w.toLowerCase())))||A.cap;
+  if(!rel||/top 10%|concentrat|rejected/i.test(l.title+' '+found))return null;
+  if(A.cap){const r=B.raw.match(/(\d+)\s*[–-]\s*(\d+)/);if(r){B.cap=true;B.t=`captions under ${(+r[2]).toLocaleString()} characters`}}
+  const eng=/engag/i.test(l.title+found),noun=A.cap?'':' posts',bnoun=B.cap?'':' posts';
+  if(pct!=null&&Math.abs(pct)>=3){const word=eng?'engagement':'reach';
+    return{A,B,text:`${uc0(A.t)}${noun} get about ${Math.round(Math.abs(pct))}% ${pct>0?'more':'less'} ${word} than ${B.t}${bnoun}.`}}
+  if(isPP&&eng)return{A,B,text:`${uc0(A.t)}${noun} get about ${Math.abs(pp).toFixed(1)} more likes, comments or shares for every 100 people they reach than ${B.t}${bnoun}.`};
+  return null}
+function dcPosts(sure){const m=String(sure||'').match(/from ([\d,]+) posts/);return m?m[1]:null}
+function dcItem(i){const l=i.l,x=i.x,kb=isKB(l),found=String(x.found||'');
+  if(kb){const k=l.kb,src=k.kind==='enterprise'?'Internal report':'Industry report',agree=/^Fairly sure/.test(x.sure||''),against=/^Use with care/.test(x.sure||'');
+    const so=(ST.kb||[]).find(x=>x.id===k.srcId)||{};
+    return{kb:true,skey:'kb:'+(k.srcId||k.srcName),stype:k.kind,sname:k.srcName,smeta:[so.publisher,so.format,so.published?'published '+so.published:''].filter(Boolean).join(', '),action:null,finding:end(dcJargon(l.title)),src:`${src}: ${k.srcName}`,check:agree?'Our own data points the same way.':against?'Our own data points the other way, so weigh this carefully.':'Not yet checked against our own data.',strength:agree?2:1,id:l.id}}
+  let head=found.split(/\s+In numbers:/)[0],rejected=/^Rejected:\s*/i.test(head);head=head.replace(/^Rejected:\s*/i,'');
+  const num=rejected?null:dcNumbers(l,found),n=dcPosts(x.sure),pattern=/pattern, not proof/i.test(x.sure||'')||(l.causal&&l.causal.status==='assoc');
+  let action=String(x.todo||'').trim();
+  if(/^Do not base decisions/i.test(action)||/^use it to settle\b/i.test(action)||/^Use this when planning the next content calendar/i.test(action)||rejected)action=null;
+  else if(/timing by time of day/i.test(action)&&num)action=`Move more LinkedIn posts to ${num.A.t} and fewer to ${num.B.t}.`;
+  else if(/^Lead with LinkedIn for engagement/i.test(action))action='Make LinkedIn the lead platform when the goal is engagement.';
+  else if(/^Use video where reach matters/i.test(action))action='Use video when the goal is to reach as many people as possible.';
+  else if(/^Boost the top 10%/i.test(action))action='Spot the best-performing posts early and give them extra promotion.';
+  else if(/^Favour photo over video on LinkedIn/i.test(action))action='Favour photo posts over video on LinkedIn.';
+  const finding=rejected?`We checked whether ${lc0(noDot(dcJargon(head)))}. That isn’t the case: some posts have no reach figures, so reach totals undercount.`:end(dcJargon(head));
+  const src=`Our social post data${n?`, ${n} posts`:''}`;
+  const dm=found.match(/Driven mainly by ([^(;]+?)\s*(?:\([^)]*\))?;.*?explain ([\d.]+)%/);
+  const causeName=dm?lc0(dm[1].trim()).replace(/^paid social pressure$/i,'how heavily posts were promoted with paid media'):null,causePct=dm?Math.round(+dm[2]):null;
+  const cause=dm?`The main driver we found is ${lc0(dm[1].trim()).replace(/^paid social pressure$/i,'how heavily posts were promoted with paid media')}. It accounts for only about ${Math.round(+dm[2])}% of the difference, so other factors matter too.`:null;
+  const tz=l.domain==='Dayparting'?'Post times come from the export, which doesn’t state its time zone. Confirm local times before moving slots.':null;
+  return{kb:false,causeName,causePct,skey:'data',stype:'data',sname:'Our social post data',smeta:'Post performance export from our social accounts',posts:n?+n.replace(/,/g,''):0,cause,tz,action:action?end(action):null,finding,num:num?num.text:null,src,check:rejected?'Treat reach figures with care until tracking is fixed.':pattern?'This is a consistent pattern, but it doesn’t prove one thing causes the other.':'',strength:l.confidence==='High'?3:2,rejected,id:l.id}}
+
+/* --- retrieval: same scoring as before, plus intent and relevance checks --- */
+function dcRetrieve(q,ql){const docs=diDocs(),N=docs.length||1,df={};docs.forEach(d=>d.toks.forEach(t=>df[t]=(df[t]||0)+1));
+  const qt=diTok(q),content=qt.filter(w=>!DC_GENERIC.has(w)),ex=new Set(qt.flatMap(w=>[w,...(DI_SYN2[w]||[])])),cex=new Set(content.flatMap(w=>[w,...(DI_SYN2[w]||[])]).filter(w=>!DC_GENERIC.has(w)));
+  const why=/\bwhy\b|cause|reason|drive|explain/.test(ql),doms=new Set(DC_INTENT.filter(([re])=>re.test(ql)).flatMap(x=>x[1]));
+  const plats=DC_PLATFORMS.filter(([w])=>(' '+ql+' ').includes(w)).map(x=>x[0].trim()).map(x=>x==='x'?'twitter':x);
+  return docs.map(d=>{let s=0,hit=0;ex.forEach(w=>{if(d.toks.has(w))s+=(qt.includes(w)?1.6:1)*(d.tw.has(w)?2:1)*Math.log(1+N/(df[w]||1))});cex.forEach(w=>{if(d.toks.has(w))hit++});
+    if(!hit)return{l:d.l,s:0};
+    if(doms.size&&doms.has(d.l.domain))s*=1.7;
+    if(plats.length){const all=['linkedin','twitter','instagram','facebook','youtube'];if(plats.some(p=>d.toks.has(p)))s*=1.3;else if(all.some(p=>d.toks.has(p)))s*=0.5}
+    if(why&&isCausalL(d.l))s*=1.35;if(!isKB(d.l))s*=1.15;if(d.l.confidence==='High')s*=1.08;return{l:d.l,s}})
+    .filter(x=>x.s>1.2).sort((a,b)=>b.s-a.s).filter((x,i,a)=>x.s>=0.45*a[0].s).slice(0,5)}
+
+function dcAnswer(q){const ql=' '+q.toLowerCase()+' ',topics=DC_TOPICS.filter(t=>t.w.some(w=>has(ql,w)));
+  let hits=dcRetrieve(q,ql);
+  if(topics.length)hits=hits.filter(h=>{const t=(h.l.title+' '+(h.l.domain||'')+' '+(h.l.kb?h.l.kb.srcName:'')).toLowerCase();return topics.some(tp=>tp.w.some(w=>has(' '+t+' ',w)))});
+  if(!hits.length){const t=topics[0],SUM=t?[{t:t.says,ids:[]},{t:t.why,ids:[]},{t:t.need,ids:[]}]:[{t:'I don’t have evidence that answers this yet, so I won’t guess.',ids:[]},{t:'I only answer from approved learnings, and none of them covers this question.',ids:[]},{t:'Add the data or a report that covers it, test and approve the learning, and ask again.',ids:[]}];
+    return{none:true,topics,summary:SUM,lanes:{data:[],causal:[],industry:[],enterprise:[]}}}
+  const items=hits.map(h=>Object.assign(dcItem({l:h.l,x:explainL(h.l)}),{s:h.s,l:h.l})),why=/\bwhy\b|reason|cause|explain/.test(ql);
+  const data=items.filter(i=>!i.kb&&!i.rejected),kb=items.filter(i=>i.kb),top=(()=>{const f=items[0],d=data.find(i=>i.action&&i.s>=0.85*f.s);return f.kb||f.rejected?(d||f):f})(),rel=items.filter(i=>i===top||i.s>=0.6*items[0].s);
+  /* short answer */
+  let S,regions=null;
+  if(/region|where in the world|which market/.test(ql)&&top.kb){const key=t=>noDot(t).replace(/^(In [^,]+|Across all regions),\s*/,'').replace(/[\d.]+%/,'#').replace(/\b(more|less)\b/,'~'),k0=key(top.l.title);
+    regions=diDocs().map(d=>d.l).filter(l=>isKB(l)&&/^In [^,]+,/.test(l.title)&&key(l.title)===k0).map(l=>{const m=l.title.match(/^In ([^,]+),.*?([\d.]+)% (more|less)/);return m?{r:m[1],v:(m[3]==='more'?1:-1)*+m[2],id:l.id,kind:l.kb.kind}:null}).filter(Boolean).sort((a,b)=>b.v-a.v)}
+  if(regions&&regions.length>1){const best=regions[0],rest=regions.slice(1,3),subj=lc0(noDot(top.l.title).replace(/^(In [^,]+|Across all regions),\s*/,'').split(/ earned| earn| get/)[0]);
+    S=`${best.r} responds best: ${subj} there earned ${best.v}% more engagement than our average, followed by ${rest.map(x=>`${x.r} (${x.v>0?'+':''}${x.v}%)`).join(' and ')}. This comes from an internal report and hasn’t been confirmed in our own data yet.`;
+    const low=regions.filter(x=>x.v<0);if(low.length)S+=` ${low.map(x=>x.r).join(' and ')} ${low.length>1?'respond':'responds'} below average.`}
+  else if(why){S=`Our data shows ${lc0(noDot(top.finding))}.${top.num?' '+top.num:''}${top.cause?' '+top.cause:' We haven’t yet traced what causes it.'}`}
+  else if(top.rejected){S=`Start with reach tracking. ${top.finding.replace(/^We checked[^.]*\.\s*That isn’t the case:\s*/,'').replace(/^./,c=>c.toUpperCase())}`}
+  else if(top.action){S=`${top.action} ${top.num||top.finding}`}
+  else if(top.kb){S=`Outside reports suggest: ${lc0(top.finding)} We haven’t confirmed this in our own data yet, so treat it as a starting point.`}
+  else S=top.finding;
+  if(!top.kb&&!regions&&kb.some(i=>i.strength===2))S+=' Outside reports point the same way.';
+  /* how sure */
+  const sureText=data.length&&kb.length?'Our own post data and outside reports both support this, which makes it more reliable.':data.length?'This rests on our own post data. No outside report has been added that covers it.':'This rests only on outside reports. It has not been seen in our own data yet.';
+  const actions=[...new Set(rel.filter(i=>i.action).map(i=>i.action))].slice(0,4);
+  const kbActs=(regions&&regions.length>1?[`Put more people stories into ${regions.filter(x=>x.v>0).slice(0,2).map(x=>x.r).join(' and ')} plans, and test them on our own data before scaling.`]:[]).concat(kb.filter(i=>rel.includes(i)).slice(0,2).map(i=>`Consider this from the reports: ${lc0(i.finding)}`));
+  const notes=[...new Set(items.flatMap(i=>[i.check,i.tz]).filter(Boolean))];const causes=[...new Set(items.map(i=>i.cause).filter(Boolean))];
+  const dataQ=/data|measure|tracking|fix|quality/.test(ql)?DC_TOPICS.filter(t=>['traffic','sales','paid','followers'].includes(t.k)).map(t=>`${t.says} Needed: ${lc0(t.need.split('. ')[0])}.`):[];
+  if(items.some(i=>i.l&&i.l.simulated))notes.push('Some figures behind this answer come from sample data used for demonstration.');
+  const avg=S_mean(items.slice(0,3).map(i=>i.strength)),sure=data.length&&avg>=2.5?['hi','Strong evidence']:data.length||avg>=2?['md','Moderate evidence']:['lo','Early signal, from reports only'];
+  /* --- multi-sentence summary, each sentence tagged with the learnings it came from --- */
+  const laneOf=i=>i.kb?[i.stype]:(i.l&&i.l.evidence==='causal')?['causal']:i.cause?['data','causal']:['data'];
+  const SUM=[],add=(t,ids,lane)=>{t=String(t||'').trim();if(t)SUM.push({t:end(t),ids:ids.filter(Boolean),lane})};
+  const indK=kb.filter(i=>i.stype==='industry'),entK=kb.filter(i=>i.stype==='enterprise'),join2=a=>a.map(i=>lc0(noDot(i.finding))).join(', and ');
+  const otherData=data.filter(i=>i!==top&&rel.includes(i));
+  const doms=new Set(DC_INTENT.filter(([re])=>re.test(ql)).flatMap(x=>x[1])),onT=i=>!doms.size||doms.has(i.l.domain)||i.s>=0.8*items[0].s;
+  const fnd=i=>lc0(noDot(i.finding)),numOrF=i=>i.num?lc0(noDot(i.num)):fnd(i);
+  const why2=i=>i.causeName?`, and the main driver we found is ${i.causeName}, though it explains only about ${i.causePct}% of the difference`:'';
+  if(regions&&regions.length>1){const best=regions[0],rest=regions.slice(1,3),low=regions.filter(x=>x.v<0),subj=lc0(noDot(top.l.title).replace(/^(In [^,]+|Across all regions),\s*/,'').split(/ earned| earn| get/)[0]);
+    add(`${best.r} responds best to ${subj}, which earn about ${best.v}% more engagement there than our programme average, with ${rest.map(x=>`${x.r} (${x.v>0?'+':''}${x.v}%)`).join(' and ')} close behind`,[best.id,...rest.map(x=>x.id)],best.kind);
+    add(`${low.length?`${low.map(x=>x.r).join(' and ')} ${low.length>1?'sit':'sits'} below average, so other themes may work better there. `:''}Across all regions, ${lc0(noDot(top.finding).replace(/^Across all regions,\s*/i,''))}`,[top.id],top.stype)}
+  else if(why){add(`Our post data confirms that ${fnd(top)}: ${numOrF(top)}`,[top.id],'data');
+    add(top.causeName?`The main driver we could find is ${top.causeName}, but it explains only about ${top.causePct}% of the gap, so other factors are also at work`:'We haven’t yet traced what causes this, so the reason is still open',[top.causeName?top.id:null],'causal')}
+  else if(top.rejected){add(`The first thing to fix is reach tracking: ${lc0(top.finding.replace(/^We checked[^.]*\.\s*That isn’t the case:\s*/,''))}`,[top.id],'data');
+    add('Beyond that, we have no website analytics, lead records, ad spend or follower counts, which limits what we can say about traffic, sales, paid media and audience growth',[],null)}
+  else if(top.kb){add(`${top.stype==='enterprise'?'Our internal reviews suggest':'The industry reports we hold suggest'} that ${fnd(top)}`,[top.id],top.stype)}
+  else{const act=top.action?lc0(noDot(top.action)):null;
+    add(act?`The evidence points to one clear move: ${act}`:`The clearest finding is that ${fnd(top)}`,[top.id],'data');
+    if(top.num||top.causeName)add(`In our own post data, ${numOrF(top)}${why2(top)}`,[top.id],top.causeName?'causal':'data')}
+  if(top.causeName&&!why&&!(regions&&regions.length>1)&&!SUM.some(x=>x.lane==='causal'))SUM[SUM.length-1].lane='causal';
+  if(!why&&!top.rejected&&!(regions&&regions.length>1)){const od=otherData.slice(0,2);
+    if(od.length)add(`${top.kb?'Our own post data adds that':'Other results point the same way:'} ${od.map(fnd).join(', and ')}`,od.map(i=>i.id),'data')}
+  const iK=indK.filter(i=>i!==top&&onT(i)).slice(0,2),eK=entK.filter(i=>i!==top&&onT(i)).slice(0,2);
+  if(!(regions&&regions.length>1)&&(iK.length||eK.length)){const parts=[];if(iK.length)parts.push(`industry reports note that ${join2(iK)}`);if(eK.length)parts.push(`our internal reviews found that ${join2(eK)}`);
+    if(iK.length)add(`For outside context, ${parts[0]}`,iK.map(i=>i.id),'industry');if(eK.length)add(`${iK.length?'In addition, ':'For outside context, '}${parts[iK.length?1:0]}`,eK.map(i=>i.id),'enterprise')}
+  if(data.length&&!top.rejected)add(`Overall, ${sure[0]==='hi'?'this is a strong pattern':'this is a reasonable steer'}${items.some(i=>/doesn’t prove/.test(i.check||''))?' rather than proof of cause':''}, so ${top.action?'try the change on a share of posts and compare results before rolling it out':'test it on a share of posts before relying on it'}`,[],null);
+  else if(!data.length&&!top.rejected)add('Overall, none of this has been confirmed in our own data yet, so treat it as a starting point and test it before scaling',[],null);
+  const lanes={data:[],causal:[],industry:[],enterprise:[]};SUM.forEach(x=>x.lane&&lanes[x.lane]&&x.ids.forEach(id=>{if(!lanes[x.lane].includes(id))lanes[x.lane].push(id)}));
+  S=SUM.map(x=>x.t).join(' ');
+  return{top,summary:SUM,lanes,short:S,regions,causes,dataQ,sure,sureText,actions:actions.concat(actions.length<3?kbActs:[]).slice(0,4),items,notes,topics,ids:hits.map(h=>h.l.id)}}
+const S_mean=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
+
+/* --- sources: group what each source told us and how it shaped the answer --- */
+const DC_SRC_TYPE={data:'Our data',industry:'Industry report',enterprise:'Internal report',missing:'Missing source'};
+function dcSources(a){if(a.none){return (a.topics||[]).slice(0,2).map(t=>({type:'missing',name:t.src||uc0(t.k),meta:'Not connected yet',infs:[{role:'dc-gapi',label:'Would let us answer',text:t.why}]}))}
+  const top=a.top,g=new Map();a.items.forEach(i=>{if(!g.has(i.skey))g.set(i.skey,{type:i.stype,name:i.sname,meta:i.smeta,posts:0,infs:[]});const s=g.get(i.skey);if(i.posts)s.posts=Math.max(s.posts,i.posts);
+    const role=i===top?'lead':i.rejected?'caution':i.kb?(top&&!top.kb?'context':'support'):'support';
+    s.infs.push({id:i.id,role,label:{lead:'Shaped the main answer',support:'Supports the answer',context:'Adds outside context',caution:'Calls for caution'}[role],text:i.num&&!i.kb?i.num:i.finding})});
+  return [...g.values()].map(s=>{if(s.type==='data'&&s.posts)s.meta=`Up to ${s.posts.toLocaleString()} posts analysed`;s.infs.sort((x,y)=>(x.role==='lead'?-1:0)-(y.role==='lead'?-1:0));return s}).sort((x,y)=>(y.infs.some(i=>i.role==='lead')?1:0)-(x.infs.some(i=>i.role==='lead')?1:0))}
+function dcSourcesHTML(m,idx){const S=dcSources(m.a);if(!S.length)return '';const nD=S.filter(s=>s.type==='data').length,nR=S.filter(s=>s.type==='industry'||s.type==='enterprise').length;
+  const sum=m.a.none?'Nothing in the library covers this yet':[nD?`${nD} from our data`:'',nR?`${nR} report${nR>1?'s':''}`:''].filter(Boolean).join(', ');
+  return `<div class="dc-srcs ${m.srcSeen?'':'anim'}" data-dcsrc="${idx}"><div class="dc-srch"><b>${m.a.none?'Sources needed':'All sources and the learnings taken from them'}</b><span>${S.length} source${S.length>1?'s':''}: ${esc(sum)}</span></div>
+    ${S.map((s,i)=>`<div class="dc-flow t-${s.type}" style="--i:${i}"><div class="dc-node t-${s.type}"><span class="t"><i></i>${esc(DC_SRC_TYPE[s.type])}</span><span class="n">${esc(s.name)}</span>${s.meta?`<span class="m">${esc(s.meta)}</span>`:''}</div>
+      <div class="dc-wire" aria-hidden="true"><span class="dot"></span></div>
+      <div class="dc-infs">${s.infs.map((x,j)=>`<div class="dc-inf ${x.role}" style="--j:${j}"><span class="r">${esc(x.label)}${x.id?` <em class="dc-id">${esc(x.id)}</em>`:''}</span>${esc(x.text)}</div>`).join('')}</div></div>`).join('')}
+    ${m.a.none?'':`<div class="dc-legend"><span><i style="background:var(--ok)"></i>Shaped the main answer</span><span><i style="background:var(--accent)"></i>Supports it</span><span><i style="background:#0e7490"></i>Outside context</span><span><i style="background:#d08a12"></i>Calls for caution</span></div>`}</div>`}
+function dcObserve(root){const els=[...root.querySelectorAll('.dc-srcs.anim,.dc-gen.anim')];if(!els.length)return;
+  const go=el=>{el.classList.add('in');const m=ST.di.thread[+(el.dataset.dcsrc||el.dataset.dcgen)];if(m){if(el.dataset.dcgen!=null)m.genSeen=true;else m.srcSeen=true}};
+  if(!('IntersectionObserver' in window)){els.forEach(go);return}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){go(e.target);io.unobserve(e.target)}}),{threshold:.25});els.forEach(el=>io.observe(el))}
+
+/* --- rendering --- */
+function dcSuggest(n){const asked=new Set(ST.di.thread.map(m=>m.q));return DC_SUGGEST.filter(s=>!asked.has(s)).slice(0,n)}
+function dcChips(list,left){return list.length?`<div class="dc-sugg${left?' left':''}">${list.map(x=>`<button class="dc-s" onclick="diAsk(${esc(JSON.stringify(x))})">${esc(x)}</button>`).join('')}</div>`:''}
+const DC_LANES=[['data','Data analysis','Tested on our post data'],['causal','Causal analysis','Why it happens'],['industry','Industry knowledge','Market reports'],['enterprise','Enterprise knowledge','Our internal reviews']];
+function dcGen(m,idx){const a=m.a,L=a.lanes||{},used=DC_LANES.filter(([k])=>(L[k]||[]).length).length,total=new Set(Object.values(L).flat()).size;
+  const X=[50,150,250,350],paths=DC_LANES.map(([k],i)=>`<path class="p t-${k}${(L[k]||[]).length?'':' off'}" style="--i:${i}" d="M${X[i]} 0 C ${X[i]} 26, 200 22, 200 46"/>`).join('');
+  const lanes=DC_LANES.map(([k,t,sub],i)=>{const ids=L[k]||[];return `<div class="dc-lane t-${k}${ids.length?'':' off'}" style="--i:${i}"><div class="lt"><i></i>${t}</div><div class="ls">${ids.length?esc(sub):(a.none?'No learning covers this':'Not used for this answer')}</div>
+    <div class="lc">${ids.map((id,j)=>`<span class="dc-chip t-${k}" data-lid="${esc(id)}" style="--j:${j}">${esc(id)}</span>`).join('')}</div></div>`}).join('');
+  const sents=(a.summary||[]).map((x,k)=>`<span class="dc-sen" style="--k:${k}" data-ids="${esc(x.ids.join(' '))}" onmouseenter="dcHL(this,1)" onmouseleave="dcHL(this,0)">${esc(x.t)} </span>`).join('');
+  return `<div class="dc-gen ${m.genSeen?'':'anim'}${a.none?' none':''}" data-dcgen="${idx}">
+    <div class="dc-genh"><b>${a.none?'No learnings to combine yet':'How this answer was built'}</b><span>${a.none?'Every evidence type was checked':`${total} learning${total===1?'':'s'} from ${used} evidence type${used===1?'':'s'}`}</span></div>
+    <div class="dc-lanes">${lanes}</div>
+    <svg class="dc-merge" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true">${paths}</svg>
+    <div class="dc-hub"><span class="pulse"></span>${a.none?'No summary can be built from the library':'Summary, combined from these learnings'}</div>
+    <p class="dc-sum">${sents}</p></div>`}
+window.dcHL=function(el,on){const ids=(el.dataset.ids||'').split(' ').filter(Boolean),box=el.closest('.dc-gen');if(!box)return;box.querySelectorAll('.dc-chip').forEach(c=>c.classList.toggle('hl',!!on&&ids.includes(c.dataset.lid)));box.classList.toggle('focus',!!on&&ids.length>0)};
+function dcMsg(m,idx,last){const q=`<div class="dc-q">${esc(m.q)}</div>`,a=m.a,open=!!m.open;
+  const meta=`<div class="dc-meta">${a.none?'<span class="dc-sure lo"><i></i>No evidence yet</span>':`<span class="dc-sure ${a.sure[0]}"><i></i>${esc(a.sure[1])}</span>`}<button class="dc-more" aria-expanded="${open}" aria-controls="dcD${idx}" onclick="dcToggle(${idx})">${open?'Hide detail':'Detailed'}</button></div>`;
+  let det;
+  if(a.none){det=`${a.topics.length?a.topics.map(tp=>`<h4>${esc(uc0(tp.k==='traffic'?'website visits':tp.k))}</h4><p>${esc(tp.why)}</p><p style="margin-top:6px"><b>What would answer it:</b> ${esc(tp.need)}</p>`).join(''):`<h4>Why there’s no answer</h4><p>I only answer from approved learnings, and none of them covers this question. Rather than give advice I can’t back up, I’m telling you so.</p>`}
+        <h4>How to get an answer</h4><p>Add the data or report to Data Sources or the knowledge base, test it in the Hypothesis Lab, then approve the learning. The next time you ask, the answer will use it.</p>
+        <h4>What I can help with today</h4><p>Social media choices: which platforms, formats, timing, captions and story themes work best, and where our data has gaps.</p>`}
+  else{const kn=a.notes.filter(n=>!/^Not yet checked|^Our own data points/.test(n));
+    det=`${a.actions.length?`<h4>What we recommend</h4><ul>${a.actions.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
+        <h4>What the evidence shows</h4><ul>${a.items.map(i=>`<li>${esc(i.finding)}${i.num&&i.num!==i.finding?' '+esc(i.num):''}<span class="dc-src"><em class="dc-id">${esc(i.id)}</em> ${esc(i.src)}${i.kb?'. '+esc(i.check):''}${ibtn('lib',i.id)}</span></li>`).join('')}</ul>
+        ${a.regions&&a.regions.length>1?`<h4>By region</h4><ul>${a.regions.map(x=>`<li>${esc(x.r)}: ${x.v>0?'+':''}${x.v}% compared with our average <em class="dc-id">${esc(x.id)}</em></li>`).join('')}</ul>`:''}
+        ${a.causes.length?`<h4>Why it happens</h4>${a.causes.map(c=>`<p>${esc(c)}</p>`).join('')}`:''}
+        ${a.dataQ.length?`<h4>Other gaps that limit answers</h4><ul>${a.dataQ.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
+        <h4>How sure we are</h4><p>${esc(a.sureText)}</p>
+        ${kn.length?`<h4>Keep in mind</h4><ul>${kn.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}
+        ${a.topics.length?`<p class="dc-note" style="margin-top:12px">${esc(a.topics.map(t=>t.says).join(' '))}</p>`:''}
+        <h4>Next step</h4><p>Build the recommendation into your next plan, then compare results against recent weeks. Re-test it in the Hypothesis Lab after launch so future answers rest on fresh results.</p>`}
+  const body=dcGen(m,idx)+meta+`<div class="dc-detail" id="dcD${idx}" ${open?'':'hidden'}>${det}${dcSourcesHTML(m,idx)}</div>`;
+  const follow=last?`<div class="dc-follow"><span>You could also ask</span>${dcChips(dcSuggest(3),true)}</div>`:'';
+  return q+`<div class="dc-a"><div class="dc-ans">${body}</div>${follow}</div>`}
+
+window.dcToggle=function(i){const m=ST.di.thread[i];if(!m)return;m.open=!m.open;const d=$('dcD'+i),b=d&&d.previousElementSibling&&d.previousElementSibling.querySelector('.dc-more');if(d){d.hidden=!m.open}if(b){b.textContent=m.open?'Hide detail':'Detailed';b.setAttribute('aria-expanded',m.open)}};
+
+renderDI=function(){const root=$('diRoot');if(!root)return;ST.diMode='both';const th=ST.di.thread,c=kbDiCounts(),total=c.stat+c.causal+c.industry+c.enterprise;
+  const hello=`<div class="dc-hello"><h2>What would you like to decide?</h2><p>Ask about anything in marketing: platforms, content, timing, pricing, product bundles, offers and more. You’ll get a short answer, with the full explanation one click away. Answers use only approved learnings from our data and the reports we hold. If nothing covers your question, I’ll say so.</p>${dcChips(dcSuggest(6))}</div>`;
+  const draft=$('diQ')?$('diQ').value:'';
+  root.innerHTML=`<div class="dc"><div class="dc-thread" id="diThread">${th.length?th.map((m,i)=>dcMsg(m,i,i===th.length-1)).join(''):hello}</div>
+    <div class="dc-bar"><div class="dc-box"><textarea id="diQ" rows="1" aria-label="Ask a question" placeholder="Ask any marketing question…" oninput="this.style.height='auto';this.style.height=Math.min(this.scrollHeight,160)+'px'" onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();diAsk()}"></textarea><button class="dc-send" onclick="diAsk()">Ask</button></div>
+      <div class="dc-foot"><span>Drawing on ${total} approved learning${total===1?'':'s'}.</span>${th.length?`<button class="dc-new" onclick="ST.di.thread=[];renderDI()">Start a new conversation</button>`:''}</div></div></div>`;
+  const i=$('diQ');if(i&&draft)i.value=draft;dcObserve(root);
+  if(th.length){const qs=root.querySelectorAll('.dc-q'),lastQ=qs[qs.length-1];if(lastQ)lastQ.scrollIntoView({block:'start',behavior:'auto'})}};
+
+diAsk=function(q){const box=$('diQ');q=(q||(box?box.value:'')).trim();if(!q)return;if(box)box.value='';ST.di.thread.push({q,a:dcAnswer(q),open:false});renderDI();const i=$('diQ');if(i)i.focus({preventScroll:true})};
+window.dcAnswer=dcAnswer;
+})();
+</script>
+
 </body>
 </html>
